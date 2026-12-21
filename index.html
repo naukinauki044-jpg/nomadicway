@@ -214,7 +214,7 @@ footer .cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-to
 </div></section>
 
 <section class="sec alt" id="tours"><div class="wrap">
-  <div class="shead"><div><span class="eyebrow" data-i="tours_e"></span><h2 data-i="tours_h"></h2><p data-i="tours_p"></p></div><div class="tabs" id="tabs" role="group"></div></div>
+  <div class="shead"><div><span class="eyebrow" data-i="tours_e"></span><h2 data-i="tours_h"></h2></div><div class="tabs" id="tabs" role="group"></div></div>
   <div class="grid" id="grid"></div>
 </div></section>
 
@@ -278,13 +278,13 @@ const T={
 mn:{u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол',n_tours:'Аяллууд',n_visa:'Виз, зөвлөгөө',n_contact:'Холбоо барих',n_book:'Захиалах',
  d_kr:'Солонгос',d_jp:'Япон',d_cn:'Хятад',d_mn:'Монгол',
  h_kr:['БНСУ-ЫН АЯЛАЛ','Сөүлийн өнгө, Жэжүгийн далай','Ордон, ханок тосгон, K-pop, шопинг. Виз, нислэг, буудал, хөтөчтэй багц аялал.'],
- h_jp:['ЯПОНЫ АЯЛАЛ','Фүжи уулын бэлд онсэн','Токиогийн гудамж, Киотогийн сүм, халуун рашаан. Визийн бичиг баримтад тусална.'],
+ h_jp:['ЯПОНЫ АЯЛАЛ','Фүжи уулын бэлд онсэн','Токиогийн гудамж, Киотогийн сүм, халуун рашаан.'],
  h_cn:['ХЯТАДЫН АЯЛАЛ','Цагаан хэрэм, Хайнаны далай','Монгол иргэдэд визгүй. Бээжин, Шанхай, Хайнан руу ойрхон, хямд аялал.'],
  h_mn:['ДОТООДЫН АЯЛАЛ','Монгол орноо зорь','Тэрэлж, Хөвсгөл, Говь. Гэр бааз, морь, нүүдэлчин айл. Гадаад зочдод 5 хэлээр.'],
  more:'Аяллууд үзэх',call:'Залгах',
  st_tours:'аялал',st_dest:'чиглэл',st_lang:'хэлээр үйлчилнэ',st_247:'утсаар зөвлөгөө',
  dest_e:'Чиглэлүүд',dest_h:'Хаашаа аялах вэ?',dest_p:'Дөрвөн чиглэлийн аялал бүр виз, нислэг, буудал, хөтөчтэй. Сонгоод хөтөлбөрийг нь үзээрэй.',tcount:n=>n+' аялал',
- tours_e:'Аяллын сонголтууд',tours_h:'Манай аяллууд',tours_p:'Үнэ, огноо, хөтөлбөрийг тогтмол шинэчилдэг.',all:'Бүгд',
+ tours_e:'Аяллын сонголтууд',tours_h:'Манай аяллууд',tours_p:'',all:'Бүгд',
  from:'Үнэ',req:'Үнэ лавлах',detail:'Дэлгэрэнгүй',dur:(d,n)=>n?`${n} шөнө ${d} өдөр`:`${d} өдөр`,dn:n=>n+'-р өдөр',flight:'✈ Нислэгтэй',
  loading:'Аяллуудыг ачаалж байна…',empty:'Энэ чиглэлийн аялал удахгүй нэмэгдэнэ. Утсаар лавлана уу: ',fail:'Аяллын мэдээллийг ачаалж чадсангүй. Утсаар лавлана уу: ',
  m_itin:'Аяллын хөтөлбөр',m_inc:'Үнэд багтсан',m_exc:'Үнэд багтаагүй',m_dates:'Хөдлөх огноо',m_child:'Хүүхэд',m_book:'Энэ аяллыг захиалах',m_close:'Хаах',
@@ -299,13 +299,13 @@ mn:{u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол
 en:{u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'Visa & tips',n_contact:'Contact',n_book:'Book',
  d_kr:'Korea',d_jp:'Japan',d_cn:'China',d_mn:'Mongolia',
  h_kr:['SOUTH KOREA TOURS','Seoul colours, Jeju seas','Palaces, hanok villages, K-pop and shopping. Packages with flights, hotels and a guide.'],
- h_jp:['JAPAN TOURS','An onsen under Mt Fuji','Tokyo streets, Kyoto temples and hot springs. We help with your visa documents.'],
+ h_jp:['JAPAN TOURS','An onsen under Mt Fuji','Tokyo streets, Kyoto temples and hot springs.'],
  h_cn:['CHINA TOURS','The Great Wall and Hainan beaches','Beijing, Shanghai and Hainan: close, affordable trips.'],
  h_mn:['MONGOLIA TOURS','Discover Mongolia','Terelj, Khuvsgul and the Gobi. Ger camps, horses and nomad families, guided in 5 languages.'],
  more:'View tours',call:'Call',
  st_tours:'tours',st_dest:'destinations',st_lang:'languages',st_247:'phone support',
  dest_e:'Destinations',dest_h:'Where to next?',dest_p:'Every trip in our four destinations comes with visa help, flights, hotels and a guide.',tcount:n=>n+(n===1?' tour':' tours'),
- tours_e:'Tour selection',tours_h:'Our tours',tours_p:'Prices, dates and itineraries are updated regularly.',all:'All',
+ tours_e:'Tour selection',tours_h:'Our tours',tours_p:'',all:'All',
  from:'Price',req:'Price on request',detail:'Details',dur:(d,n)=>n?`${d} days / ${n} night${n>1?'s':''}`:`${d} day${d>1?'s':''}`,dn:n=>'Day '+n,flight:'✈ Flights incl.',
  loading:'Loading tours…',empty:'Tours for this destination are coming soon. Call us: ',fail:'Could not load the tours. Please call: ',
  m_itin:'Itinerary',m_inc:'Included',m_exc:'Not included',m_dates:'Departures',m_child:'Child',m_book:'Book this tour',m_close:'Close',
@@ -320,13 +320,13 @@ en:{u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'
 ko:{u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상품',n_visa:'비자·여행 팁',n_contact:'문의하기',n_book:'예약하기',
  d_kr:'한국',d_jp:'일본',d_cn:'중국',d_mn:'몽골',
  h_kr:['한국 여행','서울의 색, 제주의 바다','궁궐, 한옥마을, K-pop, 쇼핑. 항공·호텔·가이드 포함 패키지.'],
- h_jp:['일본 여행','후지산 아래 온천','도쿄 거리, 교토 사원, 온천. 비자 서류 준비를 도와드립니다.'],
+ h_jp:['일본 여행','후지산 아래 온천','도쿄 거리, 교토 사원, 온천.'],
  h_cn:['중국 여행','만리장성과 하이난 바다','베이징, 상하이, 하이난까지 가깝고 합리적인 여행.'],
  h_mn:['몽골 여행','몽골을 만나다','테를지, 홉스골, 고비. 게르 캠프, 승마, 유목민 체험을 5개 언어로 안내합니다.'],
  more:'상품 보기',call:'전화하기',
  st_tours:'개 상품',st_dest:'개 여행지',st_lang:'개 언어 상담',st_247:'전화 상담',
  dest_e:'여행지',dest_h:'어디로 떠나볼까요?',dest_p:'네 곳의 여행지 모두 비자 안내, 항공, 호텔, 가이드가 포함됩니다.',tcount:n=>n+'개 상품',
- tours_e:'여행 상품',tours_h:'추천 여행',tours_p:'가격, 날짜, 일정은 수시로 업데이트됩니다.',all:'전체',
+ tours_e:'여행 상품',tours_h:'추천 여행',tours_p:'',all:'전체',
  from:'요금',req:'가격 문의',detail:'자세히',dur:(d,n)=>n?`${n}박 ${d}일`:'당일',dn:n=>n+'일차',flight:'✈ 항공 포함',
  loading:'상품을 불러오는 중…',empty:'이 지역 상품은 곧 추가됩니다. 전화 문의: ',fail:'상품 정보를 불러오지 못했습니다. 전화 문의: ',
  m_itin:'일정',m_inc:'포함 사항',m_exc:'불포함 사항',m_dates:'출발일',m_child:'아동',m_book:'이 상품 예약하기',m_close:'닫기',
@@ -341,13 +341,13 @@ ko:{u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상�
 ja:{u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours:'ツアー',n_visa:'ビザ・旅のヒント',n_contact:'お問い合わせ',n_book:'予約する',
  d_kr:'韓国',d_jp:'日本',d_cn:'中国',d_mn:'モンゴル',
  h_kr:['韓国ツアー','ソウルの彩り、済州の海','宮殿、韓屋村、K-POP、ショッピング。航空券・ホテル・ガイド付きパッケージ。'],
- h_jp:['日本ツアー','富士山のふもとで温泉','東京の街、京都の寺、温泉。ビザ書類の準備もお手伝いします。'],
+ h_jp:['日本ツアー','富士山のふもとで温泉','東京の街、京都の寺、温泉。'],
  h_cn:['中国ツアー','万里の長城と海南の海','北京、上海、海南へ。近くてお得な旅。'],
  h_mn:['モンゴル旅行','モンゴルへ出かけよう','テレルジ、フブスグル、ゴビ。ゲルキャンプ、乗馬、遊牧民の暮らしを5か国語でご案内。'],
  more:'ツアーを見る',call:'電話する',
  st_tours:'件のツアー',st_dest:'方面',st_lang:'か国語対応',st_247:'電話相談',
  dest_e:'旅行先',dest_h:'次はどこへ？',dest_p:'4方面すべてのツアーにビザ案内、航空券、ホテル、ガイドが付きます。',tcount:n=>n+'件のツアー',
- tours_e:'ツアー一覧',tours_h:'おすすめツアー',tours_p:'料金、日程、行程は随時更新しています。',all:'すべて',
+ tours_e:'ツアー一覧',tours_h:'おすすめツアー',tours_p:'',all:'すべて',
  from:'料金',req:'料金はお問い合わせ',detail:'詳しく',dur:(d,n)=>n?`${n}泊${d}日`:'日帰り',dn:n=>n+'日目',flight:'✈ 航空券込み',
  loading:'ツアーを読み込み中…',empty:'この方面のツアーは近日追加予定です。お電話で：',fail:'ツアー情報を読み込めませんでした。お電話で：',
  m_itin:'日程',m_inc:'含まれるもの',m_exc:'含まれないもの',m_dates:'出発日',m_child:'子ども',m_book:'このツアーを予約',m_close:'閉じる',
@@ -362,13 +362,13 @@ ja:{u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours
 zh:{u_247:'24小时服务',u_city:'蒙古 乌兰巴托',n_tours:'线路',n_visa:'签证与贴士',n_contact:'联系我们',n_book:'预订',
  d_kr:'韩国',d_jp:'日本',d_cn:'中国',d_mn:'蒙古',
  h_kr:['韩国旅游','首尔的色彩，济州的大海','宫殿、韩屋村、K-pop与购物。含机票、酒店和导游的套餐。'],
- h_jp:['日本旅游','富士山下泡温泉','东京街头、京都寺庙与温泉。协助准备签证材料。'],
+ h_jp:['日本旅游','富士山下泡温泉','东京街头、京都寺庙与温泉。'],
  h_cn:['中国旅游','长城与海南的大海','北京、上海、海南，近而实惠的旅行。'],
  h_mn:['蒙古旅游','探索蒙古','特勒吉、库苏古尔、戈壁。蒙古包营地、骑马、游牧生活，五种语言服务。'],
  more:'查看线路',call:'致电',
  st_tours:'条线路',st_dest:'个目的地',st_lang:'种语言服务',st_247:'电话咨询',
  dest_e:'目的地',dest_h:'下一站去哪儿？',dest_p:'四个目的地的线路均含签证指导、机票、酒店和导游。',tcount:n=>n+'条线路',
- tours_e:'线路选择',tours_h:'精选线路',tours_p:'价格、日期和行程定期更新。',all:'全部',
+ tours_e:'线路选择',tours_h:'精选线路',tours_p:'',all:'全部',
  from:'价格',req:'价格咨询',detail:'详情',dur:(d,n)=>n?`${d}天${n}晚`:'一日游',dn:n=>'第'+n+'天',flight:'✈ 含机票',
  loading:'正在加载线路…',empty:'该目的地线路即将上线，请致电：',fail:'无法加载线路信息，请致电：',
  m_itin:'行程',m_inc:'费用包含',m_exc:'费用不含',m_dates:'出发日期',m_child:'儿童',m_book:'预订此线路',m_close:'关闭',
@@ -449,7 +449,7 @@ const renderVisa=()=>{
   $('vtabs').innerHTML=ORDER.map(k=>`<button type="button" data-v="${k}" aria-pressed="${vk===k}">${esc(t('d_'+k))}</button>`).join('');
   $('vnote').textContent=t('vnote');$('vnote').hidden=!t('vnote');
   const rows=(VISA[vk]||[]).filter(r=>r['Сэдэв']||r['Мэдээлэл']);
-  $('vlist').innerHTML=!loaded?`<div class="loading">${esc(t('loading'))}</div>`:rows.length?rows.map(r=>{const s=r['Эх сурвалж']||'';return `<div class="vi" lang="mn"><b>${esc(r['Сэдэв'])}</b><p>${esc(r['Мэдээлэл'])}</p>${/^https?:\/\//.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(t('src'))}: ${esc(s.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a>`:''}</div>`}).join(''):`<div class="empty">${esc(t('fail'))}${PH}</div>`;
+  $('vlist').innerHTML=!loaded?`<div class="loading">${esc(t('loading'))}</div>`:rows.length?rows.map(r=>`<div class="vi" lang="mn"><b>${esc(r['Сэдэв'])}</b><p>${esc(r['Мэдээлэл'])}</p></div>`).join(''):`<div class="empty">${esc(t('fail'))}${PH}</div>`;
 };
 const renderWhy=()=>{$('whys').innerHTML=t('why').map(([h,p],i)=>`<div class="why"><em>0${i+1}</em><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')};
 const renderForm=()=>{const ft=$('ft'),v=ft.value;ft.innerHTML=`<option value="">${esc(t('f_any'))}</option>`+ORDER.map(k=>{const xs=TOURS.filter(x=>x.k===k);return xs.length?`<optgroup label="${esc(t('d_'+k))}">${xs.map(x=>`<option value="${esc(x.r.ID)}">${esc(tourTitle(x))}</option>`).join('')}</optgroup>`:''}).join('');ft.value=v};
