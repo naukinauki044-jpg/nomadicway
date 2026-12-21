@@ -3,907 +3,510 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nomadic Way Tour</title>
+<title>Nomadic Way Tour — Солонгос, Япон, Хятад, Монгол аялал</title>
+<meta name="description" content="Nomadic Way Tour: Солонгос, Япон, Хятад болон Монгол орны аялал. Виз, нислэг, буудал, хөтөчтэй багц аялал.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Golos+Text:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: clean travel-commerce storefront, trustworthy, quick to scan, in Mongolian, English and Korean
-   IDEA: a package-tour shop window: search, category tabs, rolling banner, product cards with badges and hashtags
-   PICTURE: wide banner carousel (illustrated winter taiga + real photos), product thumbnails
-   COLOUR and TYPE: brand navy #0D1B2A, gold #D4AF37, cream #F2E6C9 on white; Montserrat UI (Noto Sans KR for Korean), Playfair for the brand
-   LAYOUT: utility bar with language switch, header with search, tab nav, banner, chips, featured, sights, cars, grids, booking */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1520);--bg2:light-dark(#f4f5f7,#101d2b);--ink:light-dark(#111827,#eef0f3);--soft:light-dark(#6b7280,#9aa3b0);--line:light-dark(#e5e7eb,#223142);--navy:#0d1b2a;--gold:#d4af37;--gold2:light-dark(#a8841c,#e2c463);--card:light-dark(#fff,#132232);--cream:light-dark(#f2e6c9,#2a2a22)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--navy:#0b1f3a;--navy2:#132d52;--sky:#1e88e5;--orange:#ff6a1a;--orange2:#e85500;--sand:#fff6ec;--ink:#14213d;--soft:#5b6b82;--line:#e3e8ef;--bg:#fff;--bg2:#f4f7fb;--card:#fff;--r:16px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Montserrat,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
-:lang(ko) body,body:lang(ko){font-family:"Noto Sans KR",Montserrat,system-ui,sans-serif;word-break:keep-all}
-h1,h2,h3{margin:0;line-height:1.25;text-wrap:balance}h2{font-size:clamp(22px,2.6vw,28px);font-weight:700}h3{font-size:17px;font-weight:600}
-a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-.sec{padding:clamp(28px,4vw,52px) 0}.sec.alt{background:var(--bg2)}
-.shead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 20px;margin-bottom:18px}.shead p{margin:4px 0 0;color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 20px;border-radius:8px;background:var(--navy);color:#fff;font-weight:600;border:0;cursor:pointer}
-.btn.gold{background:var(--gold);color:var(--navy)}.btn.line{background:transparent;border:1px solid var(--line);color:var(--ink)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.nw{white-space:nowrap}html{scroll-padding-top:120px;scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Noto Sans KR","Noto Sans JP","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+:lang(ko) body{font-family:"Noto Sans KR",Montserrat,sans-serif;word-break:keep-all}
+:lang(ja) body{font-family:"Noto Sans JP",Montserrat,sans-serif}
+:lang(zh) body{font-family:"Noto Sans SC",Montserrat,sans-serif}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 24px;border-radius:999px;border:0;background:var(--orange);color:#fff;font-weight:700;transition:background .2s,transform .2s}
+.btn:hover{background:var(--orange2);transform:translateY(-1px)}
+.btn.ghost{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.26)}
+.btn.line{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.btn.navy{background:var(--navy)}.btn.navy:hover{background:var(--navy2)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.nw{white-space:nowrap}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+.sec{padding:clamp(48px,7vw,96px) 0}.sec.alt{background:var(--bg2)}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:28px}
+.shead h2{font-size:clamp(26px,3.4vw,40px);font-weight:800;margin-top:6px}.shead p{margin:8px 0 0;color:var(--soft);max-width:640px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* utility + header */
+.util{background:#071629;color:#c9d3e3;font-size:13px}
+.util .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;padding-block:7px}
+.util .info{display:flex;flex-wrap:wrap;gap:4px 18px}.util a{color:#fff;font-weight:600}
+.util .live{display:inline-flex;align-items:center;gap:6px}.util .live i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 3px rgba(61,220,132,.25)}
+.langs{display:flex;gap:2px;background:rgba(255,255,255,.08);border-radius:999px;padding:3px}
+.langs button{border:0;background:transparent;color:#c9d3e3;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;min-height:30px}
+.langs button[aria-pressed=true]{background:var(--orange);color:#fff}
+.hdr{position:sticky;top:0;z-index:30;background:var(--navy);color:#fff;box-shadow:0 2px 18px rgba(0,0,0,.18)}
+.hrow{display:flex;align-items:center;gap:18px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo img{height:46px;width:46px;object-fit:contain;background:#fff;border-radius:12px;padding:3px}
+.logo b{display:block;font-weight:800;font-size:19px;letter-spacing:.01em;line-height:1}.logo small{display:block;font-size:10.5px;letter-spacing:.3em;color:#ffb38a;margin-top:4px;font-weight:600}
+.nav{display:flex;gap:4px}
+.nav a{padding:10px 13px;border-radius:999px;font-weight:600;font-size:14.5px;color:#e6ecf5}
+.nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.hcta{display:flex;gap:10px;align-items:center}
+.menu{display:none;border:0;background:rgba(255,255,255,.12);border-radius:12px;width:44px;height:44px;color:#fff;font-size:20px}
+@media(max-width:1080px){.nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--navy);padding:10px max(4vw,18px) 18px;box-shadow:0 12px 24px rgba(0,0,0,.25)}.nav.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.hcta .btn{display:none}.util .info .em{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
+.slides{position:relative;height:clamp(520px,78vh,720px)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;background-size:cover;background-position:center;display:flex;align-items:center}
+.slide.on{opacity:1;z-index:1}
+.slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,22,41,.82) 0%,rgba(7,22,41,.45) 50%,rgba(7,22,41,.1) 100%)}
+.slide .wrap{position:relative;width:100%}
+.slide .tx{max-width:620px}
+.slide .eyebrow{color:#ffb38a}
+.slide h1,.slide h2{font-size:clamp(34px,5.6vw,66px);font-weight:800;margin:12px 0 14px;letter-spacing:-.01em}
+.slide p{font-size:clamp(15px,1.5vw,18px);color:#e6ecf5;margin:0 0 26px;max-width:520px}
+.slide .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hnav{position:absolute;z-index:3;left:0;right:0;bottom:64px}
+.hnav .wrap{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.thumbs{display:flex;gap:10px}
+.thumbs button{width:92px;height:62px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background-size:cover;background-position:center;padding:0;opacity:.7;transition:.2s}
+.thumbs button[aria-pressed=true]{opacity:1;border-color:var(--orange);transform:translateY(-4px)}
+.count{font-weight:700;font-size:15px;letter-spacing:.05em}.count b{font-size:28px}
+.arrows{display:flex;gap:8px}.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.1);color:#fff;font-size:20px}
+@media(max-width:700px){.thumbs{display:none}.hnav{bottom:56px}.slide .tx{padding-bottom:40px}}
+
+/* stats */
+.stats{background:#fff;position:relative;z-index:4}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;transform:translateY(-44px);background:#fff;border-radius:var(--r);box-shadow:0 18px 40px rgba(11,31,58,.12);padding:0}
+.stat{padding:24px 22px;border-right:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.stat:last-child{border:0}
+.stat i{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-size:22px;background:var(--sand)}
+.stat b{display:block;font-size:24px;font-weight:800;color:var(--navy);line-height:1.1}.stat span{color:var(--soft);font-size:13.5px}
+@media(max-width:900px){.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:420px){.stat{padding:16px 14px}.stat b{font-size:20px}}
+
+/* destinations */
+.dests{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dest{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;color:#fff;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:22px;border:0;text-align:left;transition:transform .25s,box-shadow .25s}
+.dest::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(7,22,41,.85))}
+.dest:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(11,31,58,.25)}
+.dest div{position:relative}.dest h3{font-size:24px;font-weight:800}.dest span{font-size:14px;color:#e6ecf5}
+.dest em{position:absolute;top:16px;left:16px;font-style:normal;background:var(--orange);font-weight:700;font-size:12.5px;padding:5px 12px;border-radius:999px;z-index:1}
+@media(max-width:900px){.dests{grid-template-columns:repeat(2,1fr)}}
+
+/* tours */
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:14.5px;min-height:42px}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.tc{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 6px 22px rgba(11,31,58,.08);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.tc:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,31,58,.15)}
+.tc .th{position:relative;aspect-ratio:16/10;background-size:cover;background-position:center}
+.tc .th .flag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.95);color:var(--navy);font-weight:700;font-size:12.5px;padding:5px 12px;border-radius:999px}
+.tc .th .dur{position:absolute;bottom:14px;left:14px;background:var(--navy);color:#fff;font-weight:600;font-size:12.5px;padding:5px 12px;border-radius:999px}
+.tc .th .fl{position:absolute;bottom:14px;right:14px;background:var(--orange);color:#fff;font-weight:600;font-size:12px;padding:5px 11px;border-radius:999px}
+.tc .bd{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tc h3{font-size:18.5px;font-weight:700}
+.tc .route{color:var(--soft);font-size:13.5px}
+.tc p{margin:0;color:#3b4a60;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tc .tags{color:var(--sky);font-size:13px;font-weight:600}
+.tc .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px}
+.tc .pr small{display:block;color:var(--soft);font-size:12px}.tc .pr b{font-size:19px;font-weight:800;color:var(--orange2)}
+.tc .ft button{border:0;background:var(--navy);color:#fff;font-weight:600;border-radius:999px;padding:10px 18px;min-height:42px}
+.empty,.loading{grid-column:1/-1;text-align:center;color:var(--soft);padding:48px 16px;background:#fff;border-radius:var(--r);border:1.5px dashed var(--line)}
+.empty a{color:var(--orange2);font-weight:700}
+
+/* visa */
+.visa{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.vi{background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+.vi b{display:block;color:var(--navy);font-size:16px;margin-bottom:6px}.vi p{margin:0;color:#3b4a60;font-size:14.5px}
+.vi a{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--sky);font-weight:600;word-break:break-all}
+.vnote{margin:0 0 18px;color:var(--soft);font-size:14px}
+
+/* why */
+.whys{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why{padding:26px;border-radius:var(--r);background:#fff;border:1px solid var(--line);position:relative}
+.why em{font-style:normal;font-size:40px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--orange);line-height:1}
+.why h3{font-size:18px;margin:12px 0 8px}.why p{margin:0;color:var(--soft);font-size:14.5px}
+@media(max-width:900px){.whys{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.whys{grid-template-columns:1fr}}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.book{grid-template-columns:1fr}}
+.bk-l{background:var(--navy);color:#fff;border-radius:22px;padding:clamp(24px,3.5vw,40px);background-image:radial-gradient(circle at 100% 0,rgba(255,106,26,.35),transparent 55%)}
+.bk-l h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin:8px 0 12px}.bk-l p{color:#c9d3e3;margin:0 0 22px}
+.phones{display:grid;gap:12px}
+.phones a{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px}
+.phones i{font-style:normal;width:44px;height:44px;border-radius:12px;background:var(--orange);display:grid;place-items:center;font-size:20px}
+.phones b{display:block;font-size:21px;font-weight:800}.phones span{font-size:13px;color:#c9d3e3}
+form.bf{background:#fff;border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 12px 34px rgba(11,31,58,.1);display:grid;gap:14px}
+form.bf h3{font-size:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:460px){.two{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-weight:600;font-size:13.5px;color:var(--soft)}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);width:100%;min-height:48px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--sky);background:#fff}
+.out{display:none;background:var(--sand);border-radius:14px;padding:16px;font-size:14.5px}.out.on{display:block}.out p{margin:0 0 10px}
+
+/* dialog */
+.ov{position:fixed;inset:0;z-index:60;background:rgba(7,22,41,.6);display:none;align-items:flex-start;justify-content:center;padding:4vh 14px;overflow-y:auto}
+.ov.on{display:flex}
+.dlg{background:#fff;border-radius:22px;max-width:860px;width:100%;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.dlg .top{position:relative;aspect-ratio:21/9;background-size:cover;background-position:center;display:flex;align-items:flex-end;color:#fff;padding:24px}
+.dlg .top::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(7,22,41,.85))}
+.dlg .top div{position:relative}.dlg .top h2{font-size:clamp(22px,3vw,32px);font-weight:800}
+.dlg .x{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--navy);font-size:22px}
+.dlg .in{padding:clamp(20px,3vw,32px);display:grid;gap:22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px}.facts span{background:var(--bg2);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600}
+.days{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.days li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding-bottom:18px;position:relative}
+.days li::before{content:"";position:absolute;left:31px;top:40px;bottom:0;width:2px;background:var(--line)}.days li:last-child::before{display:none}
+.days .n{width:64px;height:40px;border-radius:999px;background:var(--sand);color:var(--orange2);font-weight:800;display:grid;place-items:center;font-size:13.5px}
+.days b{display:block;font-size:16px;margin-top:8px}.days p{margin:4px 0 0;color:#3b4a60;font-size:14.5px}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:600px){.incl{grid-template-columns:1fr}}
+.incl div{border-radius:16px;padding:18px;background:var(--bg2)}.incl h4{margin:0 0 10px;font-size:15px}
+.incl ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px}
+.incl .y li::before{content:"✓ ";color:#1aa260;font-weight:800}.incl .n2 li::before{content:"✕ ";color:#d64545;font-weight:800}
+.dlg .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding-top:18px}
+.dlg .bar b{font-size:22px;color:var(--orange2)}
+
+footer{background:#071629;color:#a9b6c9;font-size:14px;padding:56px 0 100px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer b{color:#fff;display:block;margin-bottom:10px;font-size:15px}footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+footer .lg{display:flex;align-items:center;gap:12px;margin-bottom:12px}footer .lg img{width:54px;height:54px;background:#fff;border-radius:12px;padding:3px}
+footer .cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:12.5px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 18px rgba(0,0,0,.1)}
+.mbar a{flex:1}@media(max-width:700px){.mbar{display:flex}}
 </style>
 </head>
 <body>
-
-<style>
-.util{background:var(--navy);color:#e8e2cf;font-size:13px}
-.util .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding-block:6px}
-.util a{color:#fff;font-weight:600}
-.langs{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
-.langs button{min-height:32px;min-width:44px;padding:4px 12px;border:0;background:transparent;color:#e8e2cf;font-weight:600;font-size:13px;cursor:pointer}
-.langs button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
-.ur{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
-.hdr{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:12px}
-.logo{display:flex;align-items:center;gap:10px;line-height:1}
-.logo img{height:46px;width:auto;background:#fbf8f1;border-radius:8px;padding:2px 4px}
-.logo b{font:700 21px "Playfair Display",serif;display:block}.logo small{font:600 11px Cinzel,serif;letter-spacing:.3em;color:var(--gold2)}
-.search{flex:1 1 320px;display:flex;align-items:center;border:2px solid var(--navy);border-radius:999px;padding:0 6px 0 18px;max-width:560px;background:var(--card)}
-:root[data-theme=dark] .search,.search:has(input:focus){border-color:var(--gold)}
-.search input{flex:1;border:0;background:transparent;font:16px inherit;font-family:inherit;color:var(--ink);min-height:44px;outline:0}
-.search button{width:40px;height:40px;border-radius:50%;border:0;background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center}
-.hcall{display:flex;flex-direction:column;font-size:12px;color:var(--soft);line-height:1.3}.hcall a{font-weight:700;font-size:17px;color:var(--ink)}
-.gnb{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none;font-weight:600}
-.gnb a{flex:none;padding:12px 0;border-bottom:3px solid transparent}.gnb a:hover{border-color:var(--gold);color:var(--gold2)}
-@media(max-width:700px){.hcall{display:none}.search{order:3;flex-basis:100%;max-width:none}.search input{min-height:38px}.search button{width:34px;height:34px}.hrow{gap:8px;padding-block:8px}.logo img{height:34px}.logo b{font-size:18px}.gnb a{padding:8px 0}.util .tagline{display:none}html{scroll-padding-top:150px}}
-</style>
 <div class="util"><div class="wrap">
-  <span class="tagline" data-i="util_l"></span>
-  <div class="ur"><span><span data-i="util_r"></span> <a class="nw" href="tel:95240234">9524-0234</a> · <a class="nw" href="tel:90071119">9007-1119</a></span>
-  <div class="langs" id="langs" role="group" aria-label="Language"><button type="button" data-l="mn">МН</button><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한국어</button></div></div>
+  <div class="info"><span class="live"><i></i><span data-i="u_247"></span></span><span>☎ <a class="nw" href="tel:95240234">9524-0234</a> · <a class="nw" href="tel:90071119">9007-1119</a></span><span class="em" data-i="u_city"></span></div>
+  <div class="langs" id="langs" role="group" aria-label="Language">
+    <button type="button" data-l="mn">МН</button><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한국어</button><button type="button" data-l="ja">日本語</button><button type="button" data-l="zh">中文</button>
+  </div>
 </div></div>
-<header class="hdr" id="top">
-  <div class="wrap hrow">
-    <a class="logo" href="#top"><img src="img/emblem.png" alt="Nomadic Way Tour"><span><b>Nomadic Way</b><small>TOUR</small></span></a>
-    <form class="search" id="sf" role="search"><input id="q" type="search" data-ip="search_ph"><button data-ia="search_lbl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></form>
-    <div class="hcall"><span data-i="hcall"></span><a class="nw" href="tel:95240234">9524-0234</a></div>
-  </div>
-  <nav class="wrap gnb"><a href="#featured" data-i="nav_feat"></a><a href="#spots" data-i="nav_spots"></a><a href="#dom" data-i="nav_dom"></a><a href="#intl" data-i="nav_intl"></a><a href="#korea" data-i="nav_kr"></a><a href="#tips" data-i="nav_tips"></a><a href="#dom" data-season="winter" data-i="nav_winter"></a><a href="#cars" data-i="nav_cars"></a><a href="#book" data-i="nav_book"></a><a href="#contact" data-i="nav_contact"></a></nav>
-</header>
+<header class="hdr" id="top"><div class="wrap hrow">
+  <a class="logo" href="#top"><img src="img/emblem.png" alt=""><span><b>Nomadic Way</b><small>TOUR</small></span></a>
+  <nav class="nav" id="nav"><a href="#tours" data-i="n_tours"></a><a href="#tours" data-go="kr" data-i="d_kr"></a><a href="#tours" data-go="jp" data-i="d_jp"></a><a href="#tours" data-go="cn" data-i="d_cn"></a><a href="#tours" data-go="mn" data-i="d_mn"></a><a href="#visa" data-i="n_visa"></a><a href="#contact" data-i="n_contact"></a></nav>
+  <div class="hcta"><a class="btn" href="#contact" data-i="n_book"></a><button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button></div>
+</div></header>
 
-<style>
-.banner{position:relative;margin-top:18px}
-.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px}
-.slides::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:1240/420;min-height:260px;overflow:hidden;color:#fff;background:var(--navy)}
-.slide>svg,.slide>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.slide .cap{position:absolute;inset:auto 0 0 0;padding:clamp(18px,4vw,44px);background:linear-gradient(transparent,rgba(13,27,42,.85))}
-.slide .cap small{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:12px;padding:3px 10px;border-radius:4px}
-.slide h2{font-size:clamp(24px,4vw,44px);margin:8px 0 4px}.slide p{margin:0;max-width:46ch;opacity:.92}
-.bnav{position:absolute;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:rgba(13,27,42,.6);color:#fff;border-radius:999px;padding:4px}
-.bnav button{width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:#fff;cursor:pointer;font-size:18px}
-.bnav span{font-size:13px;font-weight:600;min-width:3.2em;text-align:center}
-.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:22px}
-.cat{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:12px;border:1px solid transparent;background:transparent;cursor:pointer;font-weight:600;font-size:14px}
-.cat i{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg2)}.cat svg{width:30px;height:30px}
-.cat:hover i,.cat[aria-pressed=true] i{background:var(--cream)}.cat[aria-pressed=true]{border-color:var(--gold)}
-@media(max-width:560px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<section class="wrap banner">
-  <div class="slides" id="slides" tabindex="0"></div>
-  <div class="bnav"><button id="bp" aria-label="‹">‹</button><span id="bi">1 / 6</span><button id="bn" aria-label="›">›</button></div>
+<section class="hero" aria-roledescription="carousel">
+  <div class="slides" id="slides"></div>
+  <div class="hnav"><div class="wrap">
+    <div class="count" id="count"></div>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="arrows"><button id="prev" aria-label="‹">‹</button><button id="next" aria-label="›">›</button></div>
+  </div></div>
 </section>
-<div class="wrap cats" id="cats" role="group"></div>
 
-<style>
-.feat{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
-.feat .pic{position:relative;min-height:320px}.feat .pic svg{position:absolute;inset:0;width:100%;height:100%}
-.feat .info{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;gap:12px}
-.badges{display:flex;flex-wrap:wrap;gap:6px}
-.bd{font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:var(--navy);color:#fff}.bd.g{background:var(--gold);color:var(--navy)}.bd.o{background:transparent;border:1px solid var(--line);color:var(--soft)}
-.feat h3{font-size:clamp(20px,2.4vw,26px);font-weight:700}
-.tags{color:var(--soft);font-size:14px}
-.spec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:4px 0;font-size:14px}.spec dt{color:var(--soft)}.spec dd{margin:0;font-weight:500}
-.pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding-top:12px;border-top:1px solid var(--line)}.pr b{font-size:22px}.pr span{color:var(--soft);font-size:14px}
-.acts{display:flex;flex-wrap:wrap;gap:8px}
-@media(max-width:820px){.feat{grid-template-columns:1fr}.feat .pic{min-height:240px}}
-</style>
-<section class="sec" id="featured"><div class="wrap">
-  <div class="shead"><div><h2 data-i="feat_h"></h2><p data-i="feat_p"></p></div></div>
-  <article class="feat">
-    <div class="pic" id="fpic"></div>
-    <div class="info">
-      <div class="badges"><span class="bd g" data-i="feat_b1"></span><span class="bd" data-i="feat_b2"></span><span class="bd o" data-i="feat_b3"></span></div>
-      <h3 data-i="feat_title"></h3>
-      <div class="tags" data-i="feat_tags"></div>
-      <dl class="spec" id="fspec"></dl>
-      <div class="pr"><b data-i="price"></b><span class="nw">9524-0234 · 9007-1119</span></div>
-      <div class="acts"><a class="btn gold" href="#book" data-tour="FEAT" data-i="btn_book"></a><a class="btn line" href="#plan" data-i="btn_plan"></a></div>
-    </div>
-  </article>
+<section class="stats"><div class="wrap" id="stats"></div></section>
+
+<section class="sec" id="dest" style="padding-top:12px"><div class="wrap">
+  <div class="shead"><div><span class="eyebrow" data-i="dest_e"></span><h2 data-i="dest_h"></h2><p data-i="dest_p"></p></div></div>
+  <div class="dests" id="dests"></div>
 </div></section>
 
-<style>
-.plan{border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
-.ptabs{display:flex;border-bottom:1px solid var(--line)}
-.ptabs button{flex:1;min-height:52px;border:0;background:var(--bg2);font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
-.ptabs button[aria-selected=true]{background:var(--card);border-color:var(--gold)}
-.tl{list-style:none;margin:0;padding:18px clamp(16px,3vw,28px)}
-.tl li{display:grid;grid-template-columns:4.4em 18px minmax(0,1fr);gap:12px;padding:10px 0}
-.tl time{font-weight:700;color:var(--gold2);white-space:nowrap}
-.tl i{position:relative}.tl i::before{content:"";position:absolute;left:5px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--gold)}.tl i::after{content:"";position:absolute;left:9px;top:18px;bottom:-22px;width:1px;background:var(--line)}
-.tl li:last-child i::after{display:none}
-.tl b{display:block}.tl span{color:var(--soft);font-size:14px}
-.incl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.incl div{padding:16px clamp(16px,3vw,28px)}.incl div+div{border-left:1px solid var(--line)}
-.incl ul{margin:6px 0 0;padding-left:18px;color:var(--soft);font-size:14px}
-.warn{margin:0;padding:12px clamp(16px,3vw,28px);background:var(--cream);font-size:14px}
-@media(max-width:600px){.incl{grid-template-columns:1fr}.incl div+div{border-left:0;border-top:1px solid var(--line)}}
-</style>
-<section class="sec alt" id="plan"><div class="wrap">
-  <div class="shead"><div><h2 data-i="plan_h"></h2><p data-i="plan_p"></p></div></div>
-  <div class="plan">
-    <div class="ptabs" role="tablist" id="ptabs"></div>
-    <ol class="tl" id="tl"></ol>
-    <div class="incl"><div><b data-i="inc_h"></b><ul id="inc"></ul></div><div><b data-i="exc_h"></b><ul id="exc"></ul></div></div>
-    <p class="warn" data-ih="warn"></p>
-  </div>
+<section class="sec alt" id="tours"><div class="wrap">
+  <div class="shead"><div><span class="eyebrow" data-i="tours_e"></span><h2 data-i="tours_h"></h2><p data-i="tours_p"></p></div><div class="tabs" id="tabs" role="group"></div></div>
+  <div class="grid" id="grid"></div>
 </div></section>
 
-<style>
-.spots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.spot{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
-.spot img{width:100%;height:100%;min-height:220px;object-fit:cover;display:block}
-.spots[hidden],.show[hidden]{display:none}
-.show{display:grid;gap:18px}.showtx{display:grid;gap:10px;max-width:760px}.showtx h3{font-size:22px;font-weight:700}.showtx p{margin:0;color:var(--soft)}.showtx .btn{justify-self:start}
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:180px;gap:10px;grid-auto-flow:dense}
-.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block}
-.gal img:first-child{grid-column:span 2;grid-row:span 2}.gal img.tall{grid-row:span 2}
-@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
-.thumbs{display:flex;gap:6px;padding:6px;background:var(--bg2)}.thumbs button{flex:1;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;cursor:pointer;height:52px;background:none}.thumbs button[aria-pressed=true]{border-color:var(--gold)}.thumbs img{width:100%;height:100%;object-fit:cover;display:block;min-height:0!important}
-.spot .ph{display:flex;flex-direction:column}.spot .ph>img{flex:1;min-height:200px}
-.spot ul.fl{margin:0;padding-left:18px;font-size:13px;color:var(--soft)}
-.stabs{display:flex;gap:6px;margin-bottom:18px;border-bottom:1px solid var(--line)}
-.stabs button{min-height:46px;padding:8px 18px;border:0;background:transparent;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;color:var(--soft)}
-.stabs button[aria-selected=true]{border-color:var(--gold);color:var(--ink)}
-.spot .pic2{position:relative;min-height:220px}.spot .pic2 svg{position:absolute;inset:0;width:100%;height:100%}
-.spot dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:13px}.spot dt{color:var(--soft)}.spot dd{margin:0;font-weight:500}
-@media(max-width:560px){.spot .pic2{min-height:0;aspect-ratio:16/10}}
-.spot .tx{padding:18px 20px;display:flex;flex-direction:column;gap:8px}
-.spot h3{font-size:19px;font-weight:700}.sub{font-size:13px;color:var(--gold2);font-weight:600}
-.spot p,.car p{margin:0;font-size:14px;line-height:1.65}
-.tip{font-size:13px;background:var(--bg2);border-radius:8px;padding:8px 10px}
-@media(max-width:980px){.spots{grid-template-columns:1fr}}
-@media(max-width:560px){.spot{grid-template-columns:1fr}.spot img{min-height:0;aspect-ratio:16/10}}
-</style>
-<section class="sec" id="spots"><div class="wrap">
-  <div class="shead"><div><h2 data-i="spots_h"></h2><p data-i="spots_p"></p></div></div>
-  <div class="stabs" role="tablist" id="stabs"><button type="button" role="tab" data-t="stay" data-i="tab_stay"></button><button type="button" role="tab" data-t="spot" data-i="tab_spot"></button><button type="button" role="tab" data-t="show" data-i="tab_show"></button></div>
-  <div class="spots" id="staylist"></div>
-  <div class="spots" id="spotlist" hidden></div>
-  <div class="show" id="showp" hidden><div class="showtx"><h3 data-i="show_h"></h3><p data-i="show_p"></p><a class="btn gold" href="#book" data-i="btn_book"></a></div><div class="gal" id="gal"></div></div>
+<section class="sec" id="visa"><div class="wrap">
+  <div class="shead"><div><span class="eyebrow" data-i="visa_e"></span><h2 data-i="visa_h"></h2><p data-i="visa_p"></p></div><div class="tabs" id="vtabs" role="group"></div></div>
+  <p class="vnote" id="vnote"></p>
+  <div class="visa" id="vlist"></div>
 </div></section>
 
-<style>
-.fbar{display:flex;flex-wrap:wrap;gap:8px}
-.fbar button{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:500;cursor:pointer}
-.fbar button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}
-@media(max-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
-@media(max-width:400px){.grid{grid-template-columns:1fr}}
-.pc{display:flex;flex-direction:column;gap:8px}
-.pc .th{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--bg2)}
-.pc .th svg,.pc .th img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .4s}.pc:hover .th svg,.pc:hover .th img{transform:scale(1.04)}
-.heart{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;display:grid;place-items:center}
-.heart svg{width:18px;height:18px}.heart[aria-pressed=true] path{fill:#e0453a;stroke:#e0453a}
-.reg{position:absolute;left:8px;bottom:8px;background:rgba(13,27,42,.75);color:#fff;font-size:12px;font-weight:600;padding:3px 8px;border-radius:4px}
-.pc h3{font-size:15px;font-weight:600;line-height:1.4}.pc .tags{font-size:13px}.pc .meta{font-size:13px;color:var(--soft)}
-.pc .pp{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:4px}
-.pc .pp b{font-size:16px}.pc .pp a{font-size:13px;font-weight:600;color:var(--gold2);padding:10px 0}
-.empty{grid-column:1/-1;padding:40px;text-align:center;color:var(--soft);border:1px dashed var(--line);border-radius:12px}
-</style>
-<section class="sec alt" id="dom"><div class="wrap">
-  <div class="shead"><div><h2 data-i="dom_h"></h2><p data-i="dom_p"></p></div><div class="fbar" id="fbar" role="group"></div></div>
-  <div class="grid" id="dgrid"></div>
-</div></section>
-<section class="sec" id="korea"><div class="wrap">
-  <div class="shead"><div><h2 data-i="kr_h"></h2><p data-i="kr_p"></p></div></div>
-  <div class="grid" id="kgrid"></div>
-</div></section>
-<section class="sec alt" id="intl"><div class="wrap">
-  <div class="shead"><div><h2 data-i="intl_h"></h2><p data-i="intl_p"></p></div></div>
-  <div class="grid" id="igrid"></div>
-</div></section>
-<style>
-.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
-.tips details{border:1px solid var(--line);border-radius:12px;background:var(--card)}
-.tips summary{cursor:pointer;padding:14px 16px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:44px}
-.tips summary::after{content:"+";color:var(--gold2);font-weight:700}.tips details[open] summary::after{content:"−"}
-.tips details p{margin:0;padding:0 16px 14px;font-size:14px;color:var(--soft);line-height:1.65}
-@media(max-width:760px){.tips{grid-template-columns:1fr}}
-.ov{position:fixed;inset:0;z-index:50;background:rgba(10,18,28,.6);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow-y:auto}
-.ov.on{display:flex}
-.dlg{background:var(--bg);color:var(--ink);border-radius:18px;max-width:860px;width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.dlg .top{position:relative;aspect-ratio:16/6;background:var(--navy)}.dlg .top svg,.dlg .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.dlg .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#111;font-size:22px;cursor:pointer}
-.dlg .bd2{padding:clamp(18px,3vw,30px);display:grid;gap:16px}
-.dlg h2{font-size:clamp(20px,3vw,26px)}.dlg h4{margin:0 0 8px;font-size:15px}
-.dlg .lead{margin:0;color:var(--soft)}
-.days{list-style:none;margin:0;padding:0;display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.days li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:12px;padding:12px 14px;border-top:1px solid var(--line)}.days li:first-child{border-top:0}
-.days .dn{font-weight:700;color:var(--gold2);white-space:nowrap}.days b{display:block}.days span{font-size:14px;color:var(--soft)}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cols ul{margin:0;padding-left:18px;font-size:14px;color:var(--soft)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg2)}
-.dgal{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.dgal button{flex:0 0 96px;height:64px;padding:0;border:0;border-radius:8px;overflow:hidden;cursor:pointer}.dgal img{width:100%;height:100%;object-fit:cover;display:block}
-.ptab{width:100%;border-collapse:collapse;font-size:14px}.ptab th,.ptab td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}.ptab th{background:var(--bg2);font-weight:600}.ptab .n{text-align:right;font-weight:700;white-space:nowrap}
-.dlg .note{font-size:13px;color:var(--soft);background:var(--bg2);border-radius:10px;padding:10px 12px;margin:0}
-.dlg .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-@media(max-width:600px){.cols{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="tips"><div class="wrap">
-  <div class="shead"><div><h2 data-i="tips_h"></h2><p data-i="tips_p"></p></div></div>
-  <div class="tips" id="tiplist"></div>
-</div></section>
-<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="dlgt"><div class="dlg" id="dlg"></div></div>
-
-<style>
-.cars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.car{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
-.car img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#e9edf1}
-.car .tx{padding:18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.car h3{font-size:20px;font-weight:700}
-.feats{display:flex;flex-wrap:wrap;gap:6px}.feats span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg2)}
-.car .btn{align-self:flex-start;margin-top:auto}
-.carnote{margin-top:16px;font-size:13px;color:var(--soft)}
-@media(max-width:760px){.cars{grid-template-columns:1fr}}
-</style>
-<section class="sec alt" id="cars"><div class="wrap">
-  <div class="shead"><div><h2 data-i="cars_h"></h2><p data-i="cars_p"></p></div></div>
-  <div class="cars" id="carlist"></div>
-  <p class="carnote"><span data-i="cars_note"></span> <b class="nw">9524-0234</b>, <b class="nw">9007-1119</b></p>
+<section class="sec alt" id="why"><div class="wrap">
+  <div class="shead"><div><span class="eyebrow" data-i="why_e"></span><h2 data-i="why_h"></h2></div></div>
+  <div class="whys" id="whys"></div>
 </div></section>
 
-<style>
-.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:start}
-.phones{display:grid;gap:10px;margin-top:16px}
-.phones a{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
-.phones a b{font-size:24px;display:block;line-height:1.1}.phones a span{font-size:13px;color:var(--soft)}
-.phones i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);flex:none;font-style:normal;font-size:20px}
-.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
-.why div{background:var(--bg2);border-radius:12px;padding:12px 14px;font-size:14px}.why b{display:block}
-form.bf{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);display:grid;gap:14px;background:var(--card)}
-label{display:grid;gap:6px;font-weight:600;font-size:14px}
-input,select,textarea{font:16px inherit;font-family:inherit;padding:11px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.out{display:none;background:var(--cream);border-radius:10px;padding:14px;font-size:14px}.out.on{display:block}.out p{margin:0 0 10px}
-@media(max-width:800px){.bk{grid-template-columns:1fr}}
-@media(max-width:420px){.two,.why{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="contact"><div class="wrap bk">
-  <div>
-    <h2 data-i="contact_h"></h2>
-    <p style="color:var(--soft);margin:6px 0 0" data-i="contact_p"></p>
+<section class="sec" id="contact"><div class="wrap book">
+  <div class="bk-l">
+    <span class="eyebrow" style="color:#ffb38a" data-i="ct_e"></span>
+    <h2 data-i="ct_h"></h2><p data-i="ct_p"></p>
     <div class="phones">
       <a href="tel:95240234"><i>☎</i><div><b class="nw">9524-0234</b><span data-i="ph1"></span></div></a>
       <a href="tel:90071119"><i>☎</i><div><b class="nw">9007-1119</b><span data-i="ph2"></span></div></a>
     </div>
-    <div class="why" id="why"></div>
   </div>
   <form class="bf" id="book" novalidate>
-    <h2 style="font-size:22px" data-i="book_h"></h2>
-    <label><span data-i="f_name"></span><input id="fn" autocomplete="name"></label>
-    <div class="two"><label><span data-i="f_phone"></span><input id="fp" type="tel" inputmode="tel" autocomplete="tel"></label><label><span data-i="f_cnt"></span><input id="fc" type="number" min="1" value="2"></label></div>
-    <div class="two"><label><span data-i="f_tour"></span><select id="ft"></select></label><label><span data-i="f_date"></span><input id="fd" type="date"></label></div>
+    <h3 data-i="f_h"></h3>
+    <div class="two"><label><span data-i="f_name"></span><input id="fn" autocomplete="name"></label><label><span data-i="f_phone"></span><input id="fp" type="tel" autocomplete="tel"></label></div>
+    <label><span data-i="f_tour"></span><select id="ft"></select></label>
+    <div class="two"><label><span data-i="f_date"></span><input id="fd" type="date"></label><label><span data-i="f_cnt"></span><input id="fc" type="number" min="1" value="2"></label></div>
     <label><span data-i="f_msg"></span><textarea id="fm" rows="3"></textarea></label>
-    <button class="btn gold" type="submit" data-i="f_submit"></button>
-    <div class="out" id="out" aria-live="polite"></div>
+    <button class="btn" type="submit" data-i="f_submit"></button>
+    <div class="out" id="out" role="status" aria-live="polite"></div>
   </form>
 </div></section>
 
-<style>
-footer{background:var(--navy);color:#cfd5de;font-size:13px;padding:32px 0 90px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
-footer .lg{background:#fbf8f1;border-radius:12px;padding:8px 14px}footer .lg img{width:170px;height:auto;display:block}
-footer b{color:#fff}footer .tg{font:600 12px Cinzel,serif;letter-spacing:.2em;color:var(--gold)}
-.quick{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.12);font-size:12px;font-weight:600;text-align:center}
-.quick a{padding:12px 8px;border-bottom:1px solid var(--line);width:82px}.quick a:last-child{border:0}.quick a:hover{background:var(--bg2)}
-.quick .w b{display:block;font-size:18px;color:var(--gold2)}
-.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:15;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}
-.mbar a{flex:1}
-@media(max-width:1340px){.quick{display:none}}
-@media(max-width:700px){.mbar{display:flex}}
-</style>
 <footer><div class="wrap">
-  <div class="lg"><img src="img/logo.png" alt="Nomadic Way Tour — Explore Mongolia your way"></div>
-  <div><b>Nomadic Way Tour</b><br><span data-i="foot_city"></span><br>☎ <span class="nw">9524-0234</span>, <span class="nw">9007-1119</span><br>nomadicway.com</div>
-  <div><span class="tg">EXPLORE MONGOLIA YOUR WAY</span><br>© 2026 Nomadic Way Tour</div>
+  <div><div class="lg"><img src="img/emblem.png" alt=""><div><b style="margin:0">Nomadic Way Tour</b><span>Explore the world your way</span></div></div><p data-i="foot_p"></p></div>
+  <div><b data-i="foot_d"></b><a href="#tours" data-go="kr" data-i="d_kr"></a><a href="#tours" data-go="jp" data-i="d_jp"></a><a href="#tours" data-go="cn" data-i="d_cn"></a><a href="#tours" data-go="mn" data-i="d_mn"></a></div>
+  <div><b data-i="n_contact"></b><a href="tel:95240234">☎ 9524-0234</a><a href="tel:90071119">☎ 9007-1119</a><span data-i="u_city"></span></div>
+  <div class="cp">© 2026 Nomadic Way Tour</div>
 </div></footer>
-<nav class="quick"><a class="w" href="#dom" id="wl"><b id="wc">0</b><span data-i="q_saved"></span></a><a href="#book" data-i="nav_book"></a><a href="tel:95240234">9524-0234</a><a href="tel:90071119">9007-1119</a><a href="#top" data-i="q_top"></a></nav>
-<div class="mbar"><a class="btn" href="tel:95240234">☎ 9524-0234</a><a class="btn gold" href="tel:90071119">☎ 9007-1119</a></div>
+<div class="mbar"><a class="btn navy" href="tel:95240234">☎ 9524-0234</a><a class="btn" href="#contact" data-i="n_book"></a></div>
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="dlg" id="dlg"></div></div>
 
-<style id="doorstep">
-/* Doorstep Store look: calm off-white, ink, one deep-green accent, Unbounded + Golos Text, pill controls, airy 4:5 tiles */
-:root{--bg:light-dark(#f6f6f4,#141515);--bg2:light-dark(#ecebe6,#1c1d1e);--ink:light-dark(#1c1d1f,#ecece8);--soft:light-dark(#6d6f72,#9a9c9a);--line:light-dark(#e3e3df,#2c2e2e);--card:light-dark(#fff,#1c1d1e);--navy:light-dark(#1c1d1f,#ecece8);--gold:light-dark(#2f4b45,#9cc2b8);--gold2:light-dark(#2f4b45,#9cc2b8);--cream:light-dark(#e8e6df,#25241f);--on:light-dark(#fff,#102020);--disp:"Unbounded","Noto Sans KR",system-ui,sans-serif}
-body{font:15px/1.6 "Golos Text","Noto Sans KR",system-ui,sans-serif;letter-spacing:0}
-h1,h2,h3{font-family:var(--disp);font-weight:500;letter-spacing:-.005em}
-.shead h2{font-size:clamp(22px,2.6vw,30px)}.shead p{font-size:14px}
-.sec{padding:clamp(36px,5vw,64px) 0}.sec.alt{background:transparent;border-top:1px solid var(--line)}
-.btn{border-radius:999px;background:var(--ink);color:var(--bg);font-weight:500;min-height:44px;padding:10px 22px}
-.btn.gold{background:var(--gold);color:var(--on)}.btn.line{border:1px solid var(--line);background:transparent;color:var(--ink)}
-.btn:hover{filter:none;opacity:.88}
-:focus-visible{outline:2px solid var(--gold)}
-/* header */
-.util{background:var(--bg);color:var(--soft);border-bottom:1px solid var(--line);font-size:12.5px}
-.util a{color:var(--ink);font-weight:500}
-.langs{border:1px solid var(--line)}.langs button{color:var(--soft);font-weight:500}.langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.hdr{background:var(--bg)}
-.logo img{background:transparent;padding:0;height:40px}
-.logo b{font:600 18px var(--disp);letter-spacing:.02em}.logo small{font:500 10px "Golos Text",sans-serif;letter-spacing:.32em;color:var(--soft)}
-.search{border:1px solid var(--line);background:var(--card);padding-left:18px}.search:has(input:focus),:root[data-theme=dark] .search{border-color:var(--ink)}
-.search button{background:var(--ink);color:var(--bg)}
-.hcall a{font-weight:600}
-.gnb{font-weight:500;gap:4px 22px}.gnb a{color:var(--soft);border-bottom-width:2px}.gnb a:hover{color:var(--ink);border-color:var(--ink)}
-/* banner + chips */
-.slides{border-radius:8px}.slide .cap{background:linear-gradient(transparent,rgba(20,21,21,.72))}
-.slide .cap small{background:#f6f6f4;color:#1c1d1f;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:11px;border-radius:999px;padding:4px 10px}
-.slide h2{font-weight:500}
-.bnav{background:rgba(246,246,244,.92);color:#1c1d1f;right:calc(max(4vw,16px) + 14px)}.bnav button{color:#1c1d1f}
-.cat{font-weight:500;color:var(--soft);border-radius:999px}.cat i{background:var(--bg2);width:60px;height:60px}
-.cat[aria-pressed=true]{border-color:transparent;color:var(--ink)}.cat[aria-pressed=true] i{background:var(--ink)}.cat[aria-pressed=true] svg *{stroke:var(--bg);fill:var(--bg)}
-/* badges */
-.bd,.reg{border-radius:999px;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px}
-.bd{background:var(--card);color:var(--ink);border:1px solid var(--line)}.bd.g{background:var(--gold);color:var(--on);border-color:transparent}.bd.o{color:var(--soft)}
-.reg{background:rgba(246,246,244,.94);color:#1c1d1f;left:10px;top:10px;bottom:auto}
-.pc .badges{order:0}
-/* product cards like Doorstep tiles */
-.grid{gap:32px 20px}
-.pc{gap:6px}.pc .th{aspect-ratio:4/5;border-radius:6px}
-.pc h3{font:500 15px/1.4 "Golos Text","Noto Sans KR",sans-serif;margin-top:4px}
-.pc .tags{font-size:12.5px;color:var(--soft)}.pc .meta{font-size:13px}
-.pc .pp{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}.pc .pp b{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
-.pc .pp a{border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:7px 14px;line-height:1.2}.pc .pp a:hover{background:var(--ink);color:var(--bg)}
-.heart{background:rgba(246,246,244,.94)}
-.fbar button{border-radius:999px;color:var(--soft);font-weight:500;min-height:38px}.fbar button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-/* panels */
-.feat,.spot,.car,.plan,.tips details,form.bf,.phones a{border-radius:8px;border-color:var(--line);background:var(--card)}
-.feat .pic,.spot img,.car img{border-radius:0}
-.feat h3,.spot h3,.car h3{font-weight:500}
-.sub,.kind{color:var(--soft)!important;font:500 11px "Golos Text",sans-serif!important;letter-spacing:.08em;text-transform:uppercase}
-.spec dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.stabs button{font-weight:500;border-bottom-width:2px}.stabs button[aria-selected=true]{border-color:var(--ink)}
-.ptabs button{font-weight:500;background:var(--bg)}.ptabs button[aria-selected=true]{background:var(--card);border-color:var(--ink)}
-.tl time{color:var(--ink);font-family:var(--disp);font-weight:500;font-size:15px}.tl i::before{background:var(--gold)}
-.warn,.tip,.out{background:var(--bg2)}
-.feats span,.chips span{background:var(--bg2);font-weight:500}
-.thumbs{background:var(--card)}.thumbs button[aria-pressed=true]{border-color:var(--ink)}
-.gal img{border-radius:6px}
-.tips summary::after{color:var(--ink)}
-.phones i{background:var(--bg2);color:var(--ink)}.phones a b{font-family:var(--disp);font-weight:500;font-size:22px}
-.why div{background:var(--bg2)}
-label{font-weight:500;color:var(--soft);font-size:13px}
-input,select,textarea{border-radius:6px;background:var(--bg)}
-/* dialog */
-.dlg{border-radius:10px;background:var(--card)}.dlg h2{font-weight:500}
-.ptab th{background:var(--bg2);font-weight:500;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
-.days{border-radius:8px}.days .dn{color:var(--ink);font-family:var(--disp);font-weight:500;font-size:13px}
-/* footer + quick bars */
-footer{background:var(--bg);color:var(--soft);border-top:1px solid var(--line)}footer b{color:var(--ink)}
-footer .lg{background:transparent;padding:0}footer .tg{color:var(--soft);font:500 11px "Golos Text",sans-serif;letter-spacing:.2em}
-:root[data-theme=dark] footer .lg,:root:not([data-theme=light]) footer .lg{background:#f6f6f4;border-radius:8px;padding:6px 10px}
-@media(prefers-color-scheme:light){:root:not([data-theme=dark]) footer .lg{background:transparent;padding:0}}
-.quick{border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.08)}.quick a{width:78px;font-weight:500}.quick .w b{color:var(--ink);font-family:var(--disp)}
-.mbar{background:var(--bg)}
-@media(max-width:600px){.bnav{top:12px;bottom:auto;right:calc(max(4vw,16px) + 10px)}.slide .cap{padding:18px}}
-</style>
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// ===== Google Sheets (4 файл). ID-г солих бол энд солино. =====
+const SHEETS={
+  kr:'1oNW4wPoP0riIwIXWfjAqlx4D8E76l3GC88nxdMrLLWA',
+  jp:'1BeEYVcjuf5P4Ot8sKFbX9qe0h0gd72jMN7OhGqNPzNM',
+  cn:'1Nqm244RzwOqbXIW8VqVGhC5x0kktC9HjFlrVTcFJ4q4',
+  mn:'1ndIyxKqVJozs-de0aG5Jo0Ugq5JasDaAgepUma0h15g'
+};
+const ORDER=['kr','jp','cn','mn'];
 const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LANGS=['mn','en','ko','ja','zh'];
 let lang='mn';
-const L=o=>o==null?'':typeof o==='string'?o:(o[lang]??o.mn);
-const B='<b class="nw">9524-0234</b>, <b class="nw">9007-1119</b>';
 
-// ---------- UI strings ----------
+// ===== UI strings =====
 const T={
-mn:{nav_kr:'Солонгос багц',nav_tips:'Хайнаны зөвлөмж',kr_h:'Солонгос аялагчдад зориулсан багц',kr_p:'Солонгос хэлтэй хөтөч, хувийн машинтай бүлгийн аялал',tips_h:'Хайнан аяллын зөвлөмж',tips_p:'Явахаасаа өмнө заавал уншаарай',m_itin:'Өдөр бүрийн хөтөлбөр',m_hotels:'Зочид буудал',m_inc:'Үнэд багтсан',m_exc:'Үнэд багтаагүй',m_opts:'Нэмэлт төлбөртэй үйлчилгээ',m_close:'Хаах',og_k:'Солонгос багц',dn:n=>n+'-р өдөр',from:v=>v+'-өөс',p_date:'Хөдлөх өдөр',p_ad:'Том хүн',p_ch:'3–11 нас (оргүй)',m_price:'Үнэ',util_l:'Explore Mongolia your way — Монгол болон гадаад аялал',util_r:'Захиалга, лавлах:',search_ph:'Аялал хайх: Говь, Хөвсгөл, Япон…',search_lbl:'Хайх',hcall:'Захиалгын утас',
- nav_feat:'Онцлох аялал',nav_spots:'Танилцуулга',nav_dom:'Дотоодын аялал',nav_intl:'Гадаад аялал',nav_winter:'Өвлийн аялал',nav_cars:'Тээврийн хэрэгсэл',nav_book:'Захиалах',nav_contact:'Холбоо барих',
- feat_h:'Онцлох аялал',feat_p:'Энэ өвлийн хамгийн их эрэлттэй, амралтын өдрийн аялал',feat_b1:'Өвлийн онцлох',feat_b2:'Хөтөчтэй',feat_b3:'Дотоод',feat_title:'Цастай тайгын аялал — 1 шөнө 2 өдөр',feat_tags:'#МоринЧарга #Хорхог #МодонБаня #ТүүдэгГал #ГэрБүлээрээ',
- price:'Үнэ лавлах',btn_book:'Захиалах',btn_plan:'Хөтөлбөр харах',plan_h:'Онцлох аяллын хөтөлбөр',plan_p:'Цагийн хуваарь цаг агаар, замын нөхцөлөөс хамаарч өөрчлөгдөж болно',inc_h:'Үнэд багтсан',exc_h:'Үнэд багтаагүй',
- warn:'<b>Анхаар:</b> Өвлийн шөнө −30°C хүртэл хүйтэрдэг. Дулаан гутал, дотуур хувцас, малгай, бээлий заавал авчирна уу.',
- spots_h:'Танилцуулга',spots_p:'Манай аялалд байрлах зочид буудал, гэр бааз болон алдартай үзвэр газрууд',tab_stay:'Буудал, бааз',tab_spot:'Үзвэр газрууд',tab_show:'Урлагийн тоглолт',fac:'Үйлчилгээ',show_h:'«Цагаан лавай» чуулгын үндэсний урлагийн тоглолт',show_p:'Морин хуур, лимбэ, ятга, уртын дуу, бүжиг, уран нугаралт, бөөгийн бүжиг, Их Монгол улсын үеийн хувцасны тоглолт — Монголын урлагийг нэг дор үзэх 1 цаг орчим үргэлжлэх тоглолт. Аялалд нэмэлт хөтөлбөрөөр захиалах боломжтой.',room:'Өрөө',used:'Аялал',
- dom_h:'Дотоодын аялал',dom_p:'Монгол орны үзэсгэлэнт газруудаар',intl_h:'Гадаад аялал',intl_p:'Виз, нислэг, зочид буудал, хөтөчтэй багц аялал. Нислэгийн өдөр, үнийг утсаар лавлана уу',
- cars_h:'Тээврийн хэрэгсэл',cars_p:'Нисэх буудлаас тосох, хүргэх, хот болон ойролцоох аялалд зориулсан машин, мэргэжлийн жолооч',cars_note:'Говь зэрэг шороон замын урт аялалд Ланд Крузер, Пүргэн зэрэг 4x4 машин тусад нь гаргана. Захиалга:',car_btn:'Машин захиалах',tip:'Зөвлөгөө',
- contact_h:'Холбоо барих',contact_p:'Үнэ, суудлын тоо, хувийн аялал зохион байгуулах талаар залгаж лавлана уу.',ph1:'Утас / Viber',ph2:'Утас',
- why:[['Нутгийн хөтөч','Туршлагатай, найдвартай'],['Уян хатан','Хувийн болон бүлгийн аялал'],['Бүх улирал','Зун, өвлийн хөтөлбөр'],['Гадаад аялал','Виз, нислэг, буудал']],
- book_h:'Аялал захиалах',f_name:'Нэр',f_phone:'Утас',f_cnt:'Хүний тоо',f_tour:'Аялал',f_date:'Огноо',f_msg:'Нэмэлт хүсэлт',f_submit:'Захиалгын мэдээлэл бэлтгэх',f_err:'Нэр, утасны дугаараа бөглөнө үү.',
- f_info:'Энэ мессежийг '+B+' дугаар руу илгээж, эсвэл залгаж баталгаажуулна уу.',f_copy:'Мессеж хуулах',f_copied:'Хуулагдлаа ✓',f_fail:'Гараар хуулна уу',
- msg:(t,c,d,n,p,m)=>`Сайн байна уу, Nomadic Way Tour! ${t} аялалд ${c} хүн, ${d} өдөр явах хүсэлтэй байна. Нэр: ${n}, утас: ${p}. ${m}`,
- foot_city:'Улаанбаатар, Монгол',q_saved:'Хадгалсан',q_top:'▲ Дээш',empty:'Тохирох аялал олдсонгүй. Утсаар лавлана уу: '+B,book:'Захиалах ›',detail:'Дэлгэрэнгүй ›',
- og_f:'Онцлох аялал',og_d:'Дотоодын аялал',og_i:'Гадаад аялал',day:n=>n+'-р өдөр',seasons:{all:'Бүгд',winter:'Өвөл',summer:'Зун',autumn:'Намар'},yr:'Жилийн турш',
- dur:(n,d)=>n?`${n} шөнө ${d} өдөр`:'1 өдөр',
- sp:[['Хугацаа','1 шөнө 2 өдөр'],['Хөдлөх','Амралтын өдрүүдэд, Улаанбаатараас (огноог лавлана уу)'],['Зам','Хотоос 3 цаг орчим'],['Унаа','Дулаан микро автобус'],['Байр','Дулаан гэр / модон байшин'],['Хоол','4 удаа, хорхогийн оройн зоог']],
- inc:['Хот ⇄ аялалын газар унаа','1 хоногийн байр','4 удаагийн хоол','Хөтөч, морин чарга, баня'],exc:['Хувийн зардал, ундаа','Нэмэлт үйлчилгээ','Аяллын даатгал'],
- cats:{winter:'Өвлийн',gobi:'Говь',lake:'Нуур',horse:'Морин',culture:'Соёл',abroad:'Гадаад'}},
-en:{nav_kr:'Korean packages',nav_tips:'Hainan tips',kr_h:'Packages for Korean travellers',kr_p:'Group tours with a Korean-speaking guide and private vehicle',tips_h:'Hainan travel tips',tips_p:'Please read before you go',m_itin:'Day-by-day itinerary',m_hotels:'Hotels',m_inc:'Included',m_exc:'Not included',m_opts:'Optional extras',m_close:'Close',og_k:'Korean packages',dn:n=>'Day '+n,from:v=>'from '+v,p_date:'Departure',p_ad:'Adult',p_ch:'Child 3–11 (no bed)',m_price:'Price',util_l:'Explore Mongolia your way — Mongolia & international tours',util_r:'Booking & info:',search_ph:'Search tours: Gobi, Khuvsgul, Japan…',search_lbl:'Search',hcall:'Booking line',
- nav_feat:'Featured tour',nav_spots:'About',nav_dom:'Mongolia tours',nav_intl:'International',nav_winter:'Winter tours',nav_cars:'Vehicles',nav_book:'Book',nav_contact:'Contact',
- feat_h:'Featured tour',feat_p:'This winter’s most popular weekend getaway',feat_b1:'Winter pick',feat_b2:'Guided',feat_b3:'Mongolia',feat_title:'Snowy taiga escape — 2 days, 1 night',feat_tags:'#HorseSleigh #Khorkhog #WoodenSauna #Campfire #FamilyTrip',
- price:'Price on request',btn_book:'Book now',btn_plan:'See itinerary',plan_h:'Featured tour itinerary',plan_p:'Times may change with weather and road conditions',inc_h:'Included',exc_h:'Not included',
- warn:'<b>Note:</b> Winter nights can drop to −30°C. Please bring warm boots, thermal underwear, a hat and gloves.',
- spots_h:'About',spots_p:'The hotels and ger camps on our tours, and the famous places you will visit',tab_stay:'Hotels & camps',tab_spot:'Sights',tab_show:'Cultural show',fac:'Facilities',show_h:'Tsagaan Lavai Ensemble — traditional Mongolian show',show_p:'Horse-head fiddle, flute and zither, long song, folk dance, contortion, a shaman dance and costumes of the Great Mongol Empire — about an hour of Mongolian performing arts in one show. Add it to any tour as an option.',room:'Rooms',used:'Tours',
- dom_h:'Mongolia tours',dom_p:'Explore the most beautiful corners of Mongolia',intl_h:'International tours',intl_p:'Package tours with visa, flights, hotels and a guide. Call us for dates and prices',
- cars_h:'Vehicles',cars_p:'Private vehicles with professional drivers for airport transfers, city and nearby tours',cars_note:'Long off-road trips such as the Gobi use separate 4x4 vehicles (Land Cruiser, Russian UAZ van). Bookings:',car_btn:'Book this vehicle',tip:'Tip',
- contact_h:'Contact us',contact_p:'Call us about prices, seats or a private tour.',ph1:'Phone / Viber',ph2:'Phone',
- why:[['Local guides','Experienced and reliable'],['Flexible','Private and group tours'],['All seasons','Summer and winter programs'],['Abroad too','Visa, flights, hotels']],
- book_h:'Book a tour',f_name:'Name',f_phone:'Phone',f_cnt:'People',f_tour:'Tour',f_date:'Date',f_msg:'Special requests',f_submit:'Prepare booking message',f_err:'Please enter your name and phone number.',
- f_info:'Send this message to '+B+', or call to confirm your booking.',f_copy:'Copy message',f_copied:'Copied ✓',f_fail:'Please copy manually',
- msg:(t,c,d,n,p,m)=>`Hello Nomadic Way Tour! I would like to book "${t}" for ${c} people on ${d}. Name: ${n}, phone: ${p}. ${m}`,
- foot_city:'Ulaanbaatar, Mongolia',q_saved:'Saved',q_top:'▲ Top',empty:'No matching tours. Please call us: '+B,book:'Book ›',detail:'Details ›',
- og_f:'Featured',og_d:'Mongolia tours',og_i:'International',day:n=>'Day '+n,seasons:{all:'All',winter:'Winter',summer:'Summer',autumn:'Autumn'},yr:'All year',
- dur:(n,d)=>n?`${d} days, ${n} night${n>1?'s':''}`:'Day trip',
- sp:[['Duration','2 days, 1 night'],['Departure','Weekends from Ulaanbaatar (ask for dates)'],['Drive','About 3 hours from the city'],['Transport','Heated minibus'],['Stay','Warm ger / wooden cabin'],['Meals','4 meals incl. khorkhog dinner']],
- inc:['Round-trip transport','1 night accommodation','4 meals','Guide, horse sleigh, sauna'],exc:['Personal expenses, drinks','Optional extras','Travel insurance'],
- cats:{winter:'Winter',gobi:'Gobi',lake:'Lakes',horse:'Horses',culture:'Culture',abroad:'Abroad'}},
-ko:{nav_kr:'한국인 패키지',nav_tips:'하이난 여행 팁',kr_h:'한국인 전용 패키지',kr_p:'한국어 가이드와 전용 차량으로 편안한 단체 여행',tips_h:'하이난 여행 안내',tips_p:'출발 전 꼭 읽어 주세요',m_itin:'일자별 일정',m_hotels:'숙박',m_inc:'포함 사항',m_exc:'불포함 사항',m_opts:'선택 관광',m_close:'닫기',og_k:'한국인 패키지',dn:n=>n+'일차',from:v=>v+'~',p_date:'출발일',p_ad:'성인',p_ch:'3~11세 (노베드)',m_price:'요금',util_l:'Explore Mongolia your way — 몽골 및 해외 여행',util_r:'예약·문의:',search_ph:'여행 검색: 고비, 홉스골, 일본…',search_lbl:'검색',hcall:'예약 전화',
- nav_feat:'추천 여행',nav_spots:'소개',nav_dom:'몽골 여행',nav_intl:'해외 여행',nav_winter:'겨울 여행',nav_cars:'차량 정보',nav_book:'예약하기',nav_contact:'문의하기',
- feat_h:'추천 여행',feat_p:'이번 겨울 가장 인기 있는 주말 여행',feat_b1:'겨울 추천',feat_b2:'가이드 동행',feat_b3:'몽골',feat_title:'눈 덮인 타이가 여행 — 1박 2일',feat_tags:'#말썰매 #허르헉 #통나무사우나 #캠프파이어 #가족여행',
- price:'가격 문의',btn_book:'예약하기',btn_plan:'일정 보기',plan_h:'추천 여행 일정',plan_p:'일정은 날씨와 도로 상황에 따라 변경될 수 있습니다',inc_h:'포함 사항',exc_h:'불포함 사항',
- warn:'<b>안내:</b> 겨울밤은 영하 30°C까지 내려갑니다. 방한화, 내복, 모자, 장갑을 꼭 준비해 주세요.',
- spots_h:'소개',spots_p:'투어에서 머무는 호텔·게르캠프와 대표 관광지를 소개합니다',tab_stay:'호텔·게르캠프',tab_spot:'관광지',tab_show:'전통공연',fac:'부대시설',show_h:'차강 라바이 앙상블 몽골 전통공연',show_p:'마두금·림베(피리)·야탁(가야금) 연주, 오르팅 도(몽골 전통 긴 노래), 민속춤, 기예(콘토션), 샤먼 춤, 대몽골제국 시대 의상 공연까지 — 약 1시간 동안 몽골 공연 예술을 한자리에서 감상할 수 있습니다. 모든 투어에 선택관광으로 추가 가능합니다.',room:'객실',used:'이용 상품',
- dom_h:'몽골 여행',dom_p:'몽골의 아름다운 대자연 속으로',intl_h:'해외 여행',intl_p:'비자·항공·호텔·가이드 포함 패키지. 출발일과 가격은 전화로 문의해 주세요',
- cars_h:'차량 정보',cars_p:'공항 픽업·샌딩, 시내 투어, 근교 투어를 위한 전용 차량과 전문 기사',cars_note:'고비사막 등 비포장 장거리 투어는 4륜구동 차량(랜드크루저·푸르공 등)으로 별도 배차합니다. 예약 문의:',car_btn:'차량 예약 문의',tip:'팁',
- contact_h:'문의하기',contact_p:'가격, 좌석, 단독 투어에 대해 전화로 문의해 주세요.',ph1:'전화 / Viber',ph2:'전화',
- why:[['현지 가이드','경험 많고 믿을 수 있는'],['맞춤 여행','단독·단체 투어'],['사계절','여름·겨울 프로그램'],['해외 여행','비자·항공·호텔']],
- book_h:'여행 예약',f_name:'이름',f_phone:'연락처',f_cnt:'인원',f_tour:'여행 상품',f_date:'날짜',f_msg:'요청 사항',f_submit:'예약 메시지 만들기',f_err:'이름과 연락처를 입력해 주세요.',
- f_info:'이 메시지를 '+B+'(으)로 보내시거나 전화로 예약을 확정해 주세요.',f_copy:'메시지 복사',f_copied:'복사됨 ✓',f_fail:'직접 복사해 주세요',
+mn:{u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол',n_tours:'Аяллууд',n_visa:'Виз, зөвлөгөө',n_contact:'Холбоо барих',n_book:'Захиалах',
+ d_kr:'Солонгос',d_jp:'Япон',d_cn:'Хятад',d_mn:'Монгол',
+ h_kr:['БНСУ-ЫН АЯЛАЛ','Сөүлийн өнгө, Жэжүгийн далай','Ордон, ханок тосгон, K-pop, шопинг. Виз, нислэг, буудал, хөтөчтэй багц аялал.'],
+ h_jp:['ЯПОНЫ АЯЛАЛ','Фүжи уулын бэлд онсэн','Токиогийн гудамж, Киотогийн сүм, халуун рашаан. Визийн бичиг баримтад тусална.'],
+ h_cn:['ХЯТАДЫН АЯЛАЛ','Цагаан хэрэм, Хайнаны далай','Монгол иргэдэд визгүй. Бээжин, Шанхай, Хайнан руу ойрхон, хямд аялал.'],
+ h_mn:['ДОТООДЫН АЯЛАЛ','Монгол орноо зорь','Тэрэлж, Хөвсгөл, Говь. Гэр бааз, морь, нүүдэлчин айл. Гадаад зочдод 5 хэлээр.'],
+ more:'Аяллууд үзэх',call:'Залгах',
+ st_tours:'аялал',st_dest:'чиглэл',st_lang:'хэлээр үйлчилнэ',st_247:'утсаар зөвлөгөө',
+ dest_e:'Чиглэлүүд',dest_h:'Хаашаа аялах вэ?',dest_p:'Дөрвөн чиглэлийн аялал бүр виз, нислэг, буудал, хөтөчтэй. Сонгоод хөтөлбөрийг нь үзээрэй.',tcount:n=>n+' аялал',
+ tours_e:'Аяллын сонголтууд',tours_h:'Манай аяллууд',tours_p:'Үнэ, огноо, хөтөлбөрийг тогтмол шинэчилдэг.',all:'Бүгд',
+ from:'Үнэ',req:'Үнэ лавлах',detail:'Дэлгэрэнгүй',dur:(d,n)=>n?`${n} шөнө ${d} өдөр`:`${d} өдөр`,dn:n=>n+'-р өдөр',flight:'✈ Нислэгтэй',
+ loading:'Аяллуудыг ачаалж байна…',empty:'Энэ чиглэлийн аялал удахгүй нэмэгдэнэ. Утсаар лавлана уу: ',fail:'Аяллын мэдээллийг ачаалж чадсангүй. Утсаар лавлана уу: ',
+ m_itin:'Аяллын хөтөлбөр',m_inc:'Үнэд багтсан',m_exc:'Үнэд багтаагүй',m_dates:'Хөдлөх огноо',m_child:'Хүүхэд',m_book:'Энэ аяллыг захиалах',m_close:'Хаах',
+ visa_e:'Аялахын өмнө',visa_h:'Виз, анхаарах зүйл',visa_p:'Монгол иргэдэд зориулсан виз, бичиг баримт, төлбөр, интернэтийн зөвлөгөө.',vnote:'',src:'Эх сурвалж',
+ why_e:'Яагаад бид гэж',why_h:'Nomadic Way-г сонгох 6 шалтгаан',
+ why:[['Визийн зөвлөгөө','Бичиг баримт бүрдүүлэх, мэдүүлэх хугацааг эхнээс нь хамт төлөвлөнө.'],['Нэг дор бүгд','Нислэг, буудал, унаа, хөтөч, даатгалыг нэг багцаар.'],['Монгол хэлтэй хөтөч','Гадаадад монгол хэлээр тайлбарлах хөтөчтэй.'],['Ил тод үнэ','Үнэд юу багтсан, юу багтаагүйг аялал бүр дээр тодорхой бичнэ.'],['5 хэлээр','Монгол, англи, солонгос, япон, хятад хэлээр гадаад зочдыг Монголд хүлээн авна.'],['24/7 холбоотой','Аяллын үеэр ч утсаар холбогдож болно.']],
+ ct_e:'Холбогдох',ct_h:'Аяллаа хамт төлөвлөе',ct_p:'Үнэ, суудлын тоо, хувийн болон байгууллагын аяллын талаар залгаж лавлана уу.',ph1:'Утас / Viber',ph2:'Утас',
+ f_h:'Захиалгын хүсэлт',f_name:'Нэр',f_phone:'Утас',f_tour:'Аялал',f_date:'Огноо',f_cnt:'Хүний тоо',f_msg:'Нэмэлт хүсэлт',f_submit:'Захиалгын мессеж бэлтгэх',f_any:'Аялал сонгоогүй',
+ f_err:'Нэр, утасны дугаараа бөглөнө үү.',f_info:'Энэ мессежийг 9524-0234, 9007-1119 руу илгээх эсвэл залгаж баталгаажуулна уу.',f_copy:'Мессеж хуулах',f_copied:'Хуулагдлаа ✓',f_fail:'Гараар хуулна уу',
+ msg:(t,c,d,n,p,m)=>`Сайн байна уу, Nomadic Way Tour! «${t}» аялалд ${c} хүн, ${d} өдөр явах хүсэлтэй байна. Нэр: ${n}, утас: ${p}. ${m}`,
+ foot_p:'Солонгос, Япон, Хятад болон Монгол орны аялал. Виз, нислэг, буудал, хөтөчтэй багц аялал.',foot_d:'Чиглэлүүд'},
+en:{u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'Visa & tips',n_contact:'Contact',n_book:'Book',
+ d_kr:'Korea',d_jp:'Japan',d_cn:'China',d_mn:'Mongolia',
+ h_kr:['SOUTH KOREA TOURS','Seoul colours, Jeju seas','Palaces, hanok villages, K-pop and shopping. Packages with flights, hotels and a guide.'],
+ h_jp:['JAPAN TOURS','An onsen under Mt Fuji','Tokyo streets, Kyoto temples and hot springs. We help with your visa documents.'],
+ h_cn:['CHINA TOURS','The Great Wall and Hainan beaches','Beijing, Shanghai and Hainan: close, affordable trips.'],
+ h_mn:['MONGOLIA TOURS','Discover Mongolia','Terelj, Khuvsgul and the Gobi. Ger camps, horses and nomad families, guided in 5 languages.'],
+ more:'View tours',call:'Call',
+ st_tours:'tours',st_dest:'destinations',st_lang:'languages',st_247:'phone support',
+ dest_e:'Destinations',dest_h:'Where to next?',dest_p:'Every trip in our four destinations comes with visa help, flights, hotels and a guide.',tcount:n=>n+(n===1?' tour':' tours'),
+ tours_e:'Tour selection',tours_h:'Our tours',tours_p:'Prices, dates and itineraries are updated regularly.',all:'All',
+ from:'Price',req:'Price on request',detail:'Details',dur:(d,n)=>n?`${d} days / ${n} night${n>1?'s':''}`:`${d} day${d>1?'s':''}`,dn:n=>'Day '+n,flight:'✈ Flights incl.',
+ loading:'Loading tours…',empty:'Tours for this destination are coming soon. Call us: ',fail:'Could not load the tours. Please call: ',
+ m_itin:'Itinerary',m_inc:'Included',m_exc:'Not included',m_dates:'Departures',m_child:'Child',m_book:'Book this tour',m_close:'Close',
+ visa_e:'Before you go',visa_h:'Visa & travel tips',visa_p:'Visa, documents, payments and internet tips.',vnote:'This section is written in Mongolian for Mongolian passport holders.',src:'Source',
+ why_e:'Why us',why_h:'6 reasons to choose Nomadic Way',
+ why:[['Visa guidance','We plan your documents and application timeline with you.'],['All in one','Flights, hotels, transport, guide and insurance in one package.'],['Mongolian-speaking guides','A guide who explains everything in Mongolian abroad.'],['Clear prices','Every tour lists exactly what is and isn’t included.'],['5 languages','We welcome visitors to Mongolia in Mongolian, English, Korean, Japanese and Chinese.'],['24/7 contact','Reach us by phone even during your trip.']],
+ ct_e:'Get in touch',ct_h:'Let’s plan your trip',ct_p:'Call us about prices, seats, private or company tours.',ph1:'Phone / Viber',ph2:'Phone',
+ f_h:'Booking request',f_name:'Name',f_phone:'Phone',f_tour:'Tour',f_date:'Date',f_cnt:'Travellers',f_msg:'Requests',f_submit:'Prepare booking message',f_any:'Not decided',
+ f_err:'Please enter your name and phone number.',f_info:'Send this message to 9524-0234 or 9007-1119, or call us to confirm.',f_copy:'Copy message',f_copied:'Copied ✓',f_fail:'Please copy manually',
+ msg:(t,c,d,n,p,m)=>`Hello Nomadic Way Tour! I'd like to book "${t}" for ${c} people on ${d}. Name: ${n}, phone: ${p}. ${m}`,
+ foot_p:'Tours to Korea, Japan, China and across Mongolia, with visa help, flights, hotels and guides.',foot_d:'Destinations'},
+ko:{u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상품',n_visa:'비자·여행 팁',n_contact:'문의하기',n_book:'예약하기',
+ d_kr:'한국',d_jp:'일본',d_cn:'중국',d_mn:'몽골',
+ h_kr:['한국 여행','서울의 색, 제주의 바다','궁궐, 한옥마을, K-pop, 쇼핑. 항공·호텔·가이드 포함 패키지.'],
+ h_jp:['일본 여행','후지산 아래 온천','도쿄 거리, 교토 사원, 온천. 비자 서류 준비를 도와드립니다.'],
+ h_cn:['중국 여행','만리장성과 하이난 바다','베이징, 상하이, 하이난까지 가깝고 합리적인 여행.'],
+ h_mn:['몽골 여행','몽골을 만나다','테를지, 홉스골, 고비. 게르 캠프, 승마, 유목민 체험을 5개 언어로 안내합니다.'],
+ more:'상품 보기',call:'전화하기',
+ st_tours:'개 상품',st_dest:'개 여행지',st_lang:'개 언어 상담',st_247:'전화 상담',
+ dest_e:'여행지',dest_h:'어디로 떠나볼까요?',dest_p:'네 곳의 여행지 모두 비자 안내, 항공, 호텔, 가이드가 포함됩니다.',tcount:n=>n+'개 상품',
+ tours_e:'여행 상품',tours_h:'추천 여행',tours_p:'가격, 날짜, 일정은 수시로 업데이트됩니다.',all:'전체',
+ from:'요금',req:'가격 문의',detail:'자세히',dur:(d,n)=>n?`${n}박 ${d}일`:'당일',dn:n=>n+'일차',flight:'✈ 항공 포함',
+ loading:'상품을 불러오는 중…',empty:'이 지역 상품은 곧 추가됩니다. 전화 문의: ',fail:'상품 정보를 불러오지 못했습니다. 전화 문의: ',
+ m_itin:'일정',m_inc:'포함 사항',m_exc:'불포함 사항',m_dates:'출발일',m_child:'아동',m_book:'이 상품 예약하기',m_close:'닫기',
+ visa_e:'출발 전 확인',visa_h:'비자·여행 팁',visa_p:'비자, 서류, 결제, 인터넷 안내.',vnote:'이 안내는 몽골 여권 소지자를 위해 몽골어로 작성되었습니다.',src:'출처',
+ why_e:'선택 이유',why_h:'Nomadic Way를 선택하는 6가지 이유',
+ why:[['비자 안내','서류 준비와 신청 일정을 처음부터 함께 계획합니다.'],['원스톱','항공, 호텔, 차량, 가이드, 보험을 하나의 패키지로.'],['전문 가이드','현지 사정에 밝은 경험 많은 가이드.'],['투명한 가격','상품마다 포함·불포함 사항을 명확히 안내합니다.'],['5개 언어','몽골어, 영어, 한국어, 일본어, 중국어로 몽골 여행을 안내합니다.'],['24시간 연락','여행 중에도 전화로 연락할 수 있습니다.']],
+ ct_e:'문의',ct_h:'함께 여행을 계획해요',ct_p:'가격, 좌석, 단독·기업 투어는 전화로 문의해 주세요.',ph1:'전화 / Viber',ph2:'전화',
+ f_h:'예약 요청',f_name:'이름',f_phone:'연락처',f_tour:'여행 상품',f_date:'날짜',f_cnt:'인원',f_msg:'요청 사항',f_submit:'예약 메시지 만들기',f_any:'미정',
+ f_err:'이름과 연락처를 입력해 주세요.',f_info:'이 메시지를 9524-0234, 9007-1119로 보내시거나 전화로 예약을 확정해 주세요.',f_copy:'메시지 복사',f_copied:'복사됨 ✓',f_fail:'직접 복사해 주세요',
  msg:(t,c,d,n,p,m)=>`안녕하세요, Nomadic Way Tour! ${d}에 "${t}" 상품으로 ${c}명 예약하고 싶습니다. 이름: ${n}, 연락처: ${p}. ${m}`,
- foot_city:'몽골 울란바토르',q_saved:'찜 목록',q_top:'▲ 맨 위',empty:'조건에 맞는 상품이 없습니다. 전화 문의: '+B,book:'예약 ›',detail:'자세히 ›',
- og_f:'추천 여행',og_d:'몽골 여행',og_i:'해외 여행',day:n=>n+'일차',seasons:{all:'전체',winter:'겨울',summer:'여름',autumn:'가을'},yr:'연중',
- dur:(n,d)=>n?`${n}박 ${d}일`:'당일',
- sp:[['기간','1박 2일'],['출발','주말 울란바토르 출발 (날짜 문의)'],['이동','시내에서 약 3시간'],['교통','난방 미니버스'],['숙박','따뜻한 게르 / 통나무집'],['식사','4회, 허르헉 저녁 포함']],
- inc:['왕복 교통','1박 숙박','식사 4회','가이드, 말썰매, 사우나'],exc:['개인 경비, 음료','추가 옵션','여행자 보험'],
- cats:{winter:'겨울',gobi:'고비',lake:'호수',horse:'승마',culture:'문화',abroad:'해외'}}
+ foot_p:'한국, 일본, 중국 및 몽골 여행. 비자·항공·호텔·가이드 포함 패키지.',foot_d:'여행지'},
+ja:{u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours:'ツアー',n_visa:'ビザ・旅のヒント',n_contact:'お問い合わせ',n_book:'予約する',
+ d_kr:'韓国',d_jp:'日本',d_cn:'中国',d_mn:'モンゴル',
+ h_kr:['韓国ツアー','ソウルの彩り、済州の海','宮殿、韓屋村、K-POP、ショッピング。航空券・ホテル・ガイド付きパッケージ。'],
+ h_jp:['日本ツアー','富士山のふもとで温泉','東京の街、京都の寺、温泉。ビザ書類の準備もお手伝いします。'],
+ h_cn:['中国ツアー','万里の長城と海南の海','北京、上海、海南へ。近くてお得な旅。'],
+ h_mn:['モンゴル旅行','モンゴルへ出かけよう','テレルジ、フブスグル、ゴビ。ゲルキャンプ、乗馬、遊牧民の暮らしを5か国語でご案内。'],
+ more:'ツアーを見る',call:'電話する',
+ st_tours:'件のツアー',st_dest:'方面',st_lang:'か国語対応',st_247:'電話相談',
+ dest_e:'旅行先',dest_h:'次はどこへ？',dest_p:'4方面すべてのツアーにビザ案内、航空券、ホテル、ガイドが付きます。',tcount:n=>n+'件のツアー',
+ tours_e:'ツアー一覧',tours_h:'おすすめツアー',tours_p:'料金、日程、行程は随時更新しています。',all:'すべて',
+ from:'料金',req:'料金はお問い合わせ',detail:'詳しく',dur:(d,n)=>n?`${n}泊${d}日`:'日帰り',dn:n=>n+'日目',flight:'✈ 航空券込み',
+ loading:'ツアーを読み込み中…',empty:'この方面のツアーは近日追加予定です。お電話で：',fail:'ツアー情報を読み込めませんでした。お電話で：',
+ m_itin:'日程',m_inc:'含まれるもの',m_exc:'含まれないもの',m_dates:'出発日',m_child:'子ども',m_book:'このツアーを予約',m_close:'閉じる',
+ visa_e:'出発前に',visa_h:'ビザ・旅のヒント',visa_p:'ビザ、書類、支払い、インターネットの案内。',vnote:'この案内はモンゴル旅券をお持ちの方向けにモンゴル語で書かれています。',src:'出典',
+ why_e:'選ばれる理由',why_h:'Nomadic Wayが選ばれる6つの理由',
+ why:[['ビザ案内','書類の準備と申請スケジュールを最初から一緒に計画します。'],['すべておまかせ','航空券、ホテル、車両、ガイド、保険をひとつのパッケージに。'],['経験豊富なガイド','現地に詳しいガイドが同行します。'],['明確な料金','ツアーごとに含まれるもの・含まれないものを明記します。'],['5か国語','モンゴル語、英語、韓国語、日本語、中国語でモンゴル旅行をご案内。'],['24時間連絡可能','旅行中もお電話でつながります。']],
+ ct_e:'お問い合わせ',ct_h:'一緒に旅を計画しましょう',ct_p:'料金、空席、貸切・団体ツアーはお電話でお問い合わせください。',ph1:'電話 / Viber',ph2:'電話',
+ f_h:'予約リクエスト',f_name:'お名前',f_phone:'電話番号',f_tour:'ツアー',f_date:'日付',f_cnt:'人数',f_msg:'ご要望',f_submit:'予約メッセージを作成',f_any:'未定',
+ f_err:'お名前と電話番号を入力してください。',f_info:'このメッセージを9524-0234、9007-1119へ送るか、お電話で予約を確定してください。',f_copy:'メッセージをコピー',f_copied:'コピーしました ✓',f_fail:'手動でコピーしてください',
+ msg:(t,c,d,n,p,m)=>`こんにちは、Nomadic Way Tour様。${d}に「${t}」を${c}名で予約したいです。名前：${n}、電話：${p}。${m}`,
+ foot_p:'韓国、日本、中国、モンゴル国内のツアー。ビザ案内・航空券・ホテル・ガイド付き。',foot_d:'旅行先'},
+zh:{u_247:'24小时服务',u_city:'蒙古 乌兰巴托',n_tours:'线路',n_visa:'签证与贴士',n_contact:'联系我们',n_book:'预订',
+ d_kr:'韩国',d_jp:'日本',d_cn:'中国',d_mn:'蒙古',
+ h_kr:['韩国旅游','首尔的色彩，济州的大海','宫殿、韩屋村、K-pop与购物。含机票、酒店和导游的套餐。'],
+ h_jp:['日本旅游','富士山下泡温泉','东京街头、京都寺庙与温泉。协助准备签证材料。'],
+ h_cn:['中国旅游','长城与海南的大海','北京、上海、海南，近而实惠的旅行。'],
+ h_mn:['蒙古旅游','探索蒙古','特勒吉、库苏古尔、戈壁。蒙古包营地、骑马、游牧生活，五种语言服务。'],
+ more:'查看线路',call:'致电',
+ st_tours:'条线路',st_dest:'个目的地',st_lang:'种语言服务',st_247:'电话咨询',
+ dest_e:'目的地',dest_h:'下一站去哪儿？',dest_p:'四个目的地的线路均含签证指导、机票、酒店和导游。',tcount:n=>n+'条线路',
+ tours_e:'线路选择',tours_h:'精选线路',tours_p:'价格、日期和行程定期更新。',all:'全部',
+ from:'价格',req:'价格咨询',detail:'详情',dur:(d,n)=>n?`${d}天${n}晚`:'一日游',dn:n=>'第'+n+'天',flight:'✈ 含机票',
+ loading:'正在加载线路…',empty:'该目的地线路即将上线，请致电：',fail:'无法加载线路信息，请致电：',
+ m_itin:'行程',m_inc:'费用包含',m_exc:'费用不含',m_dates:'出发日期',m_child:'儿童',m_book:'预订此线路',m_close:'关闭',
+ visa_e:'出发前须知',visa_h:'签证与旅行贴士',visa_p:'签证、证件、支付和网络提示。',vnote:'此部分为蒙古护照持有人以蒙古语编写。',src:'来源',
+ why_e:'选择我们',why_h:'选择 Nomadic Way 的6个理由',
+ why:[['签证指导','从一开始就和您一起规划材料与申请时间。'],['一站式','机票、酒店、交通、导游和保险一个套餐搞定。'],['专业导游','熟悉当地的资深导游陪同。'],['价格透明','每条线路都写明包含与不包含的项目。'],['五种语言','用蒙古语、英语、韩语、日语、中文接待来蒙古的游客。'],['24小时联系','旅途中也能随时电话联系。']],
+ ct_e:'联系',ct_h:'一起规划您的旅行',ct_p:'价格、座位、私人或企业团请致电咨询。',ph1:'电话 / Viber',ph2:'电话',
+ f_h:'预订申请',f_name:'姓名',f_phone:'电话',f_tour:'线路',f_date:'日期',f_cnt:'人数',f_msg:'其他要求',f_submit:'生成预订信息',f_any:'未定',
+ f_err:'请填写姓名和电话。',f_info:'请将此信息发送至 9524-0234 或 9007-1119，或致电确认预订。',f_copy:'复制信息',f_copied:'已复制 ✓',f_fail:'请手动复制',
+ msg:(t,c,d,n,p,m)=>`您好，Nomadic Way Tour！我想预订「${t}」，${c}人，日期${d}。姓名：${n}，电话：${p}。${m}`,
+ foot_p:'韩国、日本、中国及蒙古境内旅游，含签证指导、机票、酒店和导游。',foot_d:'目的地'}
 };
-const t=k=>T[lang][k];
+const t=k=>T[lang][k]??T.en[k];
 
-// ---------- scenes ----------
-const P={
- taiga:{sky:['#0d1b2a','#e6c27a'],hill:'#5a7896',ground:'#eef4f8',sub:'pines'},
- khuvsgul:{sky:['#4f86c0','#d6e8f5'],hill:'#8fa9c2',ground:'#bfe3f2',sub:'ice'},
- gobi:{sky:['#e98b4a','#fbd59b'],hill:'#d89a5a',ground:'#f0c27a',sub:'dunes'},
- beijing:{sky:['#c98b5a','#f6dcae'],hill:'#7d8a6a',ground:'#9aa47a',sub:'wall'},
- thai:{sky:['#2f8fd0','#bfe7f5'],hill:'#4f9a6a',ground:'#6fb88a',sub:'beach'},
- viet:{sky:['#7fb4cf','#e7f1ec'],hill:'#8fb3a8',ground:'#3f8f8a',sub:'karst'},
- japan:{sky:['#7fa7d8','#f6e3ea'],hill:'#a9b8d0',ground:'#9cc59a',sub:'fuji'},
- seoul:{sky:['#e59a6a','#f8d9b4'],hill:'#7a7f9a',ground:'#5b6c8a',sub:'city'},
- baikal:{sky:['#3e6fa6','#cfe6f5'],hill:'#6a8aa8',ground:'#e9f3f8',sub:'baikal'},
- hotel:{sky:['#3b6fa8','#e8eef6'],hill:'#8fa3bb',ground:'#cfd8e3',sub:'hotel'},
- camp:{sky:['#4a8ac4','#dcecf7'],hill:'#7f9e7a',ground:'#a9c48f',sub:'camp'},
- hainan:{sky:['#1f8fd6','#c9ecf7'],hill:'#5aa37a',ground:'#f3e2b3',sub:'resort'}
+// ===== illustrations (used when a tour has no photo) =====
+const svg=s=>`url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500' preserveAspectRatio='xMidYMid slice'>${s}</svg>`).replace(/'/g,'%27')}")`;
+const ART={
+kr:svg(`<defs><linearGradient id='a' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1b1464'/><stop offset='.6' stop-color='#5b2a86'/><stop offset='1' stop-color='#ff6a7a'/></linearGradient></defs><rect width='800' height='500' fill='url(#a)'/><g fill='#fff' opacity='.8'><circle cx='90' cy='60' r='1.6'/><circle cx='230' cy='110' r='1.2'/><circle cx='370' cy='40' r='1.4'/><circle cx='700' cy='80' r='1.6'/><circle cx='610' cy='150' r='1.1'/></g><circle cx='640' cy='120' r='46' fill='#ffd6a5' opacity='.9'/><path d='M0 360 Q160 290 330 330 T620 300 T800 320 V500 H0Z' fill='#2b1d5c'/><g transform='translate(520 120)'><rect x='-4' y='40' width='8' height='190' fill='#e8e6f5'/><rect x='-22' y='60' width='44' height='22' rx='10' fill='#ffd166'/><rect x='-2' y='0' width='4' height='42' fill='#ccc'/></g><path d='M470 352 Q520 300 580 352Z' fill='#2b1d5c'/><g fill='#3d2a7a'><rect x='40' y='300' width='50' height='80'/><rect x='100' y='270' width='38' height='110'/><rect x='690' y='280' width='48' height='100'/><rect x='745' y='310' width='40' height='70'/></g><g fill='#ffd166' opacity='.8'><rect x='50' y='315' width='6' height='6'/><rect x='70' y='335' width='6' height='6'/><rect x='110' y='290' width='6' height='6'/><rect x='120' y='320' width='6' height='6'/><rect x='705' y='300' width='6' height='6'/><rect x='720' y='330' width='6' height='6'/></g><g transform='translate(260 360)'><path d='M-190 40 Q0 -30 190 40 L170 50 L-170 50Z' fill='#141038'/><rect x='-150' y='50' width='300' height='70' fill='#b3263a'/><path d='M-160 50 H160' stroke='#0e7c66' stroke-width='8'/><g fill='#141038'><rect x='-120' y='70' width='30' height='50'/><rect x='-15' y='70' width='30' height='50'/><rect x='90' y='70' width='30' height='50'/></g><rect x='-200' y='120' width='400' height='30' fill='#141038'/></g>`),
+jp:svg(`<defs><linearGradient id='a' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ff9a8b'/><stop offset='.55' stop-color='#ffc3a0'/><stop offset='1' stop-color='#ffe5c2'/></linearGradient></defs><rect width='800' height='500' fill='url(#a)'/><circle cx='590' cy='150' r='60' fill='#ff5e57' opacity='.85'/><path d='M120 420 L360 150 Q400 120 440 150 L680 420Z' fill='#4a5d8f'/><path d='M360 150 Q400 120 440 150 L478 194 L452 184 L430 206 L404 182 L382 208 L356 186 L322 196Z' fill='#fff'/><path d='M0 400 Q200 370 400 400 T800 395 V500 H0Z' fill='#3e7d6b'/><path d='M0 440 Q240 420 480 445 T800 440 V500 H0Z' fill='#2c5e50'/><g transform='translate(640 330)' fill='#d7263d'><rect x='-70' y='-80' width='140' height='14' rx='4'/><rect x='-58' y='-58' width='116' height='9'/><rect x='-50' y='-66' width='13' height='160'/><rect x='37' y='-66' width='13' height='160'/></g><g fill='#ffb7c5'><circle cx='80' cy='290' r='34'/><circle cx='120' cy='260' r='30'/><circle cx='50' cy='250' r='26'/><circle cx='150' cy='300' r='22'/><circle cx='210' cy='330' r='14'/></g><path d='M100 300 L105 420' stroke='#6b3e26' stroke-width='9'/>`),
+cn:svg(`<defs><linearGradient id='a' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f6c453'/><stop offset='.6' stop-color='#f48c3c'/><stop offset='1' stop-color='#c2402a'/></linearGradient></defs><rect width='800' height='500' fill='url(#a)'/><circle cx='170' cy='130' r='54' fill='#fff3c4' opacity='.9'/><path d='M0 300 L120 220 L230 280 L360 180 L500 270 L620 200 L800 290 V500 H0Z' fill='#8a4a3a' opacity='.7'/><path d='M0 360 L150 290 L280 340 L420 260 L560 330 L700 280 L800 320 V500 H0Z' fill='#5e2f2a'/><path d='M0 372 L150 302 L280 352 L420 272 L560 342 L700 292 L800 332' fill='none' stroke='#e8c58c' stroke-width='12'/><g fill='#e8c58c'><rect x='140' y='272' width='22' height='26'/><rect x='410' y='242' width='22' height='26'/><rect x='690' y='262' width='22' height='26'/></g><path d='M0 420 Q400 380 800 420 V500 H0Z' fill='#3b1e1e'/><g transform='translate(600 150)' fill='#7a1f1f'><path d='M-60 0 Q0 -26 60 0 L50 6 L-50 6Z'/><rect x='-34' y='6' width='68' height='34'/><path d='M-52 40 Q0 18 52 40 L44 46 L-44 46Z'/><rect x='-28' y='46' width='56' height='34'/><path d='M-46 80 Q0 60 46 80 L40 86 L-40 86Z'/><rect x='-22' y='86' width='44' height='40'/><rect x='-2' y='-30' width='4' height='30'/></g>`)
 };
-const pine=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-120 L-26-60 L-14-60 L-38-10 L-20-10 L-46 40 L46 40 L20-10 L38-10 L14-60 L26-60Z" fill="#1d4a38"/><path d="M0-120 L-12-92 L12-92Z M-10-64 L-22-52 L22-52 L10-64Z M-16-14 L-34 0 L34 0 L16-14Z" fill="#f4f8fb"/></g>`;
-const ger=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 0h68v22h-68z" fill="#f2ede4"/><path d="M-38 1Q0-26 38 1Z" fill="#fff"/><path d="M-34 8h68M-34 15h68" stroke="#c43a2c" stroke-width="2"/><rect x="-7" y="6" width="14" height="16" fill="#d7392a"/><rect x="12" y="-20" width="4" height="12" fill="#555"/></g>`;
-const subs={
- pines:()=>[[40,215,.5],[90,232,.7],[330,222,.6],[372,238,.75],[190,200,.32],[215,202,.36],[150,205,.3]].map(a=>pine(...a)).join('')+ger(255,222,1)+`<g transform="translate(120 238)"><rect x="-26" y="-8" width="40" height="10" rx="2" fill="#d7392a"/><path d="M-30 4h52" stroke="#3a2a20" stroke-width="2.5"/><path d="M20-6 Q34-16 46-10 L52-20 L57-17 L50-4 V6 M24-2V8M44-2V8" stroke="#5a3a26" stroke-width="5" fill="none"/></g>`,
- ice:()=>`<path d="M0 200 L400 200 L400 250 L0 250Z" fill="#9fd3ea"/><g fill="#e6f6fd" stroke="#7fbcd6" stroke-width="2"><path d="M80 205 l20-40 l22 40z"/><path d="M260 205 l14-30 l18 30z"/><path d="M300 205 l10-22 l14 22z"/></g><path d="M40 225 L160 215 M200 235 L330 222" stroke="#fff" stroke-width="2"/>`+ger(60,192,.7),
- dunes:()=>`<path d="M0 190 Q100 120 200 170 Q290 110 400 160 V250 H0Z" fill="#e3a55c"/><path d="M0 215 Q120 170 230 205 T400 195 V250 H0Z" fill="#f5cf8a"/>`+[150,200].map((x,i)=>`<g transform="translate(${x} ${200+i*5}) scale(${1-i*.2})" fill="#7a4b2a"><path d="M-20-10 q6-16 14-4 q6-14 14 0 q6 0 10-12 l6 2 q-4 16-12 18 v18 h-5 v-14 h-22 v14 h-5Z"/></g>`).join(''),
- wall:()=>`<path d="M0 205 L60 180 L120 195 L180 160 L240 175 L300 140 L400 165" stroke="#b49a74" stroke-width="16" fill="none" stroke-linejoin="round"/><path d="M0 197 L60 172 L120 187 L180 152 L240 167 L300 132 L400 157" stroke="#8d7556" stroke-width="4" stroke-dasharray="6 5" fill="none"/><g fill="#9c8361"><rect x="172" y="132" width="18" height="26"/><rect x="292" y="112" width="18" height="26"/></g>`,
- beach:()=>`<rect y="185" width="400" height="30" fill="#2bb3c8"/><path d="M0 210 Q200 196 400 212 V250 H0Z" fill="#f4dfae"/><g transform="translate(90 215)"><path d="M0 0 Q6-50 22-90" stroke="#7a5532" stroke-width="7" fill="none"/><g fill="#2f8a4f"><path d="M22-90 q-40-8 -56 14 q30-12 56-14Z"/><path d="M22-90 q40-10 56 12 q-30-12 -56-12Z"/><path d="M22-90 q-14-30 -40-30 q24 12 40 30Z"/><path d="M22-90 q20-30 46-26 q-28 8 -46 26Z"/></g></g><path d="M240 230 q20-18 40 0Z" fill="#d7392a"/>`,
- karst:()=>`<rect y="175" width="400" height="75" fill="#3f8f8a"/><g fill="#2f5d4a"><path d="M40 190 Q50 90 80 95 Q105 100 110 190Z"/><path d="M150 190 Q165 60 200 70 Q228 80 230 190Z"/><path d="M270 190 Q280 120 300 118 Q322 122 330 190Z"/></g><path d="M120 222 h70 l-10 12 h-50Z" fill="#7a4b2a"/><path d="M150 222 V190 L178 214Z" fill="#e8c766"/>`,
- fuji:()=>`<path d="M60 200 L170 90 Q200 76 230 90 L340 200Z" fill="#6c7fa6"/><path d="M170 90 Q200 76 230 90 L250 112 L230 106 L215 118 L200 104 L185 118 L170 106 L150 112Z" fill="#fff"/><g transform="translate(330 205)" fill="#d7392a"><rect x="-26" y="-36" width="52" height="6"/><rect x="-22" y="-28" width="44" height="4"/><rect x="-18" y="-30" width="5" height="34"/><rect x="13" y="-30" width="5" height="34"/></g><g fill="#f4b6c8"><circle cx="50" cy="175" r="16"/><circle cx="70" cy="165" r="14"/><circle cx="35" cy="160" r="12"/></g>`,
- city:()=>`<g fill="#3d4f6e"><rect x="40" y="150" width="34" height="60"/><rect x="80" y="130" width="28" height="80"/><rect x="290" y="140" width="36" height="70"/><rect x="332" y="160" width="30" height="50"/><rect x="250" y="165" width="34" height="45"/></g><g transform="translate(180 210)"><rect x="-4" y="-120" width="8" height="120" fill="#e8e3d8"/><rect x="-14" y="-110" width="28" height="16" rx="6" fill="#d4af37"/><rect x="-2" y="-150" width="4" height="32" fill="#ccc"/></g><path d="M0 225 Q200 212 400 225" stroke="#7aa0c8" stroke-width="6" fill="none"/>`,
- hotel:()=>`<rect x="140" y="70" width="120" height="140" fill="#0d1b2a"/><g fill="#e6c27a">${[85,105,125,145,165,185].map(y=>[152,172,192,212,232].map(x=>`<rect x="${x}" y="${y}" width="12" height="10" opacity="${(x+y)%3?.95:.45}"/>`).join('')).join('')}</g><rect x="185" y="192" width="30" height="18" fill="#d4af37"/><rect x="60" y="140" width="60" height="70" fill="#3d4f6e"/><rect x="285" y="125" width="70" height="85" fill="#3d4f6e"/>`,
- camp:()=>[[90,205,.9],[170,200,1.1],[255,205,.9],[330,210,.75]].map(a=>ger(...a)).join(''),
- resort:()=>`<g fill="#e9eef3"><path d="M250 195 V95 Q262 70 274 95 V195Z"/><path d="M285 195 V110 Q296 88 307 110 V195Z"/></g><g stroke="#c6d3df" stroke-width="1.5">${[105,120,135,150,165,180].map(y=>`<path d="M252 ${y}h20M287 ${y}h18"/>`).join('')}</g><rect y="188" width="400" height="22" fill="#19b0c9"/><path d="M0 206 Q200 194 400 208 V250 H0Z" fill="#f3e2b3"/><g transform="translate(70 222)"><path d="M0 0 Q4-44 18-80" stroke="#7a5532" stroke-width="6" fill="none"/><g fill="#2f8a4f"><path d="M18-80 q-36-6 -50 12 q26-10 50-12Z"/><path d="M18-80 q36-8 50 10 q-26-10 -50-10Z"/><path d="M18-80 q-12-26 -36-26 q22 10 36 26Z"/></g></g><path d="M160 228 q18-16 36 0Z" fill="#d4af37"/><path d="M178 228 v-22" stroke="#555" stroke-width="2"/>`,
- baikal:()=>`<path d="M0 195 L400 195 L400 250 L0 250Z" fill="#7ec8e3"/><g fill="#d9f1fb" stroke="#86c3dd" stroke-width="2"><path d="M50 230 l30-30 l40 26z"/><path d="M230 240 l24-34 l34 30z"/></g><path d="M20 215 L140 205 M170 225 L360 212" stroke="#fff" stroke-width="2"/>`
+const IMG={mn:'img/valley.jpg'};
+const bgOf=(k,url)=>url?`url("${String(url).replace(/"/g,'%22').replace(/'/g,'%27')}")`:(IMG[k]?`url("${IMG[k]}")`:ART[k]);
+
+// ===== data =====
+let TOURS=[],ITIN={},VISA={},loaded=false,failed=false;
+const csv=text=>{const rows=[];let row=[],f='',q=false;for(let i=0;i<text.length;i++){const c=text[i];if(q){if(c==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'){row.push(f);rows.push(row);row=[];f=''}else if(c!=='\r')f+=c}if(f||row.length){row.push(f);rows.push(row)}
+  const h=(rows.shift()||[]).map(s=>s.trim());return rows.filter(r=>r.some(v=>v.trim())).map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]||'').trim()])))};
+const sheetURL=(id,tab)=>`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(tab)}&_=${Date.now()}`;
+const get=(id,tab)=>fetch(sheetURL(id,tab)).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(s=>{if(/^\s*</.test(s))throw new Error('not csv');return csv(s)});
+const F=(r,base)=>{for(const l of [lang,'en','mn']){const v=r[`${base} (${l})`];if(v)return v}return r[base]||''};
+const yes=v=>/^(тийм|yes|true|1|✓)$/i.test(String(v).trim());
+const num=v=>{const n=parseInt(String(v).replace(/[^\d]/g,''),10);return isNaN(n)?0:n};
+const list=v=>String(v||'').split(/[;\n]/).map(s=>s.trim()).filter(Boolean);
+
+const load=()=>Promise.allSettled(ORDER.map(k=>Promise.all([get(SHEETS[k],'Аяллууд'),get(SHEETS[k],'Хөтөлбөр').catch(()=>[]),get(SHEETS[k],'Виз ба зөвлөгөө').catch(()=>[])]).then(([tr,it,vi])=>{
+  tr.filter(r=>r.ID&&yes(r['Харуулах'])).forEach(r=>TOURS.push({k,r}));
+  it.forEach(r=>{(ITIN[r.ID]=ITIN[r.ID]||[]).push(r)});
+  VISA[k]=vi;
+}))).then(res=>{loaded=true;failed=res.every(x=>x.status==='rejected');
+  Object.values(ITIN).forEach(a=>a.sort((x,y)=>num(x['Өдөр'])-num(y['Өдөр'])));
+  TOURS.sort((a,b)=>ORDER.indexOf(a.k)-ORDER.indexOf(b.k));
+  render()});
+
+// ===== render =====
+let cur=0,timer=0,filter='',vk='kr',openId='';
+const tourTitle=x=>F(x.r,'Нэр');
+const price=x=>{const p=num(x.r['Үнэ ₮']);return p?p.toLocaleString('en-US')+'₮':''};
+const durTxt=x=>{const d=num(x.r['Өдөр']),n=num(x.r['Шөнө']);return d?t('dur')(d,n):''};
+const PH='<a class="nw" href="tel:95240234">9524-0234</a>, <a class="nw" href="tel:90071119">9007-1119</a>';
+
+const renderHero=()=>{
+  const sl=ORDER.map(k=>{const [e,h,p]=t('h_'+k);return {k,e,h,p}});
+  $('slides').innerHTML=sl.map((s,i)=>`<div class="slide${i===cur?' on':''}" style='background-image:${bgOf(s.k)}' role="group" aria-roledescription="slide" aria-label="${i+1} / ${sl.length}"${i===cur?'':' aria-hidden="true"'}><div class="wrap"><div class="tx"><span class="eyebrow">${esc(s.e)}</span>${i===0?'<h1>':'<h2>'}${esc(s.h)}${i===0?'</h1>':'</h2>'}<p>${esc(s.p)}</p><div class="acts"><a class="btn" href="#tours" data-go="${s.k}">${esc(t('more'))} →</a><a class="btn ghost" href="tel:95240234">☎ ${esc(t('call'))}</a></div></div></div></div>`).join('');
+  $('thumbs').innerHTML=sl.map((s,i)=>`<button type="button" data-s="${i}" aria-label="${esc(t('d_'+s.k))}" aria-pressed="${i===cur}" style='background-image:${bgOf(s.k)}'></button>`).join('');
+  $('count').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${String(sl.length).padStart(2,'0')}`;
 };
-let gid=0;
-const scene=k=>{const p=P[k],g='sg'+(gid++);return `<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.sky[0]}"/><stop offset="1" stop-color="${p.sky[1]}"/></linearGradient></defs><rect width="400" height="250" fill="url(#${g})"/><circle cx="320" cy="55" r="20" fill="#fff6e0" opacity=".85"/><path d="M0 170 L70 120 L140 160 L220 105 L300 150 L400 115 V250 H0Z" fill="${p.hill}"/><path d="M0 200 Q200 175 400 195 V250 H0Z" fill="${p.ground}"/>${subs[p.sub]()}</svg>`};
-const imgsrc=n=>`img/${n}.jpg`;
+const go=i=>{cur=(i+ORDER.length)%ORDER.length;document.querySelectorAll('.slide').forEach((s,j)=>{s.classList.toggle('on',j===cur);s.toggleAttribute('aria-hidden',j!==cur)});document.querySelectorAll('#thumbs button').forEach((b,j)=>b.setAttribute('aria-pressed',j===cur));$('count').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${String(ORDER.length).padStart(2,'0')}`};
+const auto=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(cur+1),6500)};
 
-// ---------- data ----------
-const FEAT={mn:'Цастай тайгын аялал — 1 шөнө 2 өдөр',en:'Snowy taiga escape — 2 days, 1 night',ko:'눈 덮인 타이가 여행 — 1박 2일'};
-const dom=[
- {id:'ub',n:{mn:'Улаанбаатар хотын аялал',en:'Ulaanbaatar city tour',ko:'울란바토르 시내 투어'},img:'gandan',s:'all',c:'culture',d:[0,1],r:{mn:'Улаанбаатар',en:'Ulaanbaatar',ko:'울란바토르'},tg:{mn:['СүхбаатарынТалбай','Гандан','Зайсан'],en:['SukhbaatarSquare','Gandan','Zaisan'],ko:['수흐바타르광장','간단사원','자이승']},b:{mn:'Шинэ',en:'New',ko:'NEW'}},
- {id:'aglag',n:{mn:'Аглаг бүтээлийн хийд',en:'Aglag Buteeliin Monastery',ko:'아글락 부테엘링 사원'},img:'aglag',s:'all',c:'culture',d:[0,1],r:{mn:'Төв · Борнуур',en:'Tuv · Bornuur',ko:'투브 · 보르노르'},tg:{mn:['Хийд','Бясалгал','НарсанОй'],en:['Monastery','Meditation','PineForest'],ko:['사원','명상','숲']},b:{mn:'Шинэ',en:'New',ko:'NEW'}},
- {id:'khuv',n:{mn:'Хөвсгөлийн мөсний баяр',en:'Khuvsgul Ice Festival',ko:'홉스골 얼음 축제'},k:'khuvsgul',s:'winter',c:'lake',d:[5,6],r:{mn:'Хөвсгөл',en:'Khuvsgul',ko:'홉스골'},tg:{mn:['МөсөнНуур','МоринЧарга','Цаатан'],en:['FrozenLake','HorseSleigh','ReindeerHerders'],ko:['얼음호수','말썰매','차탕족']},b:{mn:'Өвөл',en:'Winter',ko:'겨울'}},
- {id:'gobi',n:{mn:'Говийн гайхамшиг — Хонгорын элс',en:'Gobi wonders — Khongor dunes',ko:'고비사막 — 홍고린엘스'},k:'gobi',s:'summer',c:'gobi',d:[6,7],r:{mn:'Өмнөговь',en:'South Gobi',ko:'남고비'},tg:{mn:['ХонгорынЭлс','ЁлынАм','Тэмээ'],en:['SandDunes','YolValley','Camels'],ko:['홍고린엘스','욜링암','낙타체험']},b:{mn:'Шилдэг',en:'Best seller',ko:'BEST'}},
- {id:'terelj',n:{mn:'Тэрэлж — Мэлхий хад, гэр бааз',en:'Terelj — Turtle Rock & ger camp',ko:'테를지 — 거북바위·게르 캠프'},img:'ger',s:'all',c:'horse',d:[0,1],r:{mn:'Төв',en:'Tuv',ko:'투브'},tg:{mn:['МэлхийХад','МорьУнах','ГэрБааз'],en:['TurtleRock','HorseRiding','GerCamp'],ko:['거북바위','승마','게르']}},
- {id:'orkhon',n:{mn:'Хархорум ба Орхоны хөндий',en:'Kharkhorin & Orkhon Valley',ko:'하르허링 & 오르홍 계곡'},img:'valley',s:'summer',c:'culture',d:[4,5],r:{mn:'Өвөрхангай',en:'Uvurkhangai',ko:'우부르항가이'},tg:{mn:['ЭрдэнэЗуу','ОрхоныХүрхрээ'],en:['ErdeneZuu','OrkhonWaterfall'],ko:['에르덴조','오르홍폭포']}},
- {id:'altai',n:{mn:'Алтайн бүргэдийн баяр',en:'Altai Golden Eagle Festival',ko:'알타이 독수리 축제'},img:'eagle',s:'autumn',c:'culture',d:[7,8],r:{mn:'Баян-Өлгий',en:'Bayan-Ulgii',ko:'바양울기'},tg:{mn:['Бүргэдчин','Алтай','Казах'],en:['EagleHunters','Altai','Kazakh'],ko:['독수리사냥꾼','알타이','카자흐']}},
- {id:'hustai',n:{mn:'Хустай — тахь ба морин аялал',en:'Hustai — wild horses & riding',ko:'후스타이 — 야생마와 승마'},img:'riders',s:'all',c:'horse',d:[0,1],r:{mn:'Төв',en:'Tuv',ko:'투브'},tg:{mn:['Тахь','МоринАялал','НарЖаргах'],en:['TakhiHorses','Riding','Sunset'],ko:['타히야생마','승마','일몰']}},
- {id:'taiga',n:FEAT,k:'taiga',s:'winter',c:'winter',d:[1,2],r:{mn:'Сэлэнгэ',en:'Selenge',ko:'셀렝게'},tg:{mn:['МоринЧарга','Хорхог','Баня'],en:['HorseSleigh','Khorkhog','Sauna'],ko:['말썰매','허르헉','사우나']},f:1}
-];
-const intl=[
- {id:'bj',n:{mn:'Бээжин — Цагаан хэрэм',en:'Beijing — Great Wall',ko:'베이징 — 만리장성'},k:'beijing',d:[4,5],r:{mn:'Хятад',en:'China',ko:'중국'},tg:{mn:['ЦагаанХэрэм','ХориотойХот'],en:['GreatWall','ForbiddenCity'],ko:['만리장성','자금성']},s:'all'},
- {id:'kr',n:{mn:'Сөүл ба Чэжү арал',en:'Seoul & Jeju Island',ko:'서울 & 제주도'},k:'seoul',d:[5,6],r:{mn:'Өмнөд Солонгос',en:'South Korea',ko:'한국'},tg:{mn:['Мёндон','Чэжү','Шопинг'],en:['Myeongdong','Jeju','Shopping'],ko:['명동','제주','쇼핑']},s:'all'},
- {id:'th',n:{mn:'Тайланд — Пхукет',en:'Thailand — Phuket',ko:'태국 — 푸켓'},k:'thai',d:[6,7],r:{mn:'Тайланд',en:'Thailand',ko:'태국'},tg:{mn:['ДалайнЭрэг','ПхиПхи'],en:['Beach','PhiPhi'],ko:['해변','피피섬']},s:'winter',b:{mn:'Өвөлд дулаан',en:'Winter sun',ko:'따뜻한 겨울'}},
- {id:'vn',n:{mn:'Вьетнам — Нячанг, Халон',en:'Vietnam — Nha Trang & Ha Long',ko:'베트남 — 나트랑·하롱베이'},k:'viet',d:[5,6],r:{mn:'Вьетнам',en:'Vietnam',ko:'베트남'},tg:{mn:['ХалонБулан','Завь'],en:['HaLongBay','Cruise'],ko:['하롱베이','크루즈']},s:'winter'},
- {id:'jp',n:{mn:'Япон — Токио, Фүжи',en:'Japan — Tokyo & Fuji',ko:'일본 — 도쿄·후지산'},k:'japan',d:[6,7],r:{mn:'Япон',en:'Japan',ko:'일본'},tg:{mn:['Фүжи','Киото','Онсэн'],en:['MtFuji','Kyoto','Onsen'],ko:['후지산','교토','온천']},s:'all'},
- {id:'bk',n:{mn:'Байгал нуур — Эрхүү',en:'Lake Baikal — Irkutsk',ko:'바이칼 호수 — 이르쿠츠크'},k:'baikal',d:[4,5],r:{mn:'Орос',en:'Russia',ko:'러시아'},tg:{mn:['МөсөнНуур','ГалтТэрэг'],en:['FrozenLake','Train'],ko:['얼음호수','기차여행']},s:'winter'}
-];
-// ---------- detailed programs ----------
-const day=(mn,en,ko,dmn,den,dko)=>({h:{mn,en,ko},d:{mn:dmn,en:den,ko:dko}});
-const HOT5={mn:'5★ Sheng Yi Holidays, Narada Resort, Wanda Realm эсвэл ижил зэрэглэлийн',en:'5★ Sheng Yi Holidays, Narada Resort, Wanda Realm or similar',ko:'5성 Sheng Yi Holidays, Narada Resort, Wanda Realm 또는 동급'};
-const HOT4={mn:'4★ Paxton Vacances, Gentl Grown Realm эсвэл ижил зэрэглэлийн',en:'4★ Paxton Vacances, Gentl Grown Realm or similar',ko:'4성 Paxton Vacances, Gentl Grown Realm 또는 동급'};
-const HINC={mn:['УБ – Саньяа – УБ нислэгийн тийз, буудлын татвар','Зочид буудал (өрөөнд 2 хүн)','Хөтөлбөрт заасан хоол, унаа, үзвэр','Монгол хөтөч','Гадаадад зорчигчийн аяллын даатгал'],en:['Return flights UB – Sanya – UB with airport taxes','Hotel (2 per room)','Meals, transport and sights listed in the program','Mongolian-speaking guide','Travel insurance'],ko:['울란바토르–싼야 왕복 항공권 및 공항세','호텔 (2인 1실)','일정표상 식사·차량·관광','몽골어 가이드','해외여행자 보험']};
-const HEXC={mn:['Чөлөөт өдрийн хоол, унаа, хөтөч','Хувийн зардал, нэмэлт үйлчилгээ','Нэмэлт төлбөртэй үзвэрүүд','Хөтөч, жолоочийн гарын мөнгө'],en:['Meals, transport and guide on free days','Personal expenses and hotel extras','Optional activities','Tips for guide and driver'],ko:['자유일 식사·차량·가이드','개인 경비 및 호텔 부대 비용','선택 관광','가이드·기사 팁']};
-const HOPT={mn:['Моторт завь','Далайн шүхэр (parasailing)','Flyboard','Банан завь, хийлдэг тоглоомууд','Далайн машин','Шумбалт (snorkeling)','Наньшань Буддын цэцэрлэгт хүрээлэн','Сармагчны арал','Вужидоу арал','Зиплайн, шилэн гүүр'],en:['Jet ski','Parasailing','Flyboard','Banana boat & towables','Sea car','Snorkeling','Nanshan Buddhist Park','Monkey Island','Wuzhizhou Island','Zipline & glass bridge'],ko:['제트스키','패러세일링','플라이보드','바나나보트 등 튜브','씨카','스노클링','난산 불교문화원','원숭이섬','우지저우섬','짚라인·유리다리']};
-const HNOTE={mn:'Хөтөлбөр цаг агаар, орон нутгийн нөхцөлөөс хамаарч өөрчлөгдөж болно. Ачаалал ихтэй үед ижил зэрэглэлийн буудалд байрлуулж болно. Нислэгийн цагийг захиалга баталгаажуулахад мэдэгдэнэ.',en:'The program may change with weather or local conditions. In peak periods we may use a hotel of the same class. Flight times are confirmed at booking.',ko:'일정은 날씨와 현지 사정에 따라 변경될 수 있습니다. 성수기에는 동급 호텔로 변경될 수 있으며, 항공 시간은 예약 확정 시 안내드립니다.'};
-
-const hainan=[
- {id:'hn7',k:'hainan',d:[7,7],s:'winter',r:{mn:'Хятад · Саньяа',en:'China · Sanya',ko:'중국 · 싼야'},b:{mn:'Шууд нислэг',en:'Direct flight',ko:'직항'},
-  n:{mn:'Хайнан арал — Саньяа 7 өдөр 7 шөнө',en:'Hainan Island — Sanya 7 days 7 nights',ko:'하이난 — 싼야 7일 7박'},
-  tg:{mn:['ДалайнЭрэг','Атлантис','УсанОнгоц','ЛхагваГараг'],en:['Beach','Atlantis','YachtCruise','Wednesdays'],ko:['해변','아틀란티스','요트투어','매주수요일']},
-  sum:{mn:'Juneyao Air-ийн шууд нислэгээр Лхагва гараг бүр. Хөтөлбөртэй эсвэл чөлөөт аялал, 4★ / 5★ буудал сонгох боломжтой.',en:'Direct Juneyao Air flights every Wednesday. Choose a guided or free-and-easy trip with a 4★ or 5★ hotel.',ko:'매주 수요일 길상항공(Juneyao Air) 직항. 가이드 투어 또는 자유여행, 4성·5성 호텔 선택 가능.'},
-  hotels:[HOT5,HOT4,{mn:'Phoenix Island Resort, Sheng Yi далай харсан өрөө — нэмэлт төлбөртэй',en:'Phoenix Island Resort or Sheng Yi sea-view room — supplement applies',ko:'피닉스 아일랜드 리조트, Sheng Yi 오션뷰 객실 — 추가 요금'}],
-  plan:[
-   day('Улаанбаатар – Саньяа','Ulaanbaatar – Sanya','울란바토르 – 싼야','Шөнийн шууд нислэг (5 цаг орчим). Саньяад хөтөч, жолооч тосож, өглөөний цайны дараа буудалдаа байрлана.','Overnight direct flight (about 5 hours). Your guide meets you in Sanya; breakfast, then hotel check-in.','야간 직항(약 5시간). 싼야 공항에서 가이드 미팅 후 조식, 호텔 체크인.'),
-   day('Саньяа хот, тансаг усан онгоц','Sanya city & luxury yacht','싼야 시내 & 럭셔리 요트','Сувдны дэлгүүр, Beauty Crown соёлын төвд зураг татуулна. 3 давхар тансаг усан онгоцоор 3 цаг аялж, өдрийн хоол, жимс, ундаагаар дайлуулна. Орой Торгоны зах.','Pearl shop and photos at the Beauty Crown Culture Center. A 3-hour cruise on a three-deck yacht with lunch, fruit and drinks. Silk market in the evening.','진주 매장, 미스월드 개최지 뷰티크라운 문화센터 기념촬영. 3층 럭셔리 요트 3시간 크루즈(점심·과일·음료 포함). 저녁 실크 시장.'),
-   day('Янода ширэнгэн ой','Yanoda Rainforest','야노다 열대우림','Загасны тосны музей, уламжлалт тосгон, дараа нь 5A зэрэглэлийн Янода ширэнгэн ойн хүрээлэнд бүтэн өдөр — хүрхрээ, хавцал, шилэн гүүр.','Fish-oil museum and a traditional village, then a full day in the 5A Yanoda Rainforest park — waterfalls, canyons and a glass bridge.','어유 박물관, 전통 마을 방문 후 5A급 야노다 열대우림 공원 종일 관광 — 폭포, 협곡, 유리다리.'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Далайн эрэг, дэлгүүр эсвэл нэмэлт төлбөртэй Наньшань Буддын цэцэрлэгт хүрээлэн (108 м өндөр Гуаньиний хөшөө).','Beach, shopping, or the optional Nanshan Buddhist Park with its 108 m Guanyin statue.','해변·쇼핑 또는 선택관광: 108m 해수관음상이 있는 난산 불교문화원.'),
-   day('Атлантис усан парк','Atlantis Water Park','아틀란티스 워터파크','Торгоны дэлгүүрийн дараа Атлантис цогцолборын усан паркт бүтэн өдөр — эгц гулгуур, акулын аквариум дундуур гарах хоолой, хүүхдийн тоглоомын бүс.','After a silk shop, a full day at the Atlantis water park — near-vertical slides, a tube through the shark tank and kids’ zones.','실크 매장 방문 후 아틀란티스 워터파크 종일 — 수직 슬라이드, 상어 수족관 통과 슬라이드, 키즈존.'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Нэмэлт төлбөртэй: Сармагчны арал (Хятадын хамгийн урт далай дээрх канат зам), тунгалаг устай Вужидоу арал.','Optional: Monkey Island (China’s longest over-sea cable car) or Wuzhizhou Island with clear water.','선택관광: 원숭이섬(중국 최장 해상 케이블카), 맑은 바다의 우지저우섬.'),
-   day('Сарнайн хөндий, дүүжин кабин – Улаанбаатар','Rose Valley & cable car – Ulaanbaatar','장미계곡 & 케이블카 – 울란바토르','Сарнайн хүрээлэн, Фэнхуанлин уулын дүүжин кабинаар Саньяаг 360° харна. Жимсний дэлгүүр, оройн хоолны дараа шөнийн нислэгээр УБ руу (+1 өдөр бууна).','Rose garden, then the Fenghuangling cable car with 360° views of Sanya. Fruit shop and dinner, then the night flight to Ulaanbaatar (arrives next day).','장미 정원, 펑황링 케이블카로 싼야 360° 전망. 과일 매장, 저녁 식사 후 야간 항공편으로 울란바토르 도착(+1).')],
-  inc:HINC,exc:HEXC,opts:HOPT,note:HNOTE},
- {id:'hn9',k:'hainan',d:[8,9],s:'all',r:{mn:'Хятад · Саньяа',en:'China · Sanya',ko:'중국 · 싼야'},b:{mn:'Далай харсан',en:'Sea view',ko:'오션뷰'},
-  n:{mn:'Хайнан — Phoenix Island 9 өдөр 8 шөнө',en:'Hainan — Phoenix Island 9 days 8 nights',ko:'하이난 — 피닉스 아일랜드 9일 8박'},
-  tg:{mn:['PhoenixIsland','ЯлонгБулан','ЧөлөөтӨдөр','ПүрэвГараг'],en:['PhoenixIsland','YalongBay','FreeDays','Thursdays'],ko:['피닉스아일랜드','야룽베이','자유일정','매주목요일']},
-  sum:{mn:'Пүрэв гараг бүр. Бүх өрөөнөөс далай харагддаг Phoenix Island 5★ буудал, 4 чөлөөт өдөртэй тайван амралт. Чөлөөт аялалд завин аялал бэлэгтэй.',en:'Every Thursday. A relaxed beach holiday at the 5★ Phoenix Island Resort, where every room faces the sea, with four free days. Free-and-easy option includes a yacht cruise.',ko:'매주 목요일 출발. 전 객실 오션뷰 5성 피닉스 아일랜드 리조트에서 자유일 4일의 여유로운 휴양. 자유여행 시 요트투어 포함.'},
-  hotels:[{mn:'5★ Phoenix Island Resort Sanya',en:'5★ Phoenix Island Resort Sanya',ko:'5성 피닉스 아일랜드 리조트 싼야'},{mn:'4★ Gentl Grown hotel',en:'4★ Gentl Grown hotel',ko:'4성 Gentl Grown 호텔'}],
-  plan:[
-   day('Улаанбаатар – Саньяа','Ulaanbaatar – Sanya','울란바토르 – 싼야','Оройн шууд нислэг (5 цаг орчим, онгоцонд хоолтой). Шөнө Саньяад газардаж, хөтөч тосон буудалд байрлуулна.','Evening direct flight (about 5 hours, meal on board). Late-night arrival in Sanya; the guide takes you to the hotel.','저녁 직항(약 5시간, 기내식). 싼야 도착 후 가이드와 호텔 이동.'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Буудлын бассейн, далайн эрэгт амарна.','Relax by the pool and on the beach.','리조트 수영장과 해변에서 휴식.'),
-   day('Ялонг булангийн усан онгоцны аялал','Yalong Bay yacht cruise','야룽베이 요트 투어','3 давхар тансаг усан онгоцоор 3 цаг: DJ, караоке, загасчлал, жимс, ундаа. Нэмэлт төлбөртэй шумбалт, моторт завь, шүхэр.','A 3-hour cruise on a three-deck yacht with DJ, karaoke, fishing, fruit and drinks. Optional diving, jet ski and parasailing.','3층 럭셔리 요트 3시간 — DJ, 노래방, 낚시, 과일·음료. 선택: 다이빙, 제트스키, 패러세일링.'),
-   day('Халуун орны ширэнгэн ой','Tropical rainforest park','열대우림 공원','Хятадын цайны соёл, Кунг Фу цай амталж, халуун орны ойн цэцэрлэгт хүрээлэнд бүтэн өдөр. Нэмэлт: шилэн гүүр, экстрим тоглоом.','Chinese tea culture and Kung Fu tea tasting, then a full day in a tropical rainforest park. Optional glass bridge and adventure rides.','중국 차 문화 체험(쿵푸차 시음) 후 열대우림 공원 종일 관광. 선택: 유리다리, 익스트림 체험.'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Нэмэлт төлбөртэй Вужидоу арал — тунгалаг ус, шүрэн хад.','Optional Wuzhizhou Island — clear water and coral reefs.','선택관광: 맑은 바다와 산호초의 우지저우섬.'),
-   day('Атлантис усан парк','Atlantis Water Park','아틀란티스 워터파크','Сувдны дэлгүүрийн дараа Атлантис усан паркт бүтэн өдөр (бүх тоглоом багтсан).','After a pearl shop, a full day at the Atlantis water park (all rides included).','진주 매장 방문 후 아틀란티스 워터파크 종일(모든 어트랙션 포함).'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Нэмэлт төлбөртэй Наньшань Буддын цэцэрлэгт хүрээлэн эсвэл Сармагчны арал.','Optional Nanshan Buddhist Park or Monkey Island.','선택관광: 난산 불교문화원 또는 원숭이섬.'),
-   day('Чөлөөт өдөр','Free day','자유 일정','Далайн эрэг, буудалдаа амрах, дэлгүүр хэсэх.','Beach, hotel time and shopping.','해변, 리조트 휴식, 쇼핑.'),
-   day('Хотын аялал – Улаанбаатар','City tour – Ulaanbaatar','시내 관광 – 울란바토르','Beauty Crown төвд зураг, Фэнхуанлин уулын дүүжин кабин. Орой нисэх буудал, шууд нислэгээр УБ (+1 өдөр бууна).','Photos at Beauty Crown and the Fenghuangling cable car. Evening flight to Ulaanbaatar (arrives next day).','뷰티크라운 기념촬영, 펑황링 케이블카. 저녁 직항으로 울란바토르 도착(+1).')],
-  inc:HINC,exc:HEXC,opts:HOPT,note:HNOTE},
- {id:'hnland',k:'hainan',d:[9,10],s:'winter',r:{mn:'Хятад · Хайкоу, Саньяа',en:'China · Haikou, Sanya',ko:'중국 · 하이커우, 싼야'},b:{mn:'Газраар, хямд',en:'Overland, budget',ko:'육로 · 실속'},
-  n:{mn:'Хайнан газраар — 10 өдөр 9 шөнө',en:'Hainan overland — 10 days 9 nights',ko:'하이난 육로 여행 — 10일 9박'},
-  tg:{mn:['ГалтТэрэг','Эрээн','ХөхХот','СармагчныАрал'],en:['Train','Erenhot','Hohhot','MonkeyIsland'],ko:['기차','얼롄','후허하오터','원숭이섬']},
-  sum:{mn:'Галт тэргээр Замын-Үүд, Эрээн, Хөх хотоор дамжин Хайкоу руу нисэх хямд хувилбар. Сармагчны арал, Атлантис, Ялонг булан багтсан.',en:'A budget route by train via Zamyn-Uud, Erenhot and Hohhot, then a flight to Haikou. Includes Monkey Island, Atlantis and Yalong Bay.',ko:'기차로 자민우드·얼롄·후허하오터를 거쳐 하이커우로 비행하는 실속형 코스. 원숭이섬, 아틀란티스, 야룽베이 포함.'},
-  hotels:[{mn:'Хөтөлбөрт заасан зочид буудлууд (өрөөнд 2 хүн)',en:'Hotels as per program (2 per room)',ko:'일정표상 호텔 (2인 1실)'}],
-  plan:[
-   day('Улаанбаатар – Замын-Үүд','Ulaanbaatar – Zamyn-Uud','울란바토르 – 자민우드','Төв өртөөнөөс купе галт тэргээр хөдөлж, галт тэргэнд хононо. Оройн хоолоо бэлдэж авна уу.','Overnight compartment train from Ulaanbaatar station. Please bring your own dinner.','울란바토르역에서 침대 기차로 출발, 차내 1박. 저녁 식사는 개별 준비.'),
-   day('Эрээн – Хөх хот','Erenhot – Hohhot','얼롄 – 후허하오터','Хил гарч Эрээнд үдийн хоол, автобусаар Хөх хот, буудалд байрлана.','Cross the border, lunch in Erenhot, then by bus to Hohhot and the hotel.','국경 통과 후 얼롄에서 점심, 버스로 후허하오터 이동 후 호텔 투숙.'),
-   day('Хөх хот – Хайкоу – Саньяа','Hohhot – Haikou – Sanya','후허하오터 – 하이커우 – 싼야','Хөх хотоос Хайкоу руу нисэж, хөтөч тосон буудалд хүргэнэ.','Fly from Hohhot to Haikou; the guide meets you and takes you to the hotel.','후허하오터에서 하이커우로 비행, 가이드 미팅 후 호텔 이동.'),
-   day('Сармагчны арал','Monkey Island','원숭이섬','1500 гаруй сармагчинтай байгалийн нөөц газар, далай дээрх урт канат зам.','A nature reserve with over 1,500 macaques and a long over-sea cable car.','1,500여 마리 원숭이가 사는 자연보호구역, 해상 케이블카.'),
-   day('Атлантис усан парк','Atlantis Water Park','아틀란티스 워터파크','Бүтэн өдөр усан паркт. Алчуураа авч яваарай (паркт төлбөртэй).','A full day at the water park. Bring your own towel (towels cost extra in the park).','워터파크 종일. 수건은 유료이니 개인 지참 권장.'),
-   day('Ялонг булангийн ширэнгэн ой, нисдэг тэрэг','Yalong Bay forest & helicopter','야룽베이 열대숲 & 헬기','Ялонг булангийн халуун орны диваажингийн ой (шилэн, дүүжин гүүр), нисдэг тэрэгний туршлага, үдээс хойш Ялонг булангийн эрэгт амарна.','Yalong Bay Tropical Paradise Forest (glass and rope bridges), a helicopter experience, then an afternoon on Yalong Bay beach.','야룽베이 열대천당 숲(유리·출렁다리), 헬리콥터 체험, 오후 야룽베이 해변 휴식.'),
-   day('Чөлөөт өдөр – Хайкоу','Free day – Haikou','자유 일정 – 하이커우','Өглөө чөлөөт, үдээс хойш Хайкоу руу буцна.','Free morning, then back to Haikou in the afternoon.','오전 자유, 오후 하이커우로 이동.'),
-   day('Хайкоу – Хөх хот – Эрээн','Haikou – Hohhot – Erenhot','하이커우 – 후허하오터 – 얼롄','Хөх хот руу нисээд Эрээн хүрч буудалд байрлана.','Fly to Hohhot and continue to Erenhot for the night.','후허하오터로 비행 후 얼롄 이동, 호텔 투숙.'),
-   day('Эрээн – Замын-Үүд','Erenhot – Zamyn-Uud','얼롄 – 자민우드','Эрээнд дэлгүүр хэсэх чөлөөт цаг, орой Замын-Үүдээс галт тэргээр УБ руу.','Free time for shopping in Erenhot, then the evening train from Zamyn-Uud.','얼롄에서 자유 쇼핑 후 자민우드에서 저녁 기차 탑승.'),
-   day('Улаанбаатарт ирэх','Arrive in Ulaanbaatar','울란바토르 도착','Өглөө Улаанбаатарын төмөр замын өртөөнд ирж аялал өндөрлөнө.','Morning arrival at Ulaanbaatar station; end of tour.','오전 울란바토르역 도착, 여행 종료.')],
-  inc:{mn:['Галт тэрэг, Хөх хот ⇄ Хайкоу нислэгийн тийз, татвар','Зочид буудал (өрөөнд 2 хүн)','Хөтөлбөрт заасан хоол, унаа, үзвэр','Аяллын даатгал'],en:['Train tickets and Hohhot ⇄ Haikou flights with taxes','Hotels (2 per room)','Meals, transport and sights in the program','Travel insurance'],ko:['기차표, 후허하오터⇄하이커우 항공권 및 세금','호텔 (2인 1실)','일정표상 식사·차량·관광','여행자 보험']},
-  exc:HEXC,opts:HOPT,note:HNOTE}
-];
-
-const KTYPE={mn:'Солонгос хэлтэй хөтөч',en:'Korean-speaking guide',ko:'한국어 가이드'};
-const KOPT={mn:['Морь, тэмээ унах','Морин шоу','Түүдэг гал','Оддын доорх пүнтэн бар','Бүргэдтэй зураг','Чингисийн морьт хөшөөний дотор','Чингис хааны музей, Үндэсний музей','Гандан хийд','Бүтэн биеийн массаж','Үндэсний урлагийн тоглолт'],en:['Horse or camel riding','Horse show','Campfire','Starlight snack bar','Photo with an eagle','Inside the Chinggis Khaan equestrian statue','Chinggis Khaan Museum, National Museum','Gandan Monastery','Full-body massage','Traditional performance'],ko:['승마·낙타 체험','홀스쇼','캠프파이어','별빛포차','독수리 사진 체험','칭기스칸 마동상 내부','칭기스칸 박물관·국립박물관','간단 사원','전신 마사지','몽골 전통공연']};
-const KNOTE={mn:'Олон улсын нислэг, аяллын даатгал, хувийн зардал, нэмэлт хөтөлбөр, хөтөч жолоочийн зардал багтаагүй. Хөтөлбөр орон нутгийн нөхцөлөөс хамаарч өөрчлөгдөж болно.',en:'International flights, travel insurance, personal expenses, optional tours and the guide/driver fee are not included. The itinerary may change with local conditions.',ko:'국제선 항공권, 여행자보험, 개인경비, 선택관광, 기사/가이드 경비는 불포함입니다. 일정은 현지 사정에 따라 변경될 수 있습니다.'};
-const KVEH={mn:'Тээвэр: 4 хүн хүртэл Toyota Alphard, 6–7 хүн HiAce, түүнээс дээш микро болон том автобус',en:'Vehicles: Toyota Alphard up to 4, HiAce for 6–7, larger groups by minibus or coach',ko:'차량: 4인까지 토요타 알파드, 6~7인 하이에이스, 그 이상은 카운티·유니버스 버스'};
-const korea=[
- {id:'kr23',img:'ger',d:[2,3],s:'winter',c:'korea',r:{mn:'Улаанбаатар · Тэрэлж',en:'Ulaanbaatar · Terelj',ko:'울란바토르 · 테를지'},b:{mn:'Өвөл',en:'Winter',ko:'동계'},
-  n:{mn:'Улаанбаатар + Тэрэлж өвлийн аялал 3 өдөр 2 шөнө',en:'Ulaanbaatar + Terelj winter 3 days 2 nights',ko:'울란바토르 + 테를지 동계 2박3일'},
-  tg:{mn:['ГэрБааз','Пүргэн','Хорхог','Нүүдэлчин'],en:['GerCamp','UAZvan','Khorkhog','Nomads'],ko:['게르숙박','푸르공','허르헉','유목민체험']},
-  sum:{mn:'Солонгос аялагчдад зориулсан богино өвлийн аялал: Тэрэлжийн гэр бааз, пүргэн, нүүдэлчин айл, 4★ эсвэл 5★ буудал.',en:'A short winter trip for Korean travellers: Terelj ger camp, UAZ van ride, nomad family visit and a 4★ or 5★ hotel.',ko:'짧은 일정으로 즐기는 겨울 몽골: 테를지 게르 캠프, 푸르공 체험, 유목민 방문, 4성 또는 5성 호텔.'},
-  hotels:[{mn:'Тэрэлж: Star Tour гэр бааз (4 хүн / гэр)',en:'Terelj: Star Tour ger camp (4 per ger)',ko:'테를지: 스타투어 게르캠프 (4인 1실)'},{mn:'Улаанбаатар: 4★ Сүнжин Гранд эсвэл 5★ буудал (2 хүн / өрөө)',en:'Ulaanbaatar: 4★ Sunjin Grand or a 5★ hotel (twin share)',ko:'울란바토르: 4성 선진그랜드 또는 5성급 호텔 (2인 1실)'}],
-  plan:[
-   day('Ирэх – Тэрэлж','Arrival – Terelj','도착 – 테를지','Нисэх буудалд хөтөч тосно. Тэрэлжийн байгалийн цогцолборт газар, Мэлхий хад, Арьяабал хийд. Орой хорхог, гэр баазад хонож оддын тэнгэр харна.','Guide meets you at the airport. Terelj National Park, Turtle Rock and Aryabal Temple. Khorkhog dinner and a night in a ger under the stars.','공항 가이드 미팅. 테를지 국립공원, 거북바위, 아리야발 사원. 저녁 허르헉, 게르 숙박하며 별 감상.'),
-   day('Нүүдэлчин айл, пүргэн – Улаанбаатар','Nomad family & UAZ ride – Ulaanbaatar','유목민 방문·푸르공 – 울란바토르','Нүүдэлчин айлд зочилж, пүргэн (UAZ) машинаар аялна. Хот руу буцаж солонгос үдийн хоол, орой шабу шабу, буудалд байрлана.','Visit a nomad family and ride in a classic UAZ van. Back to the city for a Korean lunch and shabu-shabu dinner; hotel night.','유목민 가정 방문, 푸르공 체험. 시내로 이동해 한식 점심, 저녁 샤브샤브, 호텔 투숙.'),
-   day('Буцах','Departure','출국','Өглөөний цайны дараа нисэх буудал руу.','Breakfast, then transfer to the airport.','호텔 조식 후 공항 이동.')],
-  inc:{mn:['Буудал, гэр бааз','Хувийн машин, солонгос хэлтэй хөтөч','Хөтөлбөрт заасан хоол','Тэрэлж, Арьяабал хийдийн тасалбар','Нүүдэлчин айл, пүргэн аялал','Өдөрт ус'],en:['Hotel and ger camp','Private vehicle and Korean-speaking guide','Meals as per itinerary','Terelj and Aryabal entry','Nomad family visit and UAZ ride','Daily bottled water'],ko:['호텔·게르캠프','전용 차량, 한국어 가이드','일정표상 식사','테를지·아리야발 입장료','유목민 방문, 푸르공 체험','1일 생수']},
-  exc:{mn:['Олон улсын нислэг','Аяллын даатгал','Нэмэлт хөтөлбөр, хувийн зардал'],en:['International flights','Travel insurance','Optional tours, personal expenses'],ko:['국제선 항공권','여행자보험','선택관광, 개인경비']},opts:KOPT,note:KNOTE,veh:KVEH},
- {id:'kr34',img:'gandan',d:[3,4],s:'winter',c:'korea',r:{mn:'Улаанбаатар · Тэрэлж',en:'Ulaanbaatar · Terelj',ko:'울란바토르 · 테를지'},b:{mn:'Өвөл',en:'Winter',ko:'동계'},
-  n:{mn:'Улаанбаатар + Тэрэлж өвлийн аялал 4 өдөр 3 шөнө',en:'Ulaanbaatar + Terelj winter 4 days 3 nights',ko:'울란바토르 + 테를지 동계 3박4일'},
-  tg:{mn:['ГэрБааз','Пүргэн','ХотынАялал','Шабушабу'],en:['GerCamp','UAZvan','CityTour','Shabushabu'],ko:['게르숙박','푸르공','시내관광','샤브샤브']},
-  sum:{mn:'2 шөнө 3 өдрийн хөтөлбөр дээр Улаанбаатарт нэг өдөр нэмэгдсэн: хотын аялал, дэлгүүр, нэмэлт хөтөлбөр.',en:'The 3-day program plus an extra day in Ulaanbaatar for city sights, shopping and options.',ko:'2박3일 일정에 울란바토르 하루 추가 — 시내 관광, 쇼핑, 선택관광.'},
-  hotels:[{mn:'Тэрэлж: Star Tour гэр бааз (4 хүн / гэр)',en:'Terelj: Star Tour ger camp (4 per ger)',ko:'테를지: 스타투어 게르캠프 (4인 1실)'},{mn:'Улаанбаатар: 4★ Сүнжин Гранд эсвэл 5★ буудал, 2 шөнө',en:'Ulaanbaatar: 4★ Sunjin Grand or a 5★ hotel, 2 nights',ko:'울란바토르: 4성 선진그랜드 또는 5성급 호텔 2박'}],
-  plan:[
-   day('Ирэх – Тэрэлж','Arrival – Terelj','도착 – 테를지','Тэрэлж, Мэлхий хад, Арьяабал хийд. Орой хорхог, гэр баазад хонож оддын тэнгэр харна.','Terelj, Turtle Rock and Aryabal Temple. Khorkhog dinner and a night in a ger under the stars.','테를지 국립공원, 거북바위, 아리야발 사원. 저녁 허르헉, 게르 숙박하며 별 감상.'),
-   day('Нүүдэлчин айл, пүргэн – Улаанбаатар','Nomad family & UAZ ride – Ulaanbaatar','유목민 방문·푸르공 – 울란바토르','Нүүдэлчин айл, пүргэн аялал. Үдэд монгол хоол, орой хязгааргүй гахайн мах (самгёпсал), буудалд байрлана.','Nomad family visit and UAZ ride. Mongolian lunch, all-you-can-eat Korean BBQ dinner, hotel night.','유목민 방문, 푸르공 체험. 현지식 점심, 저녁 무제한 삼겹살, 호텔 투숙.'),
-   day('Улаанбаатар — чөлөөт өдөр','Ulaanbaatar — free day','울란바토르 — 자유 일정','Чөлөөт өдөр: дэлгүүр хэсэх эсвэл хүсвэл нэмэлт хөтөлбөр (Гандан, музей, массаж, урлагийн тоглолт). Солонгос үдийн хоол, орой шабу шабу.','Free day for shopping, or choose optional tours (Gandan, museums, massage, a traditional show). Korean lunch and shabu-shabu dinner.','자유 일정: 쇼핑 또는 원하시면 선택관광(간단사원, 박물관, 마사지, 전통공연). 한식 점심, 저녁 샤브샤브.'),
-   day('Буцах','Departure','출국','Өглөөний цайны дараа нисэх буудал руу.','Breakfast, then transfer to the airport.','호텔 조식 후 공항 이동.')],
-  inc:{mn:['Буудал (2 шөнө), гэр бааз (1 шөнө)','Хувийн машин, солонгос хэлтэй хөтөч','Хөтөлбөрт заасан хоол','Тэрэлж, Арьяабал хийдийн тасалбар','Нүүдэлчин айл, пүргэн аялал','Өдөрт ус'],en:['Hotel (2 nights) and ger camp (1 night)','Private vehicle and Korean-speaking guide','Meals as per itinerary','Terelj and Aryabal entry','Nomad family visit and UAZ ride','Daily bottled water'],ko:['호텔 2박, 게르캠프 1박','전용 차량, 한국어 가이드','일정표상 식사','테를지·아리야발 입장료','유목민 방문, 푸르공 체험','1일 생수']},
-  exc:{mn:['Олон улсын нислэг','Аяллын даатгал','Нэмэлт хөтөлбөр, хувийн зардал'],en:['International flights','Travel insurance','Optional tours, personal expenses'],ko:['국제선 항공권','여행자보험','선택관광, 개인경비']},opts:KOPT,note:KNOTE,veh:KVEH},
- {id:'kr56',k:'gobi',d:[5,6],s:'summer',c:'korea',r:{mn:'Дундговь · Тэрэлж',en:'Dundgovi · Terelj',ko:'돈드고비 · 테를지'},b:{mn:'Зун',en:'Summer',ko:'하계'},
-  n:{mn:'Дундговь + Тэрэлж 6 өдөр 5 шөнө',en:'Dundgovi + Terelj 6 days 5 nights',ko:'돈드고비 + 테를지 5박6일'},
-  tg:{mn:['ЦагаанСуварга','БагаГазрынЧулуу','Тэрэлж','ОддынТэнгэр'],en:['TsagaanSuvarga','BagaGazriinChuluu','Terelj','Stargazing'],ko:['차강소브라가','바가가자린촐로','테를지','별밤']},
-  sum:{mn:'6–9 сард. Цагаан суварга, Бага газрын чулуу, Тэрэлж, Чингисийн морьт хөшөө, Улаанбаатар хотын аялал.',en:'June–September. Tsagaan Suvarga cliffs, Baga Gazriin Chuluu, Terelj, the Chinggis Khaan statue and an Ulaanbaatar city tour.',ko:'6~9월 출발. 차강소브라가, 바가가자린촐로, 테를지, 칭기스칸 마동상, 울란바토르 시티투어.'},
-  hotels:[{mn:'Дундговь: уламжлалт гэр (4 хүн / гэр), 2 шөнө',en:'Dundgovi: traditional gers (4 per ger), 2 nights',ko:'돈드고비: 전통 게르 (4인 1실) 2박'},{mn:'Тэрэлж: VIP гэр (2 хүн / гэр), 1 шөнө',en:'Terelj: VIP ger (twin), 1 night',ko:'테를지: VIP 게르 (2인 1실) 1박'},{mn:'Улаанбаатар: 4★ буудал, 2 шөнө',en:'Ulaanbaatar: 4★ hotel, 2 nights',ko:'울란바토르: 4성 호텔 2박'}],
-  plan:[
-   day('Ирэх – Мандалговь – Цагаан суварга','Arrival – Mandalgovi – Tsagaan Suvarga','도착 – 만달고비 – 차강소브라가','Инчонгоос ирж хөтөчтэй уулзана. Мандалговийн захаар орж, Монголын “гранд каньон” Цагаан суваргыг үзэж, гэрт хононо.','Arrive from Incheon and meet your guide. Stop at the Mandalgovi market, then see Tsagaan Suvarga, Mongolia’s “grand canyon”, and stay in a ger.','인천 출발, 울란바토르 도착 후 가이드 미팅. 만달고비 재래시장 들러 몽골 최대의 그랜드캐년 차강소브라가 관람, 게르 숙박.'),
-   day('Бага газрын чулуу','Baga Gazriin Chuluu','바가가자린촐로','Бага газрын чулууны хадат уулс руу (5 цаг орчим), гэр баазад хононо.','Drive about 5 hours to the granite formations of Baga Gazriin Chuluu; ger camp night.','바가가자린촐로 기암지대로 이동(약 5시간), 게르 숙박.'),
-   day('Тэрэлж','Terelj','테를지','Тэрэлж рүү (6 цаг орчим). Нэмэлт: түүдэг гал, оддын доорх пүнтэн бар. VIP гэрт хононо.','Drive about 6 hours to Terelj. Optional campfire and starlight snack bar. VIP ger night.','테를지로 이동(약 6시간). 선택: 캠프파이어, 별빛포차. VIP 게르 숙박.'),
-   day('Тэрэлж – Цонжин болдог – Улаанбаатар','Terelj – Tsonjin Boldog – Ulaanbaatar','테를지 – 천진벌덕 – 울란바토르','Овоонд мөргөх, Мэлхий хад, Ном уншиж буй хад, Арьяабал хийд, нүүдэлчин айлд сүүтэй цай амтлах. Чингисийн морьт хөшөөг гаднаас нь үзэж, Зайсан толгой, хотод хононо.','Make a wish at an ovoo, see Turtle Rock, Reading Rock and Aryabal Temple, and taste milk tea with a nomad family. See the Chinggis Khaan equestrian statue from outside and Zaisan; hotel night.','어워 소원 빌기, 거북바위·책 읽는 바위·아리야발 사원, 유목민 가정에서 수태차와 치즈 시식. 칭기스칸 마동상 외부 관람, 자이승 전망대, 호텔 투숙.'),
-   day('Улаанбаатар хотын аялал','Ulaanbaatar city tour','울란바토르 시티투어','Үндэсний музей, Сүхбаатарын талбай, Гандан хийд, ноолуурын дэлгүүр. Орой шабу шабу.','National Museum, Sukhbaatar Square, Gandan Monastery and a cashmere outlet. Shabu-shabu dinner.','몽골 국립박물관, 수흐바타르 광장, 간단 사원, 캐시미어 아울렛. 저녁 샤브샤브.'),
-   day('Буцах','Departure','출국','Өглөөний цайны дараа нисэх буудал руу, Инчон руу ниснэ.','Breakfast, airport transfer and flight to Incheon.','호텔 조식 후 공항 이동, 인천 도착.')],
-  inc:{mn:['Буудал, гэр бааз','Машин, хөтөч','Хөтөлбөрт заасан хоол','Үзвэрийн тасалбар','Өдөрт ус'],en:['Hotels and ger camps','Vehicle and guide','Meals as per itinerary','Entrance fees','Daily bottled water'],ko:['호텔, 게르캠프','차량, 가이드','일정표상 식사','일정상 입장료','1일 1인 생수']},
-  exc:{mn:['Олон улсын нислэг','Аяллын даатгал','Нэмэлт хөтөлбөр, хувийн зардал','Ганцаараа байрлах нэмэгдэл','Хөтөч, жолоочийн зардал'],en:['International flights','Travel insurance','Optional tours, personal expenses','Single supplement','Guide/driver fee'],ko:['국제선 항공권','여행자보험','선택관광, 개인경비','싱글 차지','기사/가이드 경비']},opts:KOPT,note:KNOTE,veh:KVEH}
-];
-
-const tips=[
- {h:{mn:'Гадаад паспорт',en:'Passport',ko:'여권'},d:{mn:'Аялал эхлэхэд дор хаяж 6 сарын хүчинтэй байх ёстой. Нугалах, норгох, гэмтээхгүй. Хуулбар болон утсандаа зургийг нь хадгалаарай.',en:'Must be valid for at least 6 months from departure. Keep it dry and undamaged, and carry a copy plus a photo on your phone.',ko:'출발일 기준 유효기간 6개월 이상 필요. 훼손되지 않도록 주의하고, 사본과 휴대폰 사진을 보관하세요.'}},
- {h:{mn:'Нисэх буудалд ирэх',en:'Airport check-in',ko:'공항 도착'},d:{mn:'Олон улсын нислэгээс 3 цаг, дотоодын нислэгээс 2 цагийн өмнө ирнэ. Хоцорвол суудлын торгууль төлөх эрсдэлтэй.',en:'Arrive 3 hours before international and 2 hours before domestic flights. Late arrival can mean a seat penalty.',ko:'국제선 3시간, 국내선 2시간 전 도착. 늦을 경우 좌석 패널티가 발생할 수 있습니다.'}},
- {h:{mn:'Цаг агаар, хувцас',en:'Weather & clothing',ko:'날씨·옷차림'},d:{mn:'Өвөл (12–2 сар) 20–25°C, хамгийн тохиромжтой улирал. Зун 30–35°C, халуун чийглэг, богино бороотой. Усны хувцас, нарны шил, нарны болон шумуулны тос, хөнгөн гутал, оройд өмсөх нимгэн цамц аваарай.',en:'Winter (Dec–Feb) is 20–25°C — the best season. Summer is 30–35°C and humid with short showers. Pack swimwear, sunglasses, sunscreen, insect repellent, light shoes and a light layer for evenings.',ko:'겨울(12~2월) 20~25°C로 여행 최적기. 여름은 30~35°C로 덥고 습하며 소나기가 잦습니다. 수영복, 선글라스, 선크림, 모기 기피제, 가벼운 신발, 저녁용 겉옷을 준비하세요.'}},
- {h:{mn:'Ачаа тээш',en:'Luggage',ko:'수하물'},d:{mn:'Ачаанд асаагуур, шүдэнз, батарей, цахилгаан тамхи хийж болохгүй. Гар тээшинд 100 мл-ээс их шингэн, хурц зүйл хориотой; power bank-ийг гар тээшинд хийнэ. Буцахдаа шоппингийн ачаагаа тооцоорой.',en:'No lighters, matches, batteries or e-cigarettes in checked bags. No liquids over 100 ml or sharp items in carry-on; power banks go in carry-on. Leave room for shopping on the way back.',ko:'위탁 수하물에 라이터, 성냥, 배터리, 전자담배 금지. 기내에는 100ml 초과 액체와 날카로운 물품 금지, 보조배터리는 기내 반입. 귀국 시 쇼핑 짐을 고려하세요.'}},
- {h:{mn:'Мөнгө, төлбөр',en:'Money & payment',ko:'환전·결제'},d:{mn:'Монголдоо юань солиулж явна уу. Зарим газар карт уншдаггүй тул өөр банкны олон улсын карт нэмж аваарай. 15 сая төгрөг ба түүнээс дээш бэлэн мөнгөтэй бол гаалийн мэдүүлэг бөглөнө.',en:'Exchange yuan before you leave. Some places don’t accept every card, so bring a second international card. Declare cash of 15 million MNT or more at customs.',ko:'출국 전 위안화로 환전하세요. 일부 카드가 안 될 수 있으니 다른 은행 해외카드를 추가로 준비하세요. 1,500만 투그릭 이상 현금은 세관 신고 대상입니다.'}},
- {h:{mn:'Татаж авах аппууд',en:'Apps to install',ko:'필수 앱'},d:{mn:'Alipay (эсвэл Hipay) — бараг бүх төлбөрт, Монголдоо дугаар, паспортоо холбож бүртгүүлнэ. WeChat — хөтөч, группийн мэдээлэл. Amap — газрын зураг, такси. Facebook, Instagram ашиглахад VPN хэрэгтэй.',en:'Alipay (or Hipay) for almost every payment — register with your phone and passport before you leave. WeChat for your guide and group chat. Amap for maps and taxis. You need a VPN for Facebook and Instagram.',ko:'알리페이(또는 하이페이) — 대부분 결제에 사용, 출국 전 휴대폰·여권 등록 필요. 위챗 — 가이드·단체 공지. 아맵(Amap) — 지도·택시. 페이스북·인스타그램은 VPN 필요.'}},
- {h:{mn:'Интернет, сим',en:'Internet & SIM',ko:'인터넷·유심'},d:{mn:'Буудал, кафед Wi-Fi байдаг ч бусад газар хүндрэлтэй. Аяллын дата сим эсвэл e-SIM авч, хэрэггүй үед датагаа унтрааж байгаарай.',en:'Wi-Fi works in hotels and cafés but is patchy elsewhere. Get a travel data SIM or e-SIM and switch data off when not in use.',ko:'호텔·카페 외에는 와이파이가 불편합니다. 여행용 데이터 유심 또는 eSIM을 준비하고, 사용하지 않을 때는 데이터를 꺼 두세요.'}},
- {h:{mn:'18 хүрээгүй хүүхэд, хилийн хориг',en:'Children & exit bans',ko:'미성년자·출국금지'},d:{mn:'Хүүхэд эцэг эхтэйгээ явбал төрсний гэрчилгээ, өөр хүнтэй явбал нотариатын итгэмжлэл авчирна. Явахаасаа өмнө хилийн хориг байгаа эсэхээ шалгаарай.',en:'Children travelling with parents need a birth certificate; with anyone else, a notarised consent letter. Check that you have no exit ban before you travel.',ko:'부모 동반 미성년자는 출생증명서, 타인 동반 시 공증 위임장이 필요합니다. 출국금지 여부를 미리 확인하세요.'}},
- {h:{mn:'Эрүүл мэнд, аюулгүй байдал',en:'Health & safety',ko:'건강·안전'},d:{mn:'Өвдөлт намдаах, гэдэсний эм зэрэг ойр зуурын эм, байнга уудаг эмээ хангалттай авна. Олон хүнтэй газар эд зүйлдээ болгоомжтой байж, группээс салахдаа хөтөчдөө хэлээрэй.',en:'Bring basic medicines and enough of any prescription. Watch your belongings in crowds and tell your guide before leaving the group.',ko:'상비약과 복용 중인 약을 충분히 준비하세요. 혼잡한 곳에서 소지품에 주의하고, 단체에서 이탈할 때는 반드시 가이드에게 알리세요.'}},
- {h:{mn:'Усан парк',en:'Water park',ko:'워터파크'},d:{mn:'Алчуур, шүүгээ паркт төлбөртэй тул алчуураа авч яваарай. 70-аас дээш настай хүн паспортоо үзүүлнэ, хүүхэд насанд хүрсэн хүнтэй хамт орно. Тасалбарыг хувийн шалтгаанаар цуцалбал буцаагдахгүй.',en:'Towels and lockers cost extra, so bring a towel. Over-70s must show a passport; children enter with an adult. Tickets are non-refundable if you cancel for personal reasons.',ko:'수건·락커는 유료이니 수건을 지참하세요. 70세 이상은 여권 제시, 미성년자는 보호자 동반 필수. 개인 사유 취소 시 티켓 환불 불가.'}},
- {h:{mn:'Гарын мөнгө',en:'Tipping',ko:'팁 문화'},d:{mn:'Хөтөлбөртэй өдрүүдэд хөтөч, жолооч тус бүрд өдөрт хүнээс 10 юань өгөхөд тэд их баярладаг.',en:'On guided days, about 10 yuan per person per day for the guide and the driver is appreciated.',ko:'가이드 투어일에 가이드·기사에게 1인 1일 10위안 정도의 팁을 드리면 좋습니다.'}},
- {h:{mn:'Саньяагийн худалдааны төвүүд',en:'Shopping in Sanya',ko:'싼야 쇼핑'},d:{mn:'Joy City, Hi Place, Mangrove Outlets, Summer Mall, Yalong Bay №1 Outlets, Shengli market. Duty free дэлгүүрүүдээс голдуу Хятадын дотоодын нислэгтэй хүн худалдан авах боломжтой.',en:'Joy City, Hi Place, Mangrove Outlets, Summer Mall, Yalong Bay No.1 Outlets and Shengli market. Duty-free malls are mostly for travellers on domestic Chinese flights.',ko:'조이시티, 하이플레이스, 맹그로브 아울렛, 서머몰, 야룽베이 1호 아울렛, 승리시장. 면세점은 주로 중국 국내선 이용객만 구매 가능합니다.'}},
- {h:{mn:'Аяллын даатгал',en:'Travel insurance',ko:'여행자 보험'},d:{mn:'Бүх аялагч — хөтөлбөртэй, чөлөөт, зөвхөн тийз авсан ч — аяллын даатгалд заавал хамрагдана. Эмчилгээ, ачаа алдах, нислэг хойшлох зэрэг эрсдэлийг хамарна.',en:'Every traveller — guided, free-and-easy or flight-only — must have travel insurance. It covers medical costs, lost luggage and flight delays.',ko:'패키지·자유여행·항공권만 구매한 경우 모두 여행자보험 가입이 필수입니다. 의료비, 수하물 분실, 항공 지연 등을 보장합니다.'}}
-];
-
-const CNY=550; // 1 юань = 550₮ (банкны бэлэн зарах ханш, 2026.12.08). Ханш өөрчлөгдвөл энэ тоог солино.
-const MARK=250; // юанийн үнэ дээр нэмэх дүн
-const cqP=y=>(y+MARK)*CNY;
-const chongqing={id:'cq9',img:'cq1',gal:['cq1','cq2','cq3','cq5','cq4','cq6','cq7','cq8'],d:[8,9],s:'winter',r:{mn:'Хятад · Чунчин, Улун',en:'China · Chongqing, Wulong',ko:'중국 · 충칭, 우룽'},b:{mn:'Шинэ · 12 сар',en:'New · December',ko:'NEW · 12월'},
- n:{mn:'Чунчин – Улун 9 өдрийн аялал',en:'Chongqing – Wulong 9-day tour',ko:'충칭 – 우룽 9일 여행'},
- tg:{mn:['8DХот','ГурванГүүр','Панда','Хунъядун'],en:['8DCity','ThreeBridges','Pandas','Hongyadong'],ko:['8D도시','천생삼교','판다','홍야동']},
- price:{from:cqP(3650),rows:[[{mn:'12/13, 12/20',en:'13 & 20 Dec',ko:'12/13, 12/20'},cqP(3650),cqP(3150)],[{mn:'12/27',en:'27 Dec',ko:'12/27'},cqP(3800),cqP(3300)]]},
- sum:{mn:'Галт тэрэг, Эрээн, Хөх хотоор дамжин Чунчин руу нисэх аялал. “8D хот” Чунчин, ЮНЕСКО-гийн өвд бүртгэгдсэн Тяньшэн гурван байгалийн гүүр, Фужун агуй, аварга панда, Лизибагийн байшин дундуур гардаг галт тэрэг.',en:'By train via Erenhot and Hohhot, then a flight to Chongqing — the “8D city”. See the UNESCO-listed Three Natural Bridges, Furong Cave, giant pandas and the Liziba train that runs through a building.',ko:'기차로 얼롄·후허하오터를 거쳐 충칭으로 비행. “8D 도시” 충칭, 유네스코 세계자연유산 천생삼교, 부용동굴, 자이언트 판다, 아파트를 관통하는 리즈바 모노레일.'},
- hotels:[{mn:'Чунчин: 3 одтой бизнес зэрэглэлийн буудал, 2 ортой стандарт өрөө',en:'Chongqing: 3★ business hotel, standard twin room',ko:'충칭: 3성급 비즈니스 호텔 스탠다드 트윈'},{mn:'Улун, Эрээн: хөтөлбөрт заасан буудал',en:'Wulong and Erenhot: hotels as per program',ko:'우룽·얼롄: 일정표상 호텔'}],
- plan:[
-  day('Улаанбаатар – Замын-Үүд','Ulaanbaatar – Zamyn-Uud','울란바토르 – 자민우드','Улаанбаатараас галт тэргээр Замын-Үүд рүү хөдөлж, галт тэргэнд хононо.','Overnight train from Ulaanbaatar to Zamyn-Uud.','울란바토르에서 기차로 자민우드 출발, 차내 1박.'),
-  day('Эрээн – Хөх хот – Чунчин','Erenhot – Hohhot – Chongqing','얼롄 – 후허하오터 – 충칭','Үд дунд хил гарч Эрээнээс Хөх хот руу явна. Шинэ Шэнлэ олон улсын нисэх буудалд зураг авхуулж, орой 22:15–01:00 нислэгээр Чунчин руу ниснэ.','Cross the border at midday and travel from Erenhot to Hohhot. Photos at the new Shengle International Airport, then the 22:15–01:00 flight to Chongqing.','정오 국경 통과 후 얼롄에서 후허하오터로 이동. 신 성러 국제공항에서 기념촬영 후 22:15–01:00 항공편으로 충칭.'),
-  day('Чунчин хотын аялал','Chongqing city','충칭 시내','Өглөө удаан амарна. Элин өндөр явган зам, Куйшинлоу, Шибати (18 шат), ажиглалтын тавцан, Жефанбэй, Ба И хоолны гудамж, Чаотяньмэнь Раффлз, үлгэрийн мэт Хунъядун цогцолбор.','A slow morning, then the Eling skywalk, Kuixinglou, Shibati (18 Steps), an observation deck, Jiefangbei, Bayi food street, Raffles City Chaotianmen and the fairy-tale Hongyadong complex.','여유로운 아침 후 어링 공중 산책로, 쿠이싱러우, 스바티(18계단), 전망대, 해방비, 바이 먹자골목, 래플스시티 차오톈먼, 동화 같은 홍야동.'),
-  day('Улун: гурван байгалийн гүүр, Луншуйся хавцал','Wulong: Three Natural Bridges & Longshuixia','우룽: 천생삼교 & 룽수이샤 협곡','Улун руу 3 цаг орчим явж, ЮНЕСКО-гийн дэлхийн байгалийн өвд бүртгэгдсэн Тяньшэн гурван байгалийн гүүр, Луншуйся гүн хавцлыг үзнэ. Орой нутгийн онцлог зоог.','Drive about 3 hours to Wulong to see the UNESCO-listed Three Natural Bridges and the deep Longshuixia gorge. Local specialty dinner.','약 3시간 이동해 유네스코 세계자연유산 천생삼교와 룽수이샤 대협곡 관광. 저녁 현지 특식.'),
-  day('Фужун агуй, голын завь – Чунчин','Furong Cave & river cruise – Chongqing','부용동굴 & 부용강 유람선 – 충칭','“Газар доорх урлагийн ордон” Фужун агуй, Фужун голоор завиар аялна. Чунчинд буцаж Бэйцан уран бүтээлчдийн гудамж, Гуаньиньцяо худалдааны төв, шөнийн үзэмж. Хөтөлбөр 22:00-д дуусна.','Furong Cave, the “underground art palace”, and a boat trip on the Furong River. Back in Chongqing: Beicang artists’ street, Guanyinqiao shopping area and the night view. The program ends at 22:00.','“지하 예술궁전” 부용동굴과 부용강 유람선. 충칭으로 돌아와 베이창 예술가 거리, 관인교 쇼핑가, 야경 감상. 일정은 22:00 종료.'),
-  day('Панда, Лизиба галт тэрэг, Цицикоу','Pandas, Liziba train & Ciqikou','판다 · 리즈바 모노레일 · 츠치커우','4000 гаруй амьтантай Чунчины амьтны хүрээлэнд аварга панда үзнэ. Ардын талбай, байшин дундуур гардаг Лизиба галт тэрэг, Цицикоу эртний гудамж, Мафанвань 66. Хүсвэл халуун тогоо (өөрийн зардлаар).','Chongqing Zoo with over 4,000 animals, including giant pandas. People’s Square, the Liziba train through a building, Ciqikou old town and Mafanwan 66. Optional hotpot at your own cost.','4,000여 마리 동물이 있는 충칭 동물원에서 자이언트 판다 관람. 인민광장, 아파트를 관통하는 리즈바 모노레일, 츠치커우 옛거리, 마팡완66. 선택: 훠궈(개별 부담).'),
-  day('Чунчин – Хөх хот – Эрээн','Chongqing – Hohhot – Erenhot','충칭 – 후허하오터 – 얼롄','Өглөө эрт 07:00–09:15 нислэгээр Хөх хот (өглөөний цайг савлаж өгнө). Худалдааны төвд чөлөөт цаг, үдээс хойш Эрээн.','Early 07:00–09:15 flight to Hohhot with a packed breakfast. Free time at a shopping mall, then to Erenhot in the afternoon.','07:00–09:15 항공편으로 후허하오터(조식 도시락). 쇼핑몰 자유시간 후 오후 얼롄 이동.'),
-  day('Эрээн – Замын-Үүд','Erenhot – Zamyn-Uud','얼롄 – 자민우드','Эрээнд чөлөөт цаг, үдээс хойш Замын-Үүдээс галт тэргээр Улаанбаатар руу.','Free time in Erenhot, then the afternoon train from Zamyn-Uud to Ulaanbaatar.','얼롄 자유시간 후 자민우드에서 기차로 울란바토르 출발.'),
-  day('Улаанбаатарт ирэх','Arrive in Ulaanbaatar','울란바토르 도착','Өглөө Улаанбаатарт ирж аялал өндөрлөнө.','Morning arrival in Ulaanbaatar; end of tour.','오전 울란바토르 도착, 여행 종료.')],
- inc:{mn:['Хөх хот – Чунчин хоёр талын нислэг','Хятад дотор агааржуулагчтай автобус','Чунчинд 3★ буудал, 2 ортой өрөө','6 өглөөний цай, 1 үндсэн хоол','Хөтөлбөрт заасан үзвэрийн үндсэн тасалбар','Монгол хэлтэй аяллын ахлагч, хөтөч'],en:['Return flights Hohhot – Chongqing','Air-conditioned coach in China','3★ hotel in Chongqing, twin room','6 breakfasts and 1 main meal','Main entrance tickets in the program','Mongolian-speaking tour leader and guide'],ko:['후허하오터–충칭 왕복 항공','중국 내 에어컨 전용버스','충칭 3성급 호텔 트윈룸','조식 6회, 특식 1회','일정상 관광지 기본 입장료','몽골어 인솔자·가이드']},
- exc:{mn:['Улаанбаатар – Замын-Үүд галт тэрэгний тийз','Багтаагүй хоол (халуун тогоо, шарсан мах, хоолны гудамж)','Үзвэрийн доторх жижиг тээвэр','Хувийн зардал, аяллын даатгал'],en:['Train tickets Ulaanbaatar – Zamyn-Uud','Other meals (hotpot, BBQ, street food)','Small transport inside scenic areas','Personal expenses, travel insurance'],ko:['울란바토르–자민우드 기차표','기타 식사 (훠궈, 바비큐, 먹자골목)','관광지 내 셔틀 등 교통','개인경비, 여행자보험']},
- opts:{mn:['Чунчины халуун тогоо','Уулын оройн шарсан мах','Ба И хоолны гудамжны зууш'],en:['Chongqing hotpot','Hilltop BBQ','Bayi street snacks'],ko:['충칭 훠궈','산 정상 바비큐','바이 먹자골목 간식']},
- note:{mn:'Үзвэрийн тасалбар багцын хөнгөлөлттэй үнэтэй тул аялагч өөрийн шалтгаанаар эсвэл үер, зам хаагдах зэрэг давагдашгүй хүчин зүйлээр үзвэрт орж чадаагүй ч буцаан олголт хийхгүй. Үнийг 1 юань = 550₮ ханшаар бодсон, ханшаас хамаарч өөрчлөгдөж болно.',en:'Tickets are package-rate and non-refundable if you skip a sight for personal reasons or force majeure (floods, road closures). Prices are calculated at 1 CNY = 550 MNT and may change with the exchange rate.',ko:'관광지 입장권은 패키지 할인가로, 개인 사유 또는 홍수·도로 통제 등 불가항력으로 입장하지 못해도 환불되지 않습니다. 가격은 1위안 = 550투그릭 기준이며 환율에 따라 변동될 수 있습니다.'}};
-
-intl.unshift(chongqing,...hainan);
-intl.forEach(x=>x.c='abroad');
-
-const slides=[
- {k:'taiga',t:{mn:'Онцлох аялал',en:'Featured',ko:'추천 여행'},h:FEAT,p:{mn:'Морин чарга, хорхог, модон баня. Хотын утаанаас холдох амралтын өдөр.',en:'Horse sleigh, khorkhog and a wooden sauna — a weekend away from the city smog.',ko:'말썰매, 허르헉, 통나무 사우나 — 도시를 벗어나는 주말 여행.'},a:'#featured'},
- {img:'ubnight',t:{mn:'Хотын аялал',en:'City tour',ko:'시내 투어'},h:{mn:'Улаанбаатар хотын аялал',en:'Ulaanbaatar city tour',ko:'울란바토르 시티투어'},p:{mn:'Сүхбаатарын талбай, Гандан, Зайсан — гол үзвэрүүдийг нэг өдөрт.',en:'Sukhbaatar Square, Gandan and Zaisan — the top sights in one day.',ko:'수흐바타르 광장·간단 사원·자이승 — 핵심 명소를 하루에.'},a:'#spots',tab:'spot'},
- {img:'aglag',t:{mn:'Соёлын аялал',en:'Culture',ko:'문화 여행'},h:{mn:'Аглаг бүтээлийн хийд',en:'Aglag Buteeliin Monastery',ko:'아글락 부테엘링 사원'},p:{mn:'Нарсан ойтой уулын энгэрт орших хийд — нэг өдрийн аялал.',en:'A monastery on a forested rocky hillside — an easy day trip.',ko:'소나무 숲 바위산 속 사원 — 당일 여행.'},a:'#spots',tab:'spot'},
- {img:'riders',t:{mn:'Дотоодын аялал',en:'Mongolia tours',ko:'몽골 여행'},h:{mn:'Монгол талаар морьтой аялал',en:'Ride across the Mongolian steppe',ko:'몽골 초원 승마 여행'},p:{mn:'Хустай, Тэрэлж — хотоос ойрхон нэг өдрийн аялал.',en:'Hustai and Terelj — day trips close to the city.',ko:'후스타이·테를지 — 도시 근교 당일 여행.'},a:'#dom'},
- {img:'eagle',t:{mn:'Соёлын аялал',en:'Culture',ko:'문화 여행'},h:{mn:'Алтайн бүргэдийн баяр',en:'Altai Golden Eagle Festival',ko:'알타이 독수리 축제'},p:{mn:'Казах бүргэдчдийн уламжлал, Алтайн уулс.',en:'Kazakh eagle-hunting traditions in the Altai mountains.',ko:'알타이 산맥 카자흐 독수리 사냥꾼의 전통.'},a:'#dom'},
- {img:'cq1',t:{mn:'Шинэ гадаад аялал',en:'New international tour',ko:'NEW 해외여행'},h:{mn:'Чунчин – Улун 9 өдөр',en:'Chongqing – Wulong, 9 days',ko:'충칭 – 우룽 9일'},p:{mn:`12/13, 12/20, 12/27-нд хөдөлнө. Том хүн ${cqP(3650).toLocaleString('en-US')}₮-өөс.`,en:`Departs 13, 20 and 27 Dec. Adults from ${cqP(3650).toLocaleString('en-US')}₮.`,ko:`12/13, 12/20, 12/27 출발. 성인 ${cqP(3650).toLocaleString('en-US')}₮~`},a:'#intl',open:'cq9'},
- {k:'thai',t:{mn:'Гадаад аялал',en:'International',ko:'해외 여행'},h:{mn:'Өвлийн хүйтнээс дулаан далай руу',en:'Escape the cold to warm seas',ko:'추운 겨울, 따뜻한 바다로'},p:{mn:'Тайланд, Вьетнам, Япон, Солонгос — виз, нислэгтэй багц.',en:'Thailand, Vietnam, Japan, Korea — packages with visa and flights.',ko:'태국·베트남·일본·한국 — 비자·항공 포함 패키지.'},a:'#intl'}
-];
-
-const days=[
- [['08:30',{mn:'Улаанбаатараас хөдлөх',en:'Depart Ulaanbaatar',ko:'울란바토르 출발'},{mn:'Дулаан автобусаар',en:'By heated minibus',ko:'난방 미니버스 이용'}],
-  ['11:30',{mn:'Ирж байрлах',en:'Arrive & check in',ko:'도착 및 체크인'},{mn:'Гэр, модон байшинд байрлаж, халуун цай',en:'Settle into your ger or cabin, hot milk tea',ko:'게르·통나무집 입실, 따뜻한 수태차'}],
-  ['12:30',{mn:'Үдийн хоол',en:'Lunch',ko:'점심 식사'},{mn:'Монгол үндэсний хоол',en:'Traditional Mongolian food',ko:'몽골 전통 음식'}],
-  ['14:00',{mn:'Морин чарга, ойн аялал',en:'Horse sleigh through the forest',ko:'말썰매 숲길 투어'},{mn:'Цастай нарс, шинэсэн ойгоор',en:'Through snowy pine and larch forest',ko:'눈 덮인 소나무·낙엽송 숲'}],
-  ['16:30',{mn:'Мөсөн гулгуур, шагай харваа',en:'Ice sliding & ankle-bone shooting',ko:'얼음 썰매 & 샤가이 놀이'},{mn:'Голын мөсөн дээр',en:'On the frozen river',ko:'얼어붙은 강 위에서'}],
-  ['19:00',{mn:'Хорхогийн оройн зоог',en:'Khorkhog dinner',ko:'허르헉 저녁 식사'},{mn:'Халуун чулуунд болгосон хорхог',en:'Mutton cooked with hot stones',ko:'달군 돌로 익힌 양고기 요리'}],
-  ['21:00',{mn:'Түүдэг гал, модон баня',en:'Campfire & wooden sauna',ko:'캠프파이어 & 통나무 사우나'},{mn:'Оддын дор',en:'Under the stars',ko:'쏟아지는 별 아래에서'}]],
- [['09:00',{mn:'Өглөөний цай',en:'Breakfast',ko:'아침 식사'},{mn:'Сүүтэй цай, бууз, боорцог',en:'Milk tea, buuz dumplings, boortsog',ko:'수태차, 보즈(만두), 보르쵹'}],
-  ['10:30',{mn:'Цасан явган аялал',en:'Snow hike',ko:'설산 트레킹'},{mn:'Хөтөчтэй уулын оройд гарах',en:'Guided hike to a hilltop viewpoint',ko:'가이드와 함께 전망 언덕까지'}],
-  ['12:30',{mn:'Үдийн хоол',en:'Lunch',ko:'점심 식사'},{mn:'Тайгын амтат хоол',en:'Hearty taiga lunch',ko:'든든한 타이가식 점심'}],
-  ['14:00',{mn:'Чөлөөт цаг',en:'Free time',ko:'자유 시간'},{mn:'Чарга, цасан хүн, зураг авалт',en:'Sledding, snowmen, photos',ko:'썰매, 눈사람, 사진 촬영'}],
-  ['15:00',{mn:'Буцах',en:'Head back',ko:'귀환 출발'},{mn:'Улаанбаатар руу хөдлөх',en:'Drive to Ulaanbaatar',ko:'울란바토르로 출발'}],
-  ['18:00',{mn:'Улаанбаатарт ирэх',en:'Arrive in Ulaanbaatar',ko:'울란바토르 도착'},{mn:'Аялал өндөрлөнө',en:'End of tour',ko:'여행 종료'}]]
-];
-
-const spots=[
- {img:'sukh',n:{mn:'Сүхбаатарын талбай',en:'Sukhbaatar Square',ko:'수흐바타르 광장'},
-  d:{mn:'Улаанбаатар хотын төв талбай. Голд нь Д.Сүхбаатарын морьт хөшөө, хойд талд нь Чингис хааны хөшөө бүхий Засгийн газрын ордон байрладаг. Дуурь бүжгийн театр, Соёлын төв өргөө, Blue Sky цамхаг зэрэг хотын бэлгэ тэмдэг болсон барилгууд талбайг тойрно.',en:'The central square of Ulaanbaatar, with the equestrian statue of D. Sukhbaatar in the middle and the Government Palace with its Chinggis Khaan monument on the north side. The Opera House, the Cultural Palace and the Blue Sky Tower line the square.',ko:'울란바토르의 중앙 광장으로, 가운데에 수흐바타르 기마상이, 북쪽에는 칭기스칸 동상이 있는 정부청사가 있습니다. 오페라 극장, 문화궁전, 블루스카이 타워 등 도시의 랜드마크가 광장을 둘러싸고 있습니다.'},
-  tip:{mn:'Хотын аялалд багтсан · Орой гэрэлтүүлэгтэй үед ч сайхан',en:'Included in the city tour · Lovely when lit up at night',ko:'시티투어 포함 · 야간 조명도 아름다움'},
-  tg:{mn:['ТөвТалбай','ЗасгийнГазрынОрдон','ХотынАялал'],en:['CitySquare','GovernmentPalace','CityTour'],ko:['중앙광장','정부청사','시티투어']}},
- {img:'gandan',n:{mn:'Гандантэгчэнлин хийд',en:'Gandan Monastery',ko:'간단 사원'},
-  d:{mn:'Улаанбаатар хотын төвд орших Монголын хамгийн том буддын хийд. 19-р зуунд байгуулагдсан бөгөөд одоо ч олон зуун лам хуврагтай, идэвхтэй үйл ажиллагаатай. Гол сүм болох Мэгжид Жанрайсигт 26.5 м орчим өндөр Жанрайсиг бурхан залрасан. Өглөө лам нарын ном уншихыг сонсох боломжтой.',
-     en:'Mongolia’s largest Buddhist monastery, in the heart of Ulaanbaatar. Founded in the 19th century, it is still a living monastery where hundreds of monks study and pray. The main Megjid Janraisig temple houses a statue of Avalokiteshvara about 26.5 m tall. Come in the morning to hear the monks chanting.',
-     ko:'울란바토르 도심에 있는 몽골 최대의 불교 사원으로, 19세기에 세워져 지금도 수백 명의 승려가 생활하며 수행하는 살아있는 사원입니다. 중심 건물인 멕지드 잔라이식 법당에는 높이 약 26.5m의 관세음보살 입상이 모셔져 있어 압도적인 분위기를 느낄 수 있습니다. 아침 시간에는 승려들의 독경 소리를 들을 수 있습니다.'},
-  tip:{mn:'Өглөө 9–10 цагт очихыг зөвлөе · Сүм дотор зураг авах журмыг газар дээр нь асуугаарай',en:'Best at 9–10 am · Ask on site about photography rules inside the temple',ko:'오전 9~10시 방문 추천 · 사원 내부 촬영 규정은 현장에서 확인'},
-  tg:{mn:['Хийд','Буддизм','ХотынАялал'],en:['Monastery','Buddhism','CityTour'],ko:['사원','불교','시내투어']}},
- {img:'zaisan',n:{mn:'Зайсан толгой',en:'Zaisan Memorial',ko:'자이승 전망대'},
-  d:{mn:'Хотын урд талын толгой дээр 1971 онд дэлхийн II дайнд оролцсон Монгол, Зөвлөлтийн цэргүүдийн дурсгалд зориулан босгосон цогцолбор. 300 орчим шат өгсөж гарахад дугуй мозайк зураг, Улаанбаатар хот, Туул гол, Богд хан уул алган дээр мэт харагдана. Нар жаргах үеэр хамгийн үзэсгэлэнтэй.',
-     en:'A hilltop memorial south of the city, built in 1971 to honour Mongolian and Soviet soldiers of the Second World War. Climb about 300 steps to the circular mosaic and a panoramic view of Ulaanbaatar, the Tuul River and Bogd Khan Mountain. Most beautiful at sunset.',
-     ko:'울란바토르 남쪽 언덕 위에 세워진 기념탑으로, 제2차 세계대전 당시 몽골과 소련 군인들을 기리기 위해 1971년에 건립되었습니다. 약 300개의 계단을 오르면 정상의 원형 모자이크 벽화와 함께 울란바토르 시내와 톨강, 복드칸 산이 한눈에 펼쳐집니다. 해 질 녘 야경 명소로도 유명합니다.'},
-  tip:{mn:'Нар жаргах үеэр очихыг зөвлөе · Орой дээр салхитай тул хүрэм авч яваарай',en:'Go at sunset · It is windy at the top, bring a jacket',ko:'일몰 시간 방문 추천 · 정상은 바람이 강하니 겉옷 필수'},
-  tg:{mn:['ҮзэмжийнЦэг','ШөнийнХот','Зураг'],en:['Viewpoint','NightView','PhotoSpot'],ko:['전망대','야경','포토스팟']}},
- {img:'buddha',n:{mn:'Буддагийн цогцолбор',en:'Buddha Park',ko:'붓다 파크'},
-  d:{mn:'Зайсан толгойн яг доор байрлах цэцэрлэгт хүрээлэн. Уулын дэвсгэр дээр алтан шарласан том Буддагийн хөшөө сүндэрлэнэ. Хөшөөний суурин дотор жижиг сүмтэй, алхалтын зам, сандал тохижуулсан тул Зайсантай хамт үзэхэд тохиромжтой.',
-     en:'A park just below Zaisan hill, where a large golden Buddha statue stands against the mountains. There is a small shrine inside the base, plus walking paths and benches — easy to combine with Zaisan.',
-     ko:'자이승 전망대 바로 아래에 있는 공원으로, 거대한 황금 불상이 산을 배경으로 서 있습니다. 불상 아래 기단에는 작은 법당이 있으며, 산책로와 벤치가 잘 갖춰져 있어 자이승 전망대와 함께 둘러보기 좋습니다.'},
-  tip:{mn:'Зайсантай хамт 1–2 цаг',en:'1–2 hours together with Zaisan',ko:'자이승 전망대와 함께 1~2시간 코스'},
-  tg:{mn:['Будда','ЦэцэрлэгтХүрээлэн','Алхалт'],en:['Buddha','Park','Walk'],ko:['불상','공원','산책']}},
- {img:'aglag',n:{mn:'Аглаг бүтээлийн хийд',en:'Aglag Buteeliin Monastery',ko:'아글락 부테엘링 사원'},
-  d:{mn:'Улаанбаатараас хойш 100 орчим км, Төв аймгийн Борнуур сумын нутагт, нарсан ойтой хадат уулын энгэрт орших хийд. Хад чулуу, нарсан ой дундуур өгсөх зам, гоё модон сүм, нам гүм бясалгалын орчин нь амрах, бясалгах хүсэлтэй аялагчдад онцгой таалагддаг.',
-     en:'About 100 km north of Ulaanbaatar in Bornuur, Tuv province, this monastery sits on a rocky, pine-covered hillside. A trail winds through boulders and forest to a beautiful wooden temple and quiet meditation spaces — a favourite for travellers looking to slow down.',
-     ko:'울란바토르에서 북쪽으로 약 100km 떨어진 투브 아이막 보르노르 지역의 숲속 바위산 중턱에 자리한 사원입니다. 기암괴석과 소나무 숲 사이로 이어지는 산책길을 따라 오르면 아름다운 목조 사원과 조용한 명상 공간을 만날 수 있어, 힐링과 명상을 원하는 여행자에게 특히 인기가 많습니다.'},
-  tip:{mn:'Нэг өдрийн аялал · Шат ихтэй тул эвтэйхэн гутал өмсөөрэй',en:'Easy day trip · Lots of steps, wear comfortable shoes',ko:'당일치기 가능 · 계단이 많으니 편한 신발 추천'},
-  tg:{mn:['Хийд','Бясалгал','Ой','НэгӨдөр'],en:['Monastery','Meditation','Forest','DayTrip'],ko:['사원','명상','숲','당일투어']}}
-];
-
-const stays=[
- {imgs:['tu1','tu2','tu3'],n:{mn:'Best Western Premier Түшин зочид буудал',en:'Best Western Premier Tuushin Hotel',ko:'베스트웨스턴 프리미어 투신 호텔'},sub:{mn:'Улаанбаатар · хотын төв',en:'Ulaanbaatar · city centre',ko:'울란바토르 · 시내 중심'},
-  d:{mn:'2013 онд нээгдсэн, 198 өрөөтэй буудал. Сүхбаатарын талбай хүртэл 2–5 минут алхана. Ойролцоо Засгийн газрын ордон, Үндэсний музей, Сэнтрал Тауэр, Галлериа байрладаг.',en:'Opened in 2013 with 198 rooms, a 2–5 minute walk from Sukhbaatar Square. Government Palace, the National Museum, Central Tower and Galleria are all nearby.',ko:'2013년 개업, 198실 규모. 수흐바타르 광장까지 도보 2~5분이며 정부청사, 국립박물관, 센트럴 타워, 갤러리아가 가깝습니다.'},
-  f:{mn:['Үнэгүй Wi-Fi, сейф, мини бар, кофе чанагч','Бизнес төв, саун, спа, массаж, фитнес','Гоо сайхны салон, ресторан, лоунж кафе','Check-in 14:00 / check-out 12:00'],en:['Free Wi-Fi, safe, minibar, coffee maker','Business centre, sauna, spa, massage, gym','Beauty salon, restaurant, lounge café','Check-in 14:00 / check-out 12:00'],ko:['무료 Wi-Fi, 금고, 미니바, 커피메이커','비즈니스 센터, 사우나, 스파, 마사지, 헬스장','미용실, 레스토랑, 라운지 카페','체크인 14:00 / 체크아웃 12:00']},
-  r:{mn:'198 өрөө, 2 хүний болон ганцаарчилсан',en:'198 rooms, twin and single',ko:'198실, 트윈·싱글'},u:{mn:'Хотын болон солонгос багц (хүсэлтээр)',en:'City and Korean packages (on request)',ko:'시내·한국인 패키지 (요청 시)'}},
- {imgs:['sh1','sh2','sh3'],n:{mn:'Shangri-La Улаанбаатар',en:'Shangri-La Ulaanbaatar',ko:'샹그릴라 호텔 울란바토르'},sub:{mn:'5★ · Олимпийн гудамж',en:'5★ · Olympic Street',ko:'5성 · 올림픽 거리'},
-  d:{mn:'2016 онд нээгдсэн, 290 өрөөтэй тансаг зэрэглэлийн буудал. Сүхбаатарын талбай, Үндэсний музей, Shangri-La төв ойрхон.',en:'A luxury hotel opened in 2016 with 290 rooms, close to Sukhbaatar Square, the National Museum and the Shangri-La Centre.',ko:'2016년 개업한 290실 규모의 럭셔리 호텔로, 수흐바타르 광장, 국립박물관, 샹그릴라 센터와 가깝습니다.'},
-  f:{mn:['Тусдаа шүршүүр, ванн, халдаг шал','Усан бассейн, спа, саун, жакузи, фитнес','Лоунж, бар, ресторанууд, Adventure Zone','Check-in 14:00 / check-out 12:00'],en:['Separate shower and bath, heated bathroom floor','Pool, spa, sauna, whirlpool, gym','Lounge, bar, restaurants, Adventure Zone','Check-in 14:00 / check-out 12:00'],ko:['샤워부스·욕조 분리, 욕실 바닥 난방','수영장, 스파, 사우나, 월풀, 헬스장','라운지·바, 레스토랑, 어드벤처 존','체크인 14:00 / 체크아웃 12:00']},
-  r:{mn:'290 өрөө',en:'290 rooms',ko:'290실'},u:{mn:'5★ сонголттой багцууд',en:'Packages with a 5★ option',ko:'5성급 선택 패키지'}},
- {imgs:['bo1','bo2','bo3'],n:{mn:'Premium Bolor Resort',en:'Premium Bolor Resort',ko:'볼로르 프리미엄 리조트'},sub:{mn:'Тэрэлжийн ойролцоо · 2024 онд нээгдсэн',en:'Near Terelj · opened 2024',ko:'테를지 인근 · 2024년 개업'},
-  d:{mn:'Тэрэлжийн байгалийн цогцолборт газрын ойролцоо, Налайх дүүрэгт байрлах шинэ амралтын цогцолбор: 117 өрөөтэй буудал, 74 VIP гэр, 2 давхар 9 гэр бүлийн байшин, 6 VIP байшин.',en:'A new resort near Terelj National Park (Nalaikh district): a 117-room hotel, 74 VIP gers, nine two-storey family houses and six VIP houses.',ko:'테를지 국립공원 인근(날라이흐 구)의 신규 리조트: 호텔 117실, VIP 게르 74동, 2층 패밀리 하우스 9동, VIP 하우스 6동.'},
-  f:{mn:['Усан бассейн, фитнес, спа, массаж','Кофе шоп, бэлэг дурсгалын дэлгүүр','Хүүхдийн тоглоомын талбай, спорт талбай','3 минутын зайд 24 цагийн CU дэлгүүр'],en:['Pool, fitness, spa, massage','Coffee shop and souvenir shop','Kids’ playground and sports ground','24-hour CU store 3 minutes away'],ko:['수영장, 피트니스, 스파, 마사지','커피숍, 기념품숍','어린이 놀이터, 운동장','도보 3분 거리 CU 24시 편의점']},
-  r:{mn:'Буудлын өрөө, VIP гэр, гэр бүлийн байшин',en:'Hotel rooms, VIP gers, family houses',ko:'호텔 객실, VIP 게르, 패밀리 하우스'},u:{mn:'Тэрэлжийн аялал (хүсэлтээр)',en:'Terelj tours (on request)',ko:'테를지 투어 (요청 시)'}},
- {k:'hotel',n:{mn:'Сүнжин Гранд зочид буудал',en:'Sunjin Grand Hotel',ko:'선진그랜드 호텔'},sub:{mn:'4★ · Улаанбаатар',en:'4★ · Ulaanbaatar',ko:'4성 · 울란바토르'},
-  d:{mn:'Солонгос аялагчдын өвлийн багцад байрладаг, Улаанбаатар хотод байрлах 4 одтой зочид буудал. Хүсвэл 5 одтой буудлаар сольж болно.',en:'The 4-star Ulaanbaatar hotel used on our winter packages for Korean travellers. A 5-star upgrade is available on request.',ko:'한국인 동계 패키지에서 이용하는 울란바토르 4성급 호텔입니다. 원하시면 5성급 호텔로 변경 가능합니다.'},
-  r:{mn:'2 хүний өрөө, ганцаараа байрлах боломжтой',en:'Twin rooms, single rooms available',ko:'2인 1실, 싱글 가능'},u:{mn:'Улаанбаатар + Тэрэлж 2шөнө 3өдөр, 3шөнө 4өдөр',en:'UB + Terelj 3D2N, 4D3N',ko:'울란+테를지 2박3일, 3박4일'}},
- {imgs:['st1','st2','st3'],n:{mn:'Star Tour гэр бааз',en:'Star Tour ger camp',ko:'스타투어 게르캠프'},sub:{mn:'Гэр бааз · Тэрэлж',en:'Ger camp · Terelj',ko:'게르캠프 · 테를지'},
-  d:{mn:'Тэрэлжийн байгалийн цогцолборт газарт байрлах гэр бааз. 120 хүний багтаамжтай ресторан, хурлын заалтай. Өвлийн аялалд хорхогийн оройн зоог барьж, гэрт хонож оддын тэнгэр харна.',en:'A ger camp in Terelj National Park with a restaurant and conference hall for 120. On winter trips you enjoy a khorkhog dinner, sleep in a ger and watch the stars.',ko:'테를지 국립공원 내 게르캠프로, 120명 수용 레스토랑·컨벤션 홀을 갖추고 있습니다. 겨울에는 허르헉 저녁과 함께 게르에서 숙박하며 별을 감상합니다.'},
-  f:{mn:['Өглөөний буфет: салат, будаатай хоол, жигнэсэн бууз, гахайн махан хуурга, шөл, кимчи, жимс','Өдөр, оройн хоол: солонгос (булгоги, хүйтэн гоймон), монгол (бууз, хуушуур, гуляш)','Онцгой хоол: хорхог, шарсан торойн мах','Ресторан / хурлын заал — 120 хүн'],en:['Breakfast buffet: salads, cereal, toast, eggs, dumplings, fried rice, porridge, soups, kimchi, fruit','Lunch & dinner: Korean (bulgogi, cold noodles) or Mongolian (buuz, khuushuur, goulash)','Specials: khorkhog and mini roast pig BBQ','Restaurant / conference hall for 120'],ko:['조식 뷔페: 샐러드, 시리얼, 토스트, 계란, 만두, 볶음밥, 죽, 된장국·미역국, 김치, 과일','중·석식: 한식(제육볶음, 불고기, 냉면, 콩국수) 또는 현지식(보즈·호쇼르, 골리아쉬)','특식: 허르헉, 미니 통돼지 BBQ','레스토랑 / 컨벤션 120명 수용']},
-  r:{mn:'Гэрт 4 хүн, ганцаараа байрлах гэр боломжтой',en:'4 per ger, single gers available',ko:'4인 1실, 싱글 게르 가능'},u:{mn:'Өвлийн солонгос багцууд',en:'Winter Korean packages',ko:'동계 한국인 패키지'}},
- {imgs:['bg1','bg2','bg3'],n:{mn:'Баянговь жуулчны бааз',en:'Bayangobi tourist camp',ko:'바양고비 캠프'},sub:{mn:'Элсэн тасархай · Булган, Рашаант сум',en:'Elsen Tasarkhai · Rashaant, Bulgan',ko:'엘승 타사르하이 · 불간 라샨트 솜'},
-  d:{mn:'1992 оноос хойш үйл ажиллагаа явуулж буй, Элсэн тасархайн манхан элсний дэргэдэх бааз. 40 уламжлалт гэр, 10 VIP гэртэй.',en:'Running since 1992 beside the Elsen Tasarkhai sand dunes, with 40 traditional gers and 10 VIP gers.',ko:'1992년부터 운영 중인 엘승 타사르하이 모래언덕 옆 캠프로, 전통 게르 40동과 VIP 게르 10동을 갖추고 있습니다.'},
-  f:{mn:['Ресторан, зогсоол','Тэмээ, морь унах','VIP гэр: дотроо бие засах газар, шүршүүртэй','Уламжлалт гэр: гадна нийтийн бие засах газар, шүршүүр','Check-in 14:00 / check-out 12:00'],en:['Restaurant and parking','Camel and horse riding','VIP gers: private toilet and shower','Traditional gers: shared toilets and showers','Check-in 14:00 / check-out 12:00'],ko:['레스토랑, 주차장','낙타·승마 체험','VIP 게르: 내부 화장실·샤워','전통 게르: 외부 공용 화장실·샤워실','체크인 14:00 / 체크아웃 12:00']},
-  r:{mn:'40 уламжлалт гэр, 10 VIP гэр',en:'40 traditional gers, 10 VIP gers',ko:'전통 게르 40동, VIP 게르 10동'},u:{mn:'Хархорум, Төв Монголын аялал (хүсэлтээр)',en:'Kharkhorin & central Mongolia tours (on request)',ko:'하르허링·중부 몽골 투어 (요청 시)'}},
- {k:'camp',n:{mn:'Тэрэлж VIP гэр бааз',en:'Terelj VIP ger camp',ko:'테를지 VIP 게르캠프'},sub:{mn:'VIP гэр · Тэрэлж',en:'VIP gers · Terelj',ko:'VIP 게르 · 테를지'},
-  d:{mn:'Илүү тухтай VIP гэрүүдтэй бааз. Зуны Дундговь + Тэрэлж аялалд Тэрэлжид нэг шөнө байрлана.',en:'A camp with more comfortable VIP gers, where the summer Dundgovi + Terelj tour spends one night.',ko:'보다 편안한 VIP 게르를 갖춘 캠프로, 하계 돈드고비+테를지 상품에서 1박합니다.'},
-  r:{mn:'Гэрт 2 хүн',en:'2 per ger',ko:'2인 1실'},u:{mn:'Дундговь + Тэрэлж 6 өдөр 5 шөнө',en:'Dundgovi + Terelj 6D5N',ko:'돈드고비+테를지 5박6일'}},
- {k:'gobi',n:{mn:'Дундговийн уламжлалт гэр бааз',en:'Traditional ger camps in Dundgovi',ko:'돈드고비 전통 게르캠프'},sub:{mn:'Цагаан суварга · Бага газрын чулуу',en:'Tsagaan Suvarga · Baga Gazriin Chuluu',ko:'차강소브라가 · 바가가자린촐로'},
-  d:{mn:'Говийн үзэсгэлэнт газруудын ойролцоох уламжлалт гэр баазууд. Шөнө оддын тэнгэр гайхамшигтай. Ариун цэврийн хэрэгслээ заавал авч яваарай.',en:'Traditional ger camps close to the Gobi sights, with spectacular night skies. Please bring your own toiletries.',ko:'고비 명소 인근의 전통 게르캠프로, 밤하늘의 별이 아름답습니다. 개인 세면도구를 꼭 준비하세요.'},
-  r:{mn:'Гэрт 4 хүн',en:'4 per ger',ko:'4인 1실'},u:{mn:'Дундговь + Тэрэлж 6 өдөр 5 шөнө',en:'Dundgovi + Terelj 6D5N',ko:'돈드고비+테를지 5박6일'}},
- {k:'taiga',n:{mn:'Тайгын гэр, модон байшин',en:'Taiga gers & wooden cabins',ko:'타이가 게르·통나무집'},sub:{mn:'Онцлох өвлийн аялал',en:'Featured winter tour',ko:'겨울 추천 여행'},
-  d:{mn:'Нарсан ой дундах дулаан гэр, модон байшин. Модон баня, түүдэг гал, морин чарга бүгд ойрхон.',en:'Warm gers and wooden cabins among the pines, with a wooden sauna, campfire and horse sleigh close at hand.',ko:'소나무 숲속의 따뜻한 게르와 통나무집. 통나무 사우나, 캠프파이어, 말썰매를 바로 즐길 수 있습니다.'},
-  r:{mn:'Гэр бүл, бүлгээр',en:'Family and group rooms',ko:'가족·단체 객실'},u:{mn:'Онцлох аялал — 1 шөнө 2 өдөр',en:'Featured tour — 2D1N',ko:'추천 여행 — 1박2일'}},
- {k:'hainan',n:{mn:'Хайнаны 5★ буудлууд',en:'Hainan 5★ hotels',ko:'하이난 5성 호텔'},sub:{mn:'Sheng Yi Holidays · Narada Resort · Wanda Realm',en:'Sheng Yi Holidays · Narada Resort · Wanda Realm',ko:'Sheng Yi Holidays · Narada Resort · Wanda Realm'},
-  d:{mn:'Саньяа хотын 5 одтой амралтын буудлууд. Далай харсан өрөөг нэмэлт төлбөртэй сонгож болно.',en:'5-star resort hotels in Sanya. Sea-view rooms are available for a supplement.',ko:'싼야의 5성급 리조트 호텔입니다. 오션뷰 객실은 추가 요금으로 선택 가능합니다.'},
-  r:{mn:'2 хүний өрөө',en:'Twin share',ko:'2인 1실'},u:{mn:'Хайнан 7 өдөр 7 шөнө',en:'Hainan 7D7N',ko:'하이난 7일 7박'}},
- {k:'hainan',n:{mn:'Хайнаны 4★ буудлууд',en:'Hainan 4★ hotels',ko:'하이난 4성 호텔'},sub:{mn:'Paxton Vacances · Gentl Grown Realm',en:'Paxton Vacances · Gentl Grown Realm',ko:'Paxton Vacances · Gentl Grown Realm'},
-  d:{mn:'Үнэ, чанарын хувьд тохиромжтой 4 одтой буудлууд, ижил зэрэглэлийн буудлаар солигдож болно.',en:'Good-value 4-star hotels; a similar hotel may be used.',ko:'합리적인 4성급 호텔로, 동급 호텔로 변경될 수 있습니다.'},
-  r:{mn:'2 хүний өрөө',en:'Twin share',ko:'2인 1실'},u:{mn:'Хайнан 7 өдөр 7 шөнө, 9 өдөр 8 шөнө',en:'Hainan 7D7N, 9D8N',ko:'하이난 7일 7박, 9일 8박'}},
- {k:'hainan',n:{mn:'Phoenix Island Resort',en:'Phoenix Island Resort',ko:'피닉스 아일랜드 리조트'},sub:{mn:'5★ · Саньяа',en:'5★ · Sanya',ko:'5성 · 싼야'},
-  d:{mn:'Саньяагийн хиймэл арал дээрх онцлог хэлбэртэй цамхаг буудал, бүх өрөөнөөс далай харагдана.',en:'Distinctive towers on Sanya’s man-made island, with sea views from every room.',ko:'싼야 인공섬 위의 독특한 타워형 리조트로, 전 객실에서 바다가 보입니다.'},
-  r:{mn:'Далай харсан 2 хүний өрөө',en:'Sea-view twin rooms',ko:'오션뷰 2인 1실'},u:{mn:'Хайнан 9 өдөр 8 шөнө',en:'Hainan 9D8N',ko:'하이난 9일 8박'}}
-];
-let stab='stay';
-const renderStays=()=>{$('staylist').innerHTML=stays.map(x=>`<article class="spot">${x.imgs?`<div class="ph"><img src="${imgsrc(x.imgs[0])}" alt="${esc(L(x.n))}" loading="lazy"><div class="thumbs">${x.imgs.map((m,i)=>`<button type="button" data-sw="${m}" aria-pressed="${i===0}" aria-label="${i+1}"><img src="${imgsrc(m)}" alt="" loading="lazy"></button>`).join('')}</div></div>`:x.img?`<img src="${imgsrc(x.img)}" alt="${esc(L(x.n))}" loading="lazy">`:`<div class="pic2">${scene(x.k)}</div>`}<div class="tx"><span class="sub">${esc(L(x.sub))}</span><h3>${esc(L(x.n))}</h3><p>${esc(L(x.d))}</p>${x.f?`<ul class="fl">${L(x.f).map(z=>`<li>${esc(z)}</li>`).join('')}</ul>`:''}<dl><dt>${esc(t('room'))}</dt><dd>${esc(L(x.r))}</dd><dt>${esc(t('used'))}</dt><dd>${esc(L(x.u))}</dd></dl></div></article>`).join('');
-  $('stabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===stab));$('staylist').hidden=stab!=='stay';$('spotlist').hidden=stab!=='spot';$('showp').hidden=stab!=='show'};
-const tallPf=['pf6','pf7','pf8'];$('gal').innerHTML=['pf1','pf2','pf3','pf4','pf5','pf6','pf7','pf8','pf9'].map(m=>`<img src="${imgsrc(m)}" alt="Tsagaan Lavai" loading="lazy"${tallPf.includes(m)?' class="tall"':''}>`).join('');
-$('staylist').addEventListener('click',e=>{const b=e.target.closest('[data-sw]');if(!b)return;const ph=b.closest('.ph');ph.querySelector(':scope>img').src=imgsrc(b.dataset.sw);ph.querySelectorAll('[data-sw]').forEach(z=>z.setAttribute('aria-pressed',z===b))});
-$('stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){stab=b.dataset.t;renderStays()}});
-const cars=[
- {img:'hiace',n:{mn:'Toyota HiAce',en:'Toyota HiAce',ko:'토요타 하이에이스'},sub:{mn:'Өндөр дээвэртэй микроавтобус',en:'High-roof minibus',ko:'하이루프 승합차'},
-  d:{mn:'Өргөн салон, өндөр дээвэртэй микроавтобус. Гэр бүл, найз нөхөд, бүлгийн аялалд тохиромжтой. Ачаа ихтэй үед нисэх буудлаас тосох, хот болон ойр орчмын аялалд хамгийн их ашиглагддаг.',en:'A spacious high-roof minibus, ideal for families, friends and groups. Our most popular choice for airport pickups with lots of luggage and for city and nearby tours.',ko:'넓은 실내와 높은 천장을 갖춘 하이루프 승합차로, 가족·친구·단체 여행에 적합합니다. 짐이 많은 공항 픽업과 시내·근교 투어에 가장 많이 이용됩니다.'},
-  sp:{mn:[['Суудал','Бүлэг 10–13 хүн (машинаас хамаарна)'],['Зориулалт','Нисэх буудал, хот, ойр орчмын аялал'],['Ачаа','Олон том чемодан багтана']],en:[['Seats','Groups of 10–13 (varies by vehicle)'],['Use','Airport transfers, city & nearby tours'],['Luggage','Fits many large suitcases']],ko:[['좌석','단체 10~13명 (차량별 확인)'],['용도','공항 픽업·샌딩, 시내·근교 투어'],['수하물','대형 캐리어 다수 적재 가능']]},
-  f:{mn:['Бүлэг','Өндөр дээвэр','Халаалттай','Мэргэжлийн жолооч'],en:['Groups','High roof','Heated','Pro driver'],ko:['단체','하이루프','난방','전문 기사']}},
- {img:'vellfire',n:{mn:'Toyota Vellfire',en:'Toyota Vellfire',ko:'토요타 벨파이어'},sub:{mn:'Тансаг зэрэглэлийн минивэн',en:'Premium minivan',ko:'프리미엄 미니밴'},
-  d:{mn:'Тусдаа тухтай суудалтай, чимээ багатай тансаг минивэн. VIP зочин, бизнес аялал, жижиг гэр бүлд зөвлөж байна.',en:'A premium minivan with comfortable captain’s seats and a quiet ride. Recommended for VIP guests, business trips and small families.',ko:'고급 미니밴으로 편안한 독립 좌석과 조용한 승차감을 제공합니다. VIP 고객, 비즈니스 출장, 소규모 가족 여행에 추천합니다.'},
-  sp:{mn:[['Суудал','6 хүртэл зорчигч (жолоочоос гадна)'],['Зориулалт','VIP, бизнес, жижиг аялал'],['Ачаа','3–4 чемодан']],en:[['Seats','Up to 6 passengers plus driver'],['Use','VIP, business, small groups'],['Luggage','3–4 suitcases']],ko:[['좌석','최대 6명 (기사 별도)'],['용도','VIP 의전, 비즈니스, 소규모 여행'],['수하물','캐리어 3~4개']]},
-  f:{mn:['Тансаг','VIP','Жижиг бүлэг','Мэргэжлийн жолооч'],en:['Premium','VIP','Small groups','Pro driver'],ko:['프리미엄','VIP','소규모','전문 기사']}}
-];
-
-const ic={
- winter:'<path d="M15 2v26M4 8.5l22 13M4 21.5l22-13" stroke="#0d1b2a" stroke-width="2.2" stroke-linecap="round"/>',
- gobi:'<path d="M2 22 Q9 12 16 18 Q22 10 28 16 V26 H2Z" fill="#d4af37"/><circle cx="22" cy="7" r="3" fill="#e98b4a"/>',
- lake:'<path d="M3 18 Q8 14 13 18 T23 18 T28 18M3 23 Q8 19 13 23 T23 23 T28 23" stroke="#3b82c4" stroke-width="2.2" fill="none"/><path d="M6 14 L12 5 L18 14Z" fill="#0d1b2a"/>',
- horse:'<path d="M5 14 Q12 10 20 12 L23 6 L26 7 L23 15 V24 M8 15 V24 M19 15V24" stroke="#0d1b2a" stroke-width="2.4" fill="none" stroke-linecap="round"/>',
- culture:'<path d="M4 13 Q15 5 26 13 L24 11 Q15 2 6 11Z" fill="#d4af37"/><rect x="7" y="13" width="16" height="11" fill="#0d1b2a"/><rect x="13" y="17" width="4" height="7" fill="#d4af37"/>',
- abroad:'<path d="M3 17 L27 9 L25 13 L16 16 L12 25 L9 24 L11 17 L5 19Z" fill="#0d1b2a"/>'
+const renderStats=()=>{
+  const s=[['🧳',loaded&&!failed?TOURS.length:'—',t('st_tours')],['🌏',ORDER.length,t('st_dest')],['💬',5,t('st_lang')],['☎','24/7',t('st_247')]];
+  $('stats').innerHTML=s.map(([i,b,l])=>`<div class="stat"><i>${i}</i><div><b>${b}</b><span>${esc(l)}</span></div></div>`).join('');
 };
+const renderDests=()=>{$('dests').innerHTML=ORDER.map(k=>{const n=TOURS.filter(x=>x.k===k).length;return `<a class="dest" href="#tours" data-go="${k}" style='background-image:${bgOf(k)}'>${loaded&&n?`<em>${esc(t('tcount')(n))}</em>`:''}<div><h3>${esc(t('d_'+k))}</h3><span>${esc(t('h_'+k)[1])}</span></div></a>`}).join('')};
+const renderTabs=()=>{$('tabs').innerHTML=['',...ORDER].map(k=>`<button type="button" data-f="${k}" aria-pressed="${filter===k}">${esc(k?t('d_'+k):t('all'))}</button>`).join('')};
+const card=x=>{const r=x.r,p=price(x);return `<article class="tc"><div class="th" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><span class="flag">${esc(t('d_'+x.k))}</span>${durTxt(x)?`<span class="dur">${esc(durTxt(x))}</span>`:''}${yes(r['Нислэг багтсан'])?`<span class="fl">${esc(t('flight'))}</span>`:''}</div>
+  <div class="bd"><h3>${esc(tourTitle(x))}</h3>${r['Чиглэл']&&lang==='mn'?`<div class="route">📍 ${esc(r['Чиглэл'])}</div>`:''}<p>${esc(F(r,'Тайлбар'))}</p>${r['Шошго']&&lang==='mn'?`<div class="tags">${esc(r['Шошго'])}</div>`:''}
+  <div class="ft"><div class="pr"><small>${esc(t('from'))}</small><b>${esc(p||t('req'))}</b></div><button type="button" data-open="${esc(r.ID)}">${esc(t('detail'))} →</button></div></div></article>`};
+const renderGrid=()=>{
+  const g=$('grid');
+  if(!loaded){g.innerHTML=`<div class="loading">${esc(t('loading'))}</div>`;return}
+  if(failed){g.innerHTML=`<div class="empty">${esc(t('fail'))}${PH}</div>`;return}
+  const xs=TOURS.filter(x=>!filter||x.k===filter);
+  g.innerHTML=xs.length?xs.map(card).join(''):`<div class="empty">${esc(t('empty'))}${PH}</div>`;
+};
+const renderVisa=()=>{
+  $('vtabs').innerHTML=ORDER.map(k=>`<button type="button" data-v="${k}" aria-pressed="${vk===k}">${esc(t('d_'+k))}</button>`).join('');
+  $('vnote').textContent=t('vnote');$('vnote').hidden=!t('vnote');
+  const rows=(VISA[vk]||[]).filter(r=>r['Сэдэв']||r['Мэдээлэл']);
+  $('vlist').innerHTML=!loaded?`<div class="loading">${esc(t('loading'))}</div>`:rows.length?rows.map(r=>{const s=r['Эх сурвалж']||'';return `<div class="vi" lang="mn"><b>${esc(r['Сэдэв'])}</b><p>${esc(r['Мэдээлэл'])}</p>${/^https?:\/\//.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(t('src'))}: ${esc(s.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a>`:''}</div>`}).join(''):`<div class="empty">${esc(t('fail'))}${PH}</div>`;
+};
+const renderWhy=()=>{$('whys').innerHTML=t('why').map(([h,p],i)=>`<div class="why"><em>0${i+1}</em><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')};
+const renderForm=()=>{const ft=$('ft'),v=ft.value;ft.innerHTML=`<option value="">${esc(t('f_any'))}</option>`+ORDER.map(k=>{const xs=TOURS.filter(x=>x.k===k);return xs.length?`<optgroup label="${esc(t('d_'+k))}">${xs.map(x=>`<option value="${esc(x.r.ID)}">${esc(tourTitle(x))}</option>`).join('')}</optgroup>`:''}).join('');ft.value=v};
 
-// ---------- state ----------
-let wish=[];try{wish=JSON.parse(localStorage.getItem('nw-wish')||'[]')}catch(e){}
-let season='all',cat='',q='',onlyWish=false,si=0,dayIx=0;
-const heart='<svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21z"/></svg>';
-const pic=x=>x.img?`<img src="${imgsrc(x.img)}" alt="${esc(L(x.n))}" loading="lazy">`:scene(x.k);
-
-// ---------- renderers ----------
-const sl=$('slides'),bi=$('bi');
-const renderSlides=()=>{sl.innerHTML=slides.map(x=>`<a class="slide" href="${x.a}"${x.tab?` data-stab="${x.tab}"`:''}${x.open?` data-open="${x.open}"`:''} aria-label="${esc(L(x.h))}">${x.img?`<img src="${imgsrc(x.img)}" alt="">`:scene(x.k)}<div class="cap"><small>${esc(L(x.t))}</small><h2>${esc(L(x.h))}</h2><p>${esc(L(x.p))}</p></div></a>`).join('');bi.textContent=`${si+1} / ${slides.length}`};
-const go=i=>{si=(i+slides.length)%slides.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
-$('bp').onclick=()=>go(si-1);$('bn').onclick=()=>go(si+1);
-sl.addEventListener('scroll',()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);si=i;bi.textContent=`${i+1} / ${slides.length}`},{passive:true});
-sl.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(si+1);if(e.key==='ArrowLeft')go(si-1)});
-let auto=matchMedia('(prefers-reduced-motion: reduce)').matches?null:setInterval(()=>{const r=sl.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)go(si+1)},6000);
-sl.addEventListener('pointerdown',()=>{clearInterval(auto);auto=null});
-
-const cs=$('cats');
-const renderCats=()=>{cs.innerHTML=Object.keys(ic).map(k=>`<button class="cat" type="button" data-c="${k}" aria-pressed="${k===cat}"><i><svg viewBox="0 0 30 30">${ic[k]}</svg></i>${esc(t('cats')[k])}</button>`).join('')};
-cs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=cat===b.dataset.c?'':b.dataset.c;onlyWish=false;renderCats();renderGrids();$(cat==='abroad'?'intl':'dom').scrollIntoView({behavior:'smooth'})});
-
-const renderFeat=()=>{$('fspec').innerHTML=t('sp').map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');$('inc').innerHTML=t('inc').map(x=>`<li>${esc(x)}</li>`).join('');$('exc').innerHTML=t('exc').map(x=>`<li>${esc(x)}</li>`).join('')};
-const pt=$('ptabs'),tl=$('tl');
-const renderDay=()=>{pt.innerHTML=days.map((d,i)=>`<button role="tab" type="button" aria-selected="${i===dayIx}">${esc(t('day')(i+1))}</button>`).join('');tl.innerHTML=days[dayIx].map(([a,b,c])=>`<li><time>${a}</time><i></i><div><b>${esc(L(b))}</b><span>${esc(L(c))}</span></div></li>`).join('')};
-pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){dayIx=[...pt.children].indexOf(b);renderDay()}});
-
-const renderSpots=()=>{$('spotlist').innerHTML=spots.map(x=>{const other=lang==='mn'?x.n.en:x.n.mn;return `<article class="spot"><img src="${imgsrc(x.img)}" alt="${esc(L(x.n))}" loading="lazy"><div class="tx"><span class="sub">${esc(other)}</span><h3>${esc(L(x.n))}</h3><p>${esc(L(x.d))}</p><div class="tip"><b>${esc(t('tip'))}</b> · ${esc(L(x.tip))}</div><div class="tags">${L(x.tg).map(g=>'#'+esc(g)).join(' ')}</div></div></article>`}).join('')};
-const renderCars=()=>{$('carlist').innerHTML=cars.map(x=>`<article class="car"><img src="${imgsrc(x.img)}" alt="${esc(L(x.n))}" loading="lazy"><div class="tx"><span class="sub">${esc(L(x.sub))}</span><h3>${esc(L(x.n))}</h3><p>${esc(L(x.d))}</p><dl class="spec">${L(x.sp).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl><div class="feats">${L(x.f).map(g=>`<span>${esc(g)}</span>`).join('')}</div><a class="btn" href="#book">${esc(t('car_btn'))}</a></div></article>`).join('')};
-
-const tg=v=>v.toLocaleString('en-US')+'₮';
-const sLab=s=>s==='all'?t('yr'):t('seasons')[s];
-const card=x=>`<article class="pc"><div class="th">${pic(x)}<span class="reg">${esc(L(x.r))}</span><button class="heart" type="button" data-w="${x.id}" aria-label="♥" aria-pressed="${wish.includes(x.id)}">${heart}</button></div>${x.b?`<div class="badges"><span class="bd g">${esc(L(x.b))}</span></div>`:''}<h3>${esc(L(x.n))}</h3><div class="tags">${L(x.tg).map(g=>'#'+esc(g)).join(' ')}</div><div class="meta">${esc(t('dur')(...x.d))} · ${esc(sLab(x.s))}</div><div class="pp"><b>${esc(x.price?t('from')(tg(x.price.from)):t('price'))}</b>${x.plan?`<a href="#${x.id}" data-open="${x.id}">${esc(t('detail'))}</a>`:`<a href="${x.f?'#featured':'#book'}" data-tour="${x.f?'FEAT':x.id}">${esc(x.f?t('detail'):t('book'))}</a>`}</div></article>`;
-const hay=x=>['mn','en','ko'].map(l=>[x.n[l],x.r[l],(x.tg[l]||[]).join(' ')].join(' ')).join(' ').toLowerCase();
-const match=x=>(season==='all'||x.s===season||x.s==='all')&&(!cat||x.c===cat)&&(!q||hay(x).includes(q))&&(!onlyWish||wish.includes(x.id));
-const renderGrids=()=>{const d=dom.filter(match),i=intl.filter(match),k=korea.filter(x=>(!q||hay(x).includes(q))&&(!onlyWish||wish.includes(x.id))),em=`<div class="empty">${t('empty')}</div>`;$('dgrid').innerHTML=d.length?d.map(card).join(''):em;$('igrid').innerHTML=i.length?i.map(card).join(''):em;$('kgrid').innerHTML=k.length?k.map(card).join(''):em};
-const fb=$('fbar');
-const renderSeasons=()=>{fb.innerHTML=['all','winter','summer','autumn'].map(k=>`<button type="button" data-s="${k}" aria-pressed="${k===season}">${esc(t('seasons')[k])}</button>`).join('')};
-const setSeason=s=>{season=s;renderSeasons();renderGrids()};
-fb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setSeason(b.dataset.s)});
-
-const ft=$('ft');
-const renderForm=()=>{const v=ft.value;ft.innerHTML=`<optgroup label="${esc(t('og_f'))}"><option value="FEAT">${esc(L(FEAT))}</option></optgroup><optgroup label="${esc(t('og_d'))}">${dom.filter(x=>!x.f).map(x=>`<option value="${x.id}">${esc(L(x.n))}</option>`).join('')}</optgroup><optgroup label="${esc(t('og_k'))}">${korea.map(x=>`<option value="${x.id}">${esc(L(x.n))}</option>`).join('')}</optgroup><optgroup label="${esc(t('og_i'))}">${intl.map(x=>`<option value="${x.id}">${esc(L(x.n))}</option>`).join('')}</optgroup>`;if(v)ft.value=v;$('why').innerHTML=t('why').map(([a,b])=>`<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')};
-
-const all=()=>[...dom,...intl,...korea];
-let openId='';
-const ov=$('ov'),dlg=$('dlg');
-const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-const renderDlg=()=>{const x=all().find(y=>y.id===openId);if(!x)return;
-  dlg.innerHTML=`<div class="top">${x.gal?`<img src="${imgsrc(x.gal[0])}" alt="" id="dlgimg">`:pic(x)}<button class="x" type="button" id="dx" aria-label="${esc(t('m_close'))}">×</button></div><div class="bd2">
-  <div class="badges">${x.b?`<span class="bd g">${esc(L(x.b))}</span>`:''}<span class="bd">${esc(t('dur')(...x.d))}</span><span class="bd o">${esc(L(x.r))}</span></div>
-  <h2 id="dlgt">${esc(L(x.n))}</h2><p class="lead">${esc(L(x.sum))}</p>${x.gal?`<div class="dgal">${x.gal.map(m=>`<button type="button" data-dg="${m}"><img src="${imgsrc(m)}" alt="" loading="lazy"></button>`).join('')}</div>`:''}${x.price?`<div><h4>${esc(t('m_price'))}</h4><table class="ptab"><thead><tr><th>${esc(t('p_date'))}</th><th>${esc(t('p_ad'))}</th><th>${esc(t('p_ch'))}</th></tr></thead><tbody>${x.price.rows.map(([d,a,c])=>`<tr><td>${esc(L(d))}</td><td class="n">${tg(a)}</td><td class="n">${tg(c)}</td></tr>`).join('')}</tbody></table></div>`:''}
-  <div><h4>${esc(t('m_hotels'))}</h4>${ul(x.hotels.map(L))}</div>
-  <div><h4>${esc(t('m_itin'))}</h4><ol class="days">${x.plan.map((p,i)=>`<li><span class="dn">${esc(t('dn')(i+1))}</span><div><b>${esc(L(p.h))}</b><span>${esc(L(p.d))}</span></div></li>`).join('')}</ol></div>
-  <div class="cols"><div><h4>${esc(t('m_inc'))}</h4>${ul(L(x.inc))}</div><div><h4>${esc(t('m_exc'))}</h4>${ul(L(x.exc))}</div></div>
-  <div><h4>${esc(t('m_opts'))}</h4><div class="chips">${L(x.opts).map(o=>`<span>${esc(o)}</span>`).join('')}</div></div>
-  ${x.veh?`<p class="note">${esc(L(x.veh))}</p>`:''}<p class="note">${esc(L(x.note))}</p>
-  <div class="acts"><a class="btn gold" href="#book" data-tour="${x.id}" data-close="1">${esc(t('btn_book'))}</a><b>${esc(x.price?t('from')(tg(x.price.from)):t('price'))}</b><span class="nw">9524-0234 · 9007-1119</span></div></div>`;
-  $('dx').onclick=closeDlg;};
-const openDlg=id=>{openId=id;renderDlg();ov.classList.add('on');document.body.style.overflow='hidden';ov.scrollTop=0;setTimeout(()=>{const b=$('dx');if(b)b.focus()},30)};
+const renderDlg=()=>{
+  const x=TOURS.find(x=>x.r.ID===openId);if(!x)return;const r=x.r,days=ITIN[r.ID]||[];
+  const dt=/^лавлах$/i.test(r['Хөдлөх огноо']||'')?'':r['Хөдлөх огноо'];
+  const facts=[durTxt(x),lang==='mn'&&r['Чиглэл']&&'📍 '+r['Чиглэл'],yes(r['Нислэг багтсан'])&&t('flight'),dt&&`${t('m_dates')}: ${dt}`,num(r['Хүүхдийн үнэ ₮'])&&`${t('m_child')}: ${num(r['Хүүхдийн үнэ ₮']).toLocaleString('en-US')}₮`].filter(Boolean);
+  const inc=list(lang==='mn'?r['Багтсан (mn)']:r['Багтсан (en)']||r['Багтсан (mn)']),exc=list(lang==='mn'?r['Багтаагүй (mn)']:r['Багтаагүй (en)']||r['Багтаагүй (mn)']);
+  $('dlg').innerHTML=`<div class="top" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><button class="x" id="dx" aria-label="${esc(t('m_close'))}">×</button><div><span class="eyebrow" style="color:#ffb38a">${esc(t('d_'+x.k))}</span><h2 id="dlgt">${esc(tourTitle(x))}</h2></div></div>
+  <div class="in"><div class="facts">${facts.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p style="margin:0;color:#3b4a60">${esc(F(r,'Тайлбар'))}</p>
+  ${days.length?`<div><h3 style="font-size:20px;margin-bottom:16px">${esc(t('m_itin'))}</h3><ol class="days">${days.map(d=>`<li><span class="n">${esc(t('dn')(num(d['Өдөр'])))}</span><div><b>${esc(F(d,'Гарчиг'))}</b><p>${esc(F(d,'Тайлбар'))}</p></div></li>`).join('')}</ol></div>`:''}
+  ${inc.length||exc.length?`<div class="incl">${inc.length?`<div><h4>${esc(t('m_inc'))}</h4><ul class="y">${inc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}${exc.length?`<div><h4>${esc(t('m_exc'))}</h4><ul class="n2">${exc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}</div>`:''}
+  <div class="bar"><div><small style="color:var(--soft)">${esc(t('from'))}</small><br><b>${esc(price(x)||t('req'))}</b></div><a class="btn" href="#contact" data-pick="${esc(r.ID)}">${esc(t('m_book'))}</a></div></div>`;
+  $('dx').onclick=closeDlg;
+};
+const ov=$('ov');
+const openDlg=id=>{openId=id;renderDlg();ov.classList.add('on');ov.setAttribute('aria-labelledby','dlgt');document.body.style.overflow='hidden';ov.scrollTop=0;setTimeout(()=>$('dx')&&$('dx').focus(),30)};
 const closeDlg=()=>{openId='';ov.classList.remove('on');document.body.style.overflow=''};
-ov.addEventListener('click',e=>{const g=e.target.closest('[data-dg]');if(g){$('dlgimg').src=imgsrc(g.dataset.dg);return}if(e.target===ov)closeDlg();const a=e.target.closest('[data-close]');if(a){ft.value=a.dataset.tour;closeDlg()}});
+ov.addEventListener('click',e=>{if(e.target===ov)closeDlg();const p=e.target.closest('[data-pick]');if(p){$('ft').value=p.dataset.pick;closeDlg()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openId)closeDlg()});
-const renderTips=()=>{$('tiplist').innerHTML=tips.map(x=>`<details><summary>${esc(L(x.h))}</summary><p>${esc(L(x.d))}</p></details>`).join('')};
 
-// ---------- language ----------
+const render=()=>{renderStats();renderDests();renderTabs();renderGrid();renderVisa();renderForm();if(openId)renderDlg()};
 const setLang=l=>{
-  lang=T[l]?l:'mn';document.documentElement.lang=lang;
-  try{localStorage.setItem('nw-lang',lang)}catch(e){}
+  lang=T[l]?l:'mn';document.documentElement.lang=lang;try{localStorage.setItem('nw-lang',lang)}catch(e){}
   document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});
-  document.querySelectorAll('[data-ih]').forEach(e=>{e.innerHTML=t(e.dataset.ih)});
-  document.querySelectorAll('[data-ip]').forEach(e=>{e.placeholder=t(e.dataset.ip);e.setAttribute('aria-label',t(e.dataset.ip))});
-  document.querySelectorAll('[data-ia]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.ia)));
   $('langs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
-  gid=0;renderSlides();sl.scrollLeft=si*sl.clientWidth;$('fpic').innerHTML=scene('taiga');
-  renderCats();renderFeat();renderDay();renderSpots();renderStays();renderCars();renderSeasons();renderGrids();renderForm();renderTips();if(openId)renderDlg();
-  if(out.classList.contains('on'))out.className='out';
+  renderHero();renderWhy();render();
 };
+
+// ===== events =====
 $('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
-
-// ---------- interactions ----------
-const qi=$('q');
-qi.addEventListener('input',()=>{q=qi.value.trim().toLowerCase();renderGrids()});
-$('sf').addEventListener('submit',e=>{e.preventDefault();q=qi.value.trim().toLowerCase();renderGrids();$('dom').scrollIntoView({behavior:'smooth'})});
-document.querySelector('.gnb').addEventListener('click',e=>{const a=e.target.closest('a[data-season]');if(a)setSeason(a.dataset.season)});
-$('wl').addEventListener('click',e=>{e.preventDefault();onlyWish=!onlyWish&&wish.length>0;cat='';renderCats();renderGrids();$('dom').scrollIntoView({behavior:'smooth'})});
-const saveWish=()=>{try{localStorage.setItem('nw-wish',JSON.stringify(wish))}catch(e){}$('wc').textContent=wish.length};
+$('prev').onclick=()=>{go(cur-1);auto()};$('next').onclick=()=>{go(cur+1);auto()};
+$('thumbs').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){go(+b.dataset.s);auto()}});
+$('menu').onclick=()=>{const o=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)};
 document.addEventListener('click',e=>{
-  const h=e.target.closest('[data-w]');
-  if(h){const n=h.dataset.w,i=wish.indexOf(n);i<0?wish.push(n):wish.splice(i,1);h.setAttribute('aria-pressed',i<0);saveWish();if(onlyWish)renderGrids();return}
-  const st=e.target.closest('[data-stab]');if(st){stab=st.dataset.stab;renderStays()}
-  const o=e.target.closest('[data-open]');if(o){e.preventDefault();openDlg(o.dataset.open);return}
-  const a=e.target.closest('[data-tour]');if(a&&a.getAttribute('href')==='#book'&&!a.dataset.close)ft.value=a.dataset.tour;
+  const g=e.target.closest('[data-go]');if(g){filter=g.dataset.go;vk=g.dataset.go;renderTabs();renderGrid();renderVisa()}
+  if(e.target.closest('.nav a'))$('nav').classList.remove('open');
+  const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;renderTabs();renderGrid()}
+  const v=e.target.closest('[data-v]');if(v){vk=v.dataset.v;renderVisa()}
+  const o=e.target.closest('[data-open]');if(o)openDlg(o.dataset.open);
 });
-
-const fd=$('fd');const td=new Date();td.setDate(td.getDate()+7);fd.value=`${td.getFullYear()}-${String(td.getMonth()+1).padStart(2,'0')}-${String(td.getDate()).padStart(2,'0')}`;
-const out=$('out');
+const fd=$('fd'),td=new Date();td.setDate(td.getDate()+14);fd.value=td.toISOString().slice(0,10);
 $('book').addEventListener('submit',e=>{
-  e.preventDefault();
-  const n=$('fn').value.trim(),p=$('fp').value.trim();
-  out.className='out on';
+  e.preventDefault();const out=$('out'),n=$('fn').value.trim(),p=$('fp').value.trim();out.className='out on';
   if(!n||!p){out.textContent=t('f_err');return}
-  const msg=t('msg')(ft.options[ft.selectedIndex].text,$('fc').value,fd.value,n,p,$('fm').value.trim());
-  out.innerHTML='';
-  const m=document.createElement('p');m.textContent=msg;
-  const info=document.createElement('p');info.innerHTML=t('f_info');
-  const cp=document.createElement('button');cp.type='button';cp.className='btn';cp.textContent=t('f_copy');
-  cp.addEventListener('click',()=>{navigator.clipboard.writeText(msg).then(()=>cp.textContent=t('f_copied')).catch(()=>cp.textContent=t('f_fail'))});
-  out.append(m,info,cp);
+  const ft=$('ft'),tour=ft.value?ft.options[ft.selectedIndex].text:t('f_any');
+  const msg=t('msg')(tour,$('fc').value||1,fd.value,n,p,$('fm').value.trim());
+  out.innerHTML='';const m=document.createElement('p');m.textContent=msg;const i=document.createElement('p');i.textContent=t('f_info');
+  const cp=document.createElement('button');cp.type='button';cp.className='btn navy';cp.textContent=t('f_copy');
+  cp.onclick=()=>navigator.clipboard.writeText(msg).then(()=>cp.textContent=t('f_copied')).catch(()=>cp.textContent=t('f_fail'));
+  out.append(m,i,cp);
 });
 
 let saved='';try{saved=localStorage.getItem('nw-lang')||''}catch(e){}
-const nav=(navigator.language||'').slice(0,2);
-saveWish();
-setLang(saved||(nav==='ko'?'ko':nav==='en'?'en':'mn'));
+const nl=(navigator.language||'').slice(0,2);
+setLang(saved||(LANGS.includes(nl)?nl:'mn'));auto();load();
 }
 </script>
 </body>
