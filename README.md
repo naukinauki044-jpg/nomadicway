@@ -18,14 +18,24 @@
 4. Компьютер дээрээ `NomadicWay-github.zip`-ийг задлаад, доторх **`index.html`, `README.md`, `img` хавтас** гурвыг хамт сонгож хуудас руу чирнэ. (`img` хавтсыг бүхэлд нь чирэх ёстой.)
 5. Доод талд **Commit changes** дарна.
 
-## 2. Netlify-г GitHub-тай холбох (нэг удаа)
+## 2. GitHub Pages асаах (нэг удаа)
 
-Ингэснээр GitHub дээр файл солиход сайт өөрөө шинэчлэгдэнэ.
+Сайт GitHub Pages дээр ажиллана (Netlify хэрэггүй). `CNAME` файл домэйныг (`nomadicwaytour.com`) заадаг — устгаж болохгүй.
 
-1. **app.netlify.com** → **Add new project** → **Import an existing project** → **GitHub** сонгоно.
-2. GitHub-ээ зөвшөөрөөд `nomadicway` repo-г сонгоно.
-3. **Build command** хоосон, **Publish directory** хэсэгт `.` (цэг) эсвэл хоосон үлдээнэ. **Deploy** дарна.
-4. **Domain management** → **Add a domain** → `nomadicway.com` нэмээд Netlify-ийн заасан DNS тохиргоог домэйн бүртгүүлсэн газар (eNom) оруулна.
+1. Repo → **Settings** → зүүн талд **Pages**.
+2. **Source**: *Deploy from a branch*, **Branch**: `main`, хавтас `/ (root)` → **Save**.
+3. **Custom domain** хэсэгт `nomadicwaytour.com` гарсан байх ёстой. DNS ажилласны дараа **Enforce HTTPS**-ийг чагтална.
+4. Домэйн бүртгүүлсэн газрын DNS тохиргоо:
+
+| Төрөл | Нэр (Host) | Утга |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | naukinauki044-jpg.github.io |
+
+Хуучин Netlify-ийн A / ALIAS / CNAME бичлэгүүдийг устгана.
 
 ## 3. Сайтаа шинэчлэх (дараа дараагийн удаа)
 
