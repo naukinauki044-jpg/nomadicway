@@ -167,6 +167,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--sky);backgr
 .days li::before{content:"";position:absolute;left:31px;top:40px;bottom:0;width:2px;background:var(--line)}.days li:last-child::before{display:none}
 .days .n{width:64px;height:40px;border-radius:999px;background:var(--sand);color:var(--orange2);font-weight:800;display:grid;place-items:center;font-size:13.5px}
 .days b{display:block;font-size:16px;margin-top:8px}.days p{margin:4px 0 0;color:#3b4a60;font-size:14.5px}
+.gal{display:flex;gap:8px;overflow-x:auto;padding:12px clamp(20px,3vw,32px) 0}.gal button{flex:none;width:96px;height:64px;border-radius:10px;border:2px solid transparent;background-size:cover;background-position:center;padding:0}.gal button[aria-pressed=true]{border-color:var(--orange)}
 .incl{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:600px){.incl{grid-template-columns:1fr}}
 .incl div{border-radius:16px;padding:18px;background:var(--bg2)}.incl h4{margin:0 0 10px;font-size:15px}
 .incl ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px}
@@ -265,7 +266,7 @@ p:empty{display:none}
 const SHEETS={
   kr:'1oNW4wPoP0riIwIXWfjAqlx4D8E76l3GC88nxdMrLLWA',
   jp:'1BeEYVcjuf5P4Ot8sKFbX9qe0h0gd72jMN7OhGqNPzNM',
-  cn:'1Nqm244RzwOqbXIW8VqVGhC5x0kktC9HjFlrVTcFJ4q4',
+  cn:'1qHDID0O83ZFbn9s-xO5y90ESGfWDFVPO_jC1TerDPD0',
   mn:'1ndIyxKqVJozs-de0aG5Jo0Ugq5JasDaAgepUma0h15g'
 };
 const ORDER=['kr','jp','cn','mn'];
@@ -392,7 +393,8 @@ jp:svg(`<defs><linearGradient id='a' x1='0' y1='0' x2='0' y2='1'><stop offset='0
 cn:svg(`<defs><linearGradient id='a' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f6c453'/><stop offset='.6' stop-color='#f48c3c'/><stop offset='1' stop-color='#c2402a'/></linearGradient></defs><rect width='800' height='500' fill='url(#a)'/><circle cx='170' cy='130' r='54' fill='#fff3c4' opacity='.9'/><path d='M0 300 L120 220 L230 280 L360 180 L500 270 L620 200 L800 290 V500 H0Z' fill='#8a4a3a' opacity='.7'/><path d='M0 360 L150 290 L280 340 L420 260 L560 330 L700 280 L800 320 V500 H0Z' fill='#5e2f2a'/><path d='M0 372 L150 302 L280 352 L420 272 L560 342 L700 292 L800 332' fill='none' stroke='#e8c58c' stroke-width='12'/><g fill='#e8c58c'><rect x='140' y='272' width='22' height='26'/><rect x='410' y='242' width='22' height='26'/><rect x='690' y='262' width='22' height='26'/></g><path d='M0 420 Q400 380 800 420 V500 H0Z' fill='#3b1e1e'/><g transform='translate(600 150)' fill='#7a1f1f'><path d='M-60 0 Q0 -26 60 0 L50 6 L-50 6Z'/><rect x='-34' y='6' width='68' height='34'/><path d='M-52 40 Q0 18 52 40 L44 46 L-44 46Z'/><rect x='-28' y='46' width='56' height='34'/><path d='M-46 80 Q0 60 46 80 L40 86 L-40 86Z'/><rect x='-22' y='86' width='44' height='40'/><rect x='-2' y='-30' width='4' height='30'/></g>`)
 };
 const IMG={mn:'img/valley.jpg'};
-const bgOf=(k,url)=>url?`url("${String(url).replace(/"/g,'%22').replace(/'/g,'%27')}")`:(IMG[k]?`url("${IMG[k]}")`:ART[k]);
+const pics=r=>list(r['Зураг URL']);
+const bgOf=(k,url)=>(url=list(url)[0])?`url("${String(url).replace(/"/g,'%22').replace(/'/g,'%27')}")`:(IMG[k]?`url("${IMG[k]}")`:ART[k]);
 
 // ===== data =====
 let TOURS=[],ITIN={},VISA={},loaded=false,failed=false;
@@ -461,6 +463,7 @@ const renderDlg=()=>{
   const facts=[durTxt(x),lang==='mn'&&r['Чиглэл']&&'📍 '+r['Чиглэл'],yes(r['Нислэг багтсан'])&&t('flight'),dt&&`${t('m_dates')}: ${dt}`,num(r['Хүүхдийн үнэ ₮'])&&`${t('m_child')}: ${num(r['Хүүхдийн үнэ ₮']).toLocaleString('en-US')}₮`].filter(Boolean);
   const inc=list(lang==='mn'?r['Багтсан (mn)']:r['Багтсан (en)']||r['Багтсан (mn)']),exc=list(lang==='mn'?r['Багтаагүй (mn)']:r['Багтаагүй (en)']||r['Багтаагүй (mn)']);
   $('dlg').innerHTML=`<div class="top" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><button class="x" id="dx" aria-label="${esc(t('m_close'))}">×</button><div><span class="eyebrow" style="color:#ffb38a">${esc(t('d_'+x.k))}</span><h2 id="dlgt">${esc(tourTitle(x))}</h2></div></div>
+  ${pics(r).length>1?`<div class="gal" id="gal">${pics(r).map((u,i)=>`<button type="button" data-g="${esc(u)}" aria-pressed="${i===0}" aria-label="${i+1}" style='background-image:${bgOf(x.k,u)}'></button>`).join('')}</div>`:''}
   <div class="in"><div class="facts">${facts.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p style="margin:0;color:#3b4a60">${esc(F(r,'Тайлбар'))}</p>
   ${days.length?`<div><h3 style="font-size:20px;margin-bottom:16px">${esc(t('m_itin'))}</h3><ol class="days">${days.map(d=>`<li><span class="n">${esc(t('dn')(num(d['Өдөр'])))}</span><div><b>${esc(F(d,'Гарчиг'))}</b><p>${esc(F(d,'Тайлбар'))}</p></div></li>`).join('')}</ol></div>`:''}
   ${inc.length||exc.length?`<div class="incl">${inc.length?`<div><h4>${esc(t('m_inc'))}</h4><ul class="y">${inc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}${exc.length?`<div><h4>${esc(t('m_exc'))}</h4><ul class="n2">${exc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}</div>`:''}
@@ -470,7 +473,7 @@ const renderDlg=()=>{
 const ov=$('ov');
 const openDlg=id=>{openId=id;renderDlg();ov.classList.add('on');ov.setAttribute('aria-labelledby','dlgt');document.body.style.overflow='hidden';ov.scrollTop=0;setTimeout(()=>$('dx')&&$('dx').focus(),30)};
 const closeDlg=()=>{openId='';ov.classList.remove('on');document.body.style.overflow=''};
-ov.addEventListener('click',e=>{if(e.target===ov)closeDlg();const p=e.target.closest('[data-pick]');if(p){$('ft').value=p.dataset.pick;closeDlg()}});
+ov.addEventListener('click',e=>{if(e.target===ov)closeDlg();const g=e.target.closest('[data-g]');if(g){ov.querySelector('.top').style.backgroundImage=g.style.backgroundImage;ov.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b===g))}const p=e.target.closest('[data-pick]');if(p){$('ft').value=p.dataset.pick;closeDlg()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openId)closeDlg()});
 
 const render=()=>{renderStats();renderDests();renderTabs();renderGrid();renderVisa();renderForm();if(openId)renderDlg()};
