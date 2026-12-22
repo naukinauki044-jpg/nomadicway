@@ -143,6 +143,7 @@ img{max-width:100%;display:block}
 .phones{display:grid;gap:12px}
 .phones a{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px}
 .phones i{font-style:normal;width:44px;height:44px;border-radius:12px;background:var(--orange);display:grid;place-items:center;font-size:20px}
+.phones .jp{background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px;display:grid;gap:3px}.phones .jp span{font-size:12.5px;color:#ffb38a;font-weight:600;letter-spacing:.04em}.phones .jp b{font-size:17px}.phones .jp a{display:block;padding:0;background:none;font-size:14.5px;color:#e6ecf5}
 .phones b{display:block;font-size:21px;font-weight:800}.phones span{font-size:13px;color:#c9d3e3}
 form.bf{background:#fff;border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 12px 34px rgba(11,31,58,.1);display:grid;gap:14px}
 form.bf h3{font-size:22px}
@@ -188,7 +189,7 @@ p:empty{display:none}
 </head>
 <body>
 <div class="util"><div class="wrap">
-  <div class="info"><span class="live"><i></i><span data-i="u_247"></span></span><span>☎ <a class="nw" href="tel:95240234">9524-0234</a> · <a class="nw" href="tel:90071119">9007-1119</a></span><span class="em" data-i="u_city"></span></div>
+  <div class="info"><span class="live"><i></i><span data-i="u_247"></span></span><span>☎ <a class="nw" href="tel:+97677885540">7788-5540</a></span><span class="em" data-i="u_city"></span></div>
   <div class="langs" id="langs" role="group" aria-label="Language">
     <button type="button" data-l="mn">МН</button><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한국어</button><button type="button" data-l="ja">日本語</button><button type="button" data-l="zh">中文</button>
   </div>
@@ -236,8 +237,8 @@ p:empty{display:none}
     <span class="eyebrow" style="color:#ffb38a" data-i="ct_e"></span>
     <h2 data-i="ct_h"></h2><p data-i="ct_p"></p>
     <div class="phones">
-      <a href="tel:95240234"><i>☎</i><div><b class="nw">9524-0234</b><span data-i="ph1"></span></div></a>
-      <a href="tel:90071119"><i>☎</i><div><b class="nw">9007-1119</b><span data-i="ph2"></span></div></a>
+      <a href="tel:+97677885540"><i>☎</i><div><b class="nw">7788-5540</b><span data-i="ph1"></span></div></a>
+      <div class="jp"><span data-i="p_jp"></span><b>YAMON Co., Inc</b><a class="nw" href="tel:+819071378420">☎ +81 90-7137-8420</a><a href="mailto:yamon@f3.dion.ne.jp">✉ yamon@f3.dion.ne.jp</a></div>
     </div>
   </div>
   <form class="bf" id="book" novalidate>
@@ -254,10 +255,10 @@ p:empty{display:none}
 <footer><div class="wrap">
   <div><div class="lg"><img src="img/emblem.png" alt=""><div><b style="margin:0">Nomadic Way Tour</b><span>Explore the world your way</span></div></div><p data-i="foot_p"></p></div>
   <div><b data-i="foot_d"></b><a href="#tours" data-go="kr" data-i="d_kr"></a><a href="#tours" data-go="jp" data-i="d_jp"></a><a href="#tours" data-go="cn" data-i="d_cn"></a><a href="#tours" data-go="mn" data-i="d_mn"></a></div>
-  <div><b data-i="n_contact"></b><a href="tel:95240234">☎ 9524-0234</a><a href="tel:90071119">☎ 9007-1119</a><span data-i="u_city"></span></div>
+  <div><b data-i="n_contact"></b><a href="tel:+97677885540">☎ 7788-5540</a><span data-i="u_city"></span><b style="margin-top:14px" data-i="p_jp"></b><span>YAMON Co., Inc</span><a href="tel:+819071378420">☎ +81 90-7137-8420</a><a href="mailto:yamon@f3.dion.ne.jp">✉ yamon@f3.dion.ne.jp</a></div>
   <div class="cp">© 2026 Nomadic Way Tour</div>
 </div></footer>
-<div class="mbar"><a class="btn navy" href="tel:95240234">☎ 9524-0234</a><a class="btn" href="#contact" data-i="n_book"></a></div>
+<div class="mbar"><a class="btn navy" href="tel:+97677885540">☎ 7788-5540</a><a class="btn" href="#contact" data-i="n_book"></a></div>
 <div class="ov" id="ov" role="dialog" aria-modal="true"><div class="dlg" id="dlg"></div></div>
 
 <script>
@@ -265,7 +266,7 @@ p:empty{display:none}
 // ===== Google Sheets (4 файл). ID-г солих бол энд солино. =====
 const SHEETS={
   kr:'1oNW4wPoP0riIwIXWfjAqlx4D8E76l3GC88nxdMrLLWA',
-  jp:'1BeEYVcjuf5P4Ot8sKFbX9qe0h0gd72jMN7OhGqNPzNM',
+  jp:'10zGzNy8ytzRwfVz6sGxfQyerfvRhCoqjiFkvBY6qq74',
   cn:'1qHDID0O83ZFbn9s-xO5y90ESGfWDFVPO_jC1TerDPD0',
   mn:'1ndIyxKqVJozs-de0aG5Jo0Ugq5JasDaAgepUma0h15g'
 };
@@ -277,7 +278,7 @@ let lang='mn';
 
 // ===== UI strings =====
 const T={
-mn:{u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол',n_tours:'Аяллууд',n_visa:'Виз, зөвлөгөө',n_contact:'Холбоо барих',n_book:'Захиалах',
+mn:{p_jp:'Япон дахь албан ёсны түнш',u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол',n_tours:'Аяллууд',n_visa:'Виз, зөвлөгөө',n_contact:'Холбоо барих',n_book:'Захиалах',
  d_kr:'Солонгос',d_jp:'Япон',d_cn:'Хятад',d_mn:'Монгол',
  h_kr:['БНСУ-ЫН АЯЛАЛ','Сөүлийн өнгө, Жэжүгийн далай',''],
  h_jp:['ЯПОНЫ АЯЛАЛ','Фүжи уулын бэлд онсэн',''],
@@ -295,10 +296,10 @@ mn:{u_247:'24/7 үйлчилгээ',u_city:'Улаанбаатар, Монгол
  why:[['Визийн зөвлөгөө','Бичиг баримт бүрдүүлэх, мэдүүлэх хугацааг эхнээс нь хамт төлөвлөнө.'],['Нэг дор бүгд','Нислэг, буудал, унаа, хөтөч, даатгалыг нэг багцаар.'],['Монгол хэлтэй хөтөч','Гадаадад монгол хэлээр тайлбарлах хөтөчтэй.'],['Ил тод үнэ','Үнэд юу багтсан, юу багтаагүйг аялал бүр дээр тодорхой бичнэ.'],['5 хэлээр','Монгол, англи, солонгос, япон, хятад хэлээр гадаад зочдыг Монголд хүлээн авна.'],['24/7 холбоотой','Аяллын үеэр ч утсаар холбогдож болно.']],
  ct_e:'Холбогдох',ct_h:'Аяллаа хамт төлөвлөе',ct_p:'',ph1:'Утас / Viber',ph2:'Утас',
  f_h:'Захиалгын хүсэлт',f_name:'Нэр',f_phone:'Утас',f_tour:'Аялал',f_date:'Огноо',f_cnt:'Хүний тоо',f_msg:'Нэмэлт хүсэлт',f_submit:'Захиалгын мессеж бэлтгэх',f_any:'Аялал сонгоогүй',
- f_err:'Нэр, утасны дугаараа бөглөнө үү.',f_info:'Энэ мессежийг 9524-0234, 9007-1119 руу илгээх эсвэл залгаж баталгаажуулна уу.',f_copy:'Мессеж хуулах',f_copied:'Хуулагдлаа ✓',f_fail:'Гараар хуулна уу',
+ f_err:'Нэр, утасны дугаараа бөглөнө үү.',f_info:'Энэ мессежийг 7788-5540 руу илгээх эсвэл залгаж баталгаажуулна уу.',f_copy:'Мессеж хуулах',f_copied:'Хуулагдлаа ✓',f_fail:'Гараар хуулна уу',
  msg:(t,c,d,n,p,m)=>`Сайн байна уу, Nomadic Way Tour! «${t}» аялалд ${c} хүн, ${d} өдөр явах хүсэлтэй байна. Нэр: ${n}, утас: ${p}. ${m}`,
  foot_p:'',foot_d:'Чиглэлүүд'},
-en:{u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'Visa & tips',n_contact:'Contact',n_book:'Book',
+en:{p_jp:'Official partner in Japan',u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'Visa & tips',n_contact:'Contact',n_book:'Book',
  d_kr:'Korea',d_jp:'Japan',d_cn:'China',d_mn:'Mongolia',
  h_kr:['SOUTH KOREA TOURS','Seoul colours, Jeju seas',''],
  h_jp:['JAPAN TOURS','An onsen under Mt Fuji',''],
@@ -316,10 +317,10 @@ en:{u_247:'24/7 service',u_city:'Ulaanbaatar, Mongolia',n_tours:'Tours',n_visa:'
  why:[['Visa guidance','We plan your documents and application timeline with you.'],['All in one','Flights, hotels, transport, guide and insurance in one package.'],['Mongolian-speaking guides','A guide who explains everything in Mongolian abroad.'],['Clear prices','Every tour lists exactly what is and isn’t included.'],['5 languages','We welcome visitors to Mongolia in Mongolian, English, Korean, Japanese and Chinese.'],['24/7 contact','Reach us by phone even during your trip.']],
  ct_e:'Get in touch',ct_h:'Let’s plan your trip',ct_p:'',ph1:'Phone / Viber',ph2:'Phone',
  f_h:'Booking request',f_name:'Name',f_phone:'Phone',f_tour:'Tour',f_date:'Date',f_cnt:'Travellers',f_msg:'Requests',f_submit:'Prepare booking message',f_any:'Not decided',
- f_err:'Please enter your name and phone number.',f_info:'Send this message to 9524-0234 or 9007-1119, or call us to confirm.',f_copy:'Copy message',f_copied:'Copied ✓',f_fail:'Please copy manually',
+ f_err:'Please enter your name and phone number.',f_info:'Send this message to 7788-5540, or call us to confirm.',f_copy:'Copy message',f_copied:'Copied ✓',f_fail:'Please copy manually',
  msg:(t,c,d,n,p,m)=>`Hello Nomadic Way Tour! I'd like to book "${t}" for ${c} people on ${d}. Name: ${n}, phone: ${p}. ${m}`,
  foot_p:'',foot_d:'Destinations'},
-ko:{u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상품',n_visa:'비자·여행 팁',n_contact:'문의하기',n_book:'예약하기',
+ko:{p_jp:'일본 공식 파트너',u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상품',n_visa:'비자·여행 팁',n_contact:'문의하기',n_book:'예약하기',
  d_kr:'한국',d_jp:'일본',d_cn:'중국',d_mn:'몽골',
  h_kr:['한국 여행','서울의 색, 제주의 바다',''],
  h_jp:['일본 여행','후지산 아래 온천',''],
@@ -337,10 +338,10 @@ ko:{u_247:'24시간 상담',u_city:'몽골 울란바토르',n_tours:'여행 상�
  why:[['비자 안내','서류 준비와 신청 일정을 처음부터 함께 계획합니다.'],['원스톱','항공, 호텔, 차량, 가이드, 보험을 하나의 패키지로.'],['전문 가이드','현지 사정에 밝은 경험 많은 가이드.'],['투명한 가격','상품마다 포함·불포함 사항을 명확히 안내합니다.'],['5개 언어','몽골어, 영어, 한국어, 일본어, 중국어로 몽골 여행을 안내합니다.'],['24시간 연락','여행 중에도 전화로 연락할 수 있습니다.']],
  ct_e:'문의',ct_h:'함께 여행을 계획해요',ct_p:'',ph1:'전화 / Viber',ph2:'전화',
  f_h:'예약 요청',f_name:'이름',f_phone:'연락처',f_tour:'여행 상품',f_date:'날짜',f_cnt:'인원',f_msg:'요청 사항',f_submit:'예약 메시지 만들기',f_any:'미정',
- f_err:'이름과 연락처를 입력해 주세요.',f_info:'이 메시지를 9524-0234, 9007-1119로 보내시거나 전화로 예약을 확정해 주세요.',f_copy:'메시지 복사',f_copied:'복사됨 ✓',f_fail:'직접 복사해 주세요',
+ f_err:'이름과 연락처를 입력해 주세요.',f_info:'이 메시지를 7788-5540으로 보내시거나 전화로 예약을 확정해 주세요.',f_copy:'메시지 복사',f_copied:'복사됨 ✓',f_fail:'직접 복사해 주세요',
  msg:(t,c,d,n,p,m)=>`안녕하세요, Nomadic Way Tour! ${d}에 "${t}" 상품으로 ${c}명 예약하고 싶습니다. 이름: ${n}, 연락처: ${p}. ${m}`,
  foot_p:'',foot_d:'여행지'},
-ja:{u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours:'ツアー',n_visa:'ビザ・旅のヒント',n_contact:'お問い合わせ',n_book:'予約する',
+ja:{p_jp:'日本の公式パートナー',u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours:'ツアー',n_visa:'ビザ・旅のヒント',n_contact:'お問い合わせ',n_book:'予約する',
  d_kr:'韓国',d_jp:'日本',d_cn:'中国',d_mn:'モンゴル',
  h_kr:['韓国ツアー','ソウルの彩り、済州の海',''],
  h_jp:['日本ツアー','富士山のふもとで温泉',''],
@@ -358,10 +359,10 @@ ja:{u_247:'24時間対応',u_city:'モンゴル・ウランバートル',n_tours
  why:[['ビザ案内','書類の準備と申請スケジュールを最初から一緒に計画します。'],['すべておまかせ','航空券、ホテル、車両、ガイド、保険をひとつのパッケージに。'],['経験豊富なガイド','現地に詳しいガイドが同行します。'],['明確な料金','ツアーごとに含まれるもの・含まれないものを明記します。'],['5か国語','モンゴル語、英語、韓国語、日本語、中国語でモンゴル旅行をご案内。'],['24時間連絡可能','旅行中もお電話でつながります。']],
  ct_e:'お問い合わせ',ct_h:'一緒に旅を計画しましょう',ct_p:'',ph1:'電話 / Viber',ph2:'電話',
  f_h:'予約リクエスト',f_name:'お名前',f_phone:'電話番号',f_tour:'ツアー',f_date:'日付',f_cnt:'人数',f_msg:'ご要望',f_submit:'予約メッセージを作成',f_any:'未定',
- f_err:'お名前と電話番号を入力してください。',f_info:'このメッセージを9524-0234、9007-1119へ送るか、お電話で予約を確定してください。',f_copy:'メッセージをコピー',f_copied:'コピーしました ✓',f_fail:'手動でコピーしてください',
+ f_err:'お名前と電話番号を入力してください。',f_info:'このメッセージを7788-5540へ送るか、お電話で予約を確定してください。',f_copy:'メッセージをコピー',f_copied:'コピーしました ✓',f_fail:'手動でコピーしてください',
  msg:(t,c,d,n,p,m)=>`こんにちは、Nomadic Way Tour様。${d}に「${t}」を${c}名で予約したいです。名前：${n}、電話：${p}。${m}`,
  foot_p:'',foot_d:'旅行先'},
-zh:{u_247:'24小时服务',u_city:'蒙古 乌兰巴托',n_tours:'线路',n_visa:'签证与贴士',n_contact:'联系我们',n_book:'预订',
+zh:{p_jp:'日本官方合作伙伴',u_247:'24小时服务',u_city:'蒙古 乌兰巴托',n_tours:'线路',n_visa:'签证与贴士',n_contact:'联系我们',n_book:'预订',
  d_kr:'韩国',d_jp:'日本',d_cn:'中国',d_mn:'蒙古',
  h_kr:['韩国旅游','首尔的色彩，济州的大海',''],
  h_jp:['日本旅游','富士山下泡温泉',''],
@@ -379,7 +380,7 @@ zh:{u_247:'24小时服务',u_city:'蒙古 乌兰巴托',n_tours:'线路',n_visa:
  why:[['签证指导','从一开始就和您一起规划材料与申请时间。'],['一站式','机票、酒店、交通、导游和保险一个套餐搞定。'],['专业导游','熟悉当地的资深导游陪同。'],['价格透明','每条线路都写明包含与不包含的项目。'],['五种语言','用蒙古语、英语、韩语、日语、中文接待来蒙古的游客。'],['24小时联系','旅途中也能随时电话联系。']],
  ct_e:'联系',ct_h:'一起规划您的旅行',ct_p:'',ph1:'电话 / Viber',ph2:'电话',
  f_h:'预订申请',f_name:'姓名',f_phone:'电话',f_tour:'线路',f_date:'日期',f_cnt:'人数',f_msg:'其他要求',f_submit:'生成预订信息',f_any:'未定',
- f_err:'请填写姓名和电话。',f_info:'请将此信息发送至 9524-0234 或 9007-1119，或致电确认预订。',f_copy:'复制信息',f_copied:'已复制 ✓',f_fail:'请手动复制',
+ f_err:'请填写姓名和电话。',f_info:'请将此信息发送至 7788-5540，或致电确认预订。',f_copy:'复制信息',f_copied:'已复制 ✓',f_fail:'请手动复制',
  msg:(t,c,d,n,p,m)=>`您好，Nomadic Way Tour！我想预订「${t}」，${c}人，日期${d}。姓名：${n}，电话：${p}。${m}`,
  foot_p:'',foot_d:'目的地'}
 };
@@ -421,11 +422,11 @@ let cur=0,timer=0,filter='',vk='kr',openId='';
 const tourTitle=x=>F(x.r,'Нэр');
 const price=x=>{const p=num(x.r['Үнэ ₮']);return p?p.toLocaleString('en-US')+'₮':''};
 const durTxt=x=>{const d=num(x.r['Өдөр']),n=num(x.r['Шөнө']);return d?t('dur')(d,n):''};
-const PH='<a class="nw" href="tel:95240234">9524-0234</a>, <a class="nw" href="tel:90071119">9007-1119</a>';
+const PH='<a class="nw" href="tel:+97677885540">7788-5540</a>';
 
 const renderHero=()=>{
   const sl=ORDER.map(k=>{const [e,h,p]=t('h_'+k);return {k,e,h,p}});
-  $('slides').innerHTML=sl.map((s,i)=>`<div class="slide${i===cur?' on':''}" style='background-image:${bgOf(s.k)}' role="group" aria-roledescription="slide" aria-label="${i+1} / ${sl.length}"${i===cur?'':' aria-hidden="true"'}><div class="wrap"><div class="tx"><span class="eyebrow">${esc(s.e)}</span>${i===0?'<h1>':'<h2>'}${esc(s.h)}${i===0?'</h1>':'</h2>'}${s.p?`<p>${esc(s.p)}</p>`:''}<div class="acts"><a class="btn" href="#tours" data-go="${s.k}">${esc(t('more'))} →</a><a class="btn ghost" href="tel:95240234">☎ ${esc(t('call'))}</a></div></div></div></div>`).join('');
+  $('slides').innerHTML=sl.map((s,i)=>`<div class="slide${i===cur?' on':''}" style='background-image:${bgOf(s.k)}' role="group" aria-roledescription="slide" aria-label="${i+1} / ${sl.length}"${i===cur?'':' aria-hidden="true"'}><div class="wrap"><div class="tx"><span class="eyebrow">${esc(s.e)}</span>${i===0?'<h1>':'<h2>'}${esc(s.h)}${i===0?'</h1>':'</h2>'}${s.p?`<p>${esc(s.p)}</p>`:''}<div class="acts"><a class="btn" href="#tours" data-go="${s.k}">${esc(t('more'))} →</a><a class="btn ghost" href="tel:+97677885540">☎ ${esc(t('call'))}</a></div></div></div></div>`).join('');
   $('thumbs').innerHTML=sl.map((s,i)=>`<button type="button" data-s="${i}" aria-label="${esc(t('d_'+s.k))}" aria-pressed="${i===cur}" style='background-image:${bgOf(s.k)}'></button>`).join('');
   $('count').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${String(sl.length).padStart(2,'0')}`;
 };
