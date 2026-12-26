@@ -164,9 +164,9 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--sky);backgr
 .dlg .in{padding:clamp(20px,3vw,32px);display:grid;gap:22px}
 .facts{display:flex;flex-wrap:wrap;gap:10px}.facts span{background:var(--bg2);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600}
 .days{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.days li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding-bottom:18px;position:relative}
+.days li{display:grid;grid-template-columns:76px 1fr;gap:14px;padding-bottom:18px;position:relative}
 .days li::before{content:"";position:absolute;left:31px;top:40px;bottom:0;width:2px;background:var(--line)}.days li:last-child::before{display:none}
-.days .n{width:64px;height:40px;border-radius:999px;background:var(--sand);color:var(--orange2);font-weight:800;display:grid;place-items:center;font-size:13.5px}
+.days .n{min-width:64px;padding:0 8px;white-space:nowrap;height:40px;border-radius:999px;background:var(--sand);color:var(--orange2);font-weight:800;display:grid;place-items:center;font-size:13.5px}
 .days b{display:block;font-size:16px;margin-top:8px}.days p{margin:4px 0 0;color:#3b4a60;font-size:14.5px}
 .gal{display:flex;gap:8px;overflow-x:auto;padding:12px clamp(20px,3vw,32px) 0}.gal button{flex:none;width:96px;height:64px;border-radius:10px;border:2px solid transparent;background-size:cover;background-position:center;padding:0}.gal button[aria-pressed=true]{border-color:var(--orange)}
 .incl{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:600px){.incl{grid-template-columns:1fr}}
@@ -186,6 +186,23 @@ footer .cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-to
 .mbar a{flex:1}@media(max-width:700px){.mbar{display:flex}}
 p:empty{display:none}
 
+
+.days .pl{white-space:pre-line;line-height:1.65}
+.dchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.dchips span{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:12.5px;font-weight:600;color:var(--navy)}
+.stay{margin-top:12px;display:grid;gap:8px;background:linear-gradient(90deg,var(--sand),#fff);border-left:4px solid var(--orange);border-radius:8px;padding:12px 14px}
+.stay div{display:grid;grid-template-columns:26px auto 1fr;gap:8px;align-items:baseline;font-size:14px}.stay i{font-style:normal}.stay small{color:var(--soft);font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.04em}.stay b{color:var(--navy)}.stay span{color:#3b4a60}
+@media(max-width:560px){.stay div{grid-template-columns:24px 1fr}.stay small{display:none}}
+/* ===== Монгол хээ theme (mn) ===== */
+:lang(mn){--navy:#0d2f63;--navy2:#123c7a;--orange:#c8102e;--orange2:#a50d26;--sky:#0d5fb3;--sand:#fdf6e3;--gold:#d4a017}
+:lang(mn) h1,:lang(mn) h2,:lang(mn) .shead h2{letter-spacing:.01em}
+:lang(mn) .shead h2::after{content:"";display:block;width:160px;height:14px;margin-top:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M1 13V1h12v8H5V5h4M15 13V1h12v8h-8V5h4' fill='none' stroke='%23d4a017' stroke-width='2'/%3E%3C/svg%3E") repeat-x}
+:lang(mn) .sec.alt{background:#f5f1e6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23e3d6b0' stroke-width='1.6'%3E%3Cpath d='M36 14l22 22-22 22-22-22z'/%3E%3Cpath d='M28 22l22 22M22 28l22 22M44 22L22 44M50 28L28 50'/%3E%3Ccircle cx='36' cy='11' r='4'/%3E%3Ccircle cx='61' cy='36' r='4'/%3E%3Ccircle cx='36' cy='61' r='4'/%3E%3Ccircle cx='11' cy='36' r='4'/%3E%3C/g%3E%3C/svg%3E")}
+:lang(mn) .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;z-index:3;background:#0d2f63 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M1 13V1h12v8H5V5h4M15 13V1h12v8h-8V5h4' fill='none' stroke='%23d4a017' stroke-width='2'/%3E%3C/svg%3E") repeat-x}
+:lang(mn) .tc{border-top:4px solid var(--gold)}
+:lang(mn) .tc .th::after{content:"";position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:#0d2f63 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23d4a017' stroke-width='2'%3E%3Cpath d='M20 9l11 11-11 11L9 20z'/%3E%3Cpath d='M16 13l11 11M13 16l11 11M24 13L13 24M27 16L16 27'/%3E%3C/g%3E%3C/svg%3E") center/32px no-repeat;box-shadow:0 2px 8px rgba(0,0,0,.3);border:2px solid #d4a017}
+:lang(mn) .dest::after{content:"";position:absolute;inset:8px;border:2px solid rgba(212,160,23,.75);border-radius:calc(var(--r) - 6px);pointer-events:none}
+:lang(mn) .days .n{background:#0d2f63;color:#f3d27a}
+:lang(mn) .stay{border-left-color:var(--gold)}
 /* ===== 和風 theme (日本語) ===== */
 :lang(ja){--navy:#1f2a44;--navy2:#2b3a5c;--orange:#b7282e;--orange2:#9e1f24;--sky:#b7282e;--bg2:#f6f1e7;--line:#e4dccb;--r:4px;--sand:#f6f1e7}
 :lang(ja) body{background:#fbf8f1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .25 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
@@ -440,6 +457,7 @@ const price=x=>{const u=num(x.r['Үнэ $']);if(u)return '$'+u.toLocaleString('e
 const durTxt=x=>{const d=num(x.r['Өдөр']),n=num(x.r['Шөнө']);return d?t('dur')(d,n):''};
 const PH='<a class="nw" href="tel:+97677885540">7788-5540</a>';
 
+const DL={mn:['Байрлах','Хоол'],en:['Stay','Meals'],ko:['숙박','식사'],ja:['宿泊','食事'],zh:['住宿','餐食']};
 const ORD=()=>lang==='ja'?['mn',...ORDER.filter(k=>k!=='mn')]:ORDER;
 const renderHero=()=>{
   const sl=ORD().map(k=>{const [e,h,p]=t('h_'+k);return {k,e,h,p}});
@@ -483,7 +501,7 @@ const renderDlg=()=>{
   $('dlg').innerHTML=`<div class="top" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><button class="x" id="dx" aria-label="${esc(t('m_close'))}">×</button><div><span class="eyebrow" style="color:#ffb38a">${esc(t('d_'+x.k))}</span><h2 id="dlgt">${esc(tourTitle(x))}</h2></div></div>
   ${pics(r).length>1?`<div class="gal" id="gal">${pics(r).map((u,i)=>`<button type="button" data-g="${esc(u)}" aria-pressed="${i===0}" aria-label="${i+1}" style='background-image:${bgOf(x.k,u)}'></button>`).join('')}</div>`:''}
   <div class="in"><div class="facts">${facts.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p style="margin:0;color:#3b4a60">${esc(F(r,'Тайлбар'))}</p>
-  ${days.length?`<div><h3 style="font-size:20px;margin-bottom:16px">${esc(t('m_itin'))}</h3><ol class="days">${days.map(d=>`<li><span class="n">${esc(t('dn')(num(d['Өдөр'])))}</span><div><b>${esc(F(d,'Гарчиг'))}</b><p>${esc(F(d,'Тайлбар'))}</p></div></li>`).join('')}</ol></div>`:''}
+  ${days.length?`<div><h3 style="font-size:20px;margin-bottom:16px">${esc(t('m_itin'))}</h3><ol class="days">${days.map(d=>{const st=F(d,'Буудал'),ml=lang==='mn'?d['Хоол (mn)']:'',tr=d['Тээвэр']||'',tm=d['Цаг']||'',L=DL[lang]||DL.en;return `<li><span class="n">${esc(t('dn')(num(d['Өдөр'])))}</span><div class="dc"><b>${esc(F(d,'Гарчиг'))}</b>${(tr&&(lang==='mn'||/✈/.test(tr)))||tm?`<div class="dchips">${tr&&(lang==='mn'||/✈/.test(tr))?`<span>${/✈/.test(tr)?'':'🚐 '}${esc(tr)}</span>`:''}${tm?`<span>🕑 ${esc(tm)}</span>`:''}</div>`:''}<p class="pl">${esc(F(d,'Тайлбар'))}</p>${st||ml?`<div class="stay">${st?`<div><i>🏨</i><small>${L[0]}</small><b>${esc(st)}</b></div>`:''}${ml?`<div><i>🍽</i><small>${L[1]}</small><span>${esc(ml)}</span></div>`:''}</div>`:''}</div></li>`}).join('')}</ol></div>`:''}
   ${inc.length||exc.length?`<div class="incl">${inc.length?`<div><h4>${esc(t('m_inc'))}</h4><ul class="y">${inc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}${exc.length?`<div><h4>${esc(t('m_exc'))}</h4><ul class="n2">${exc.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}</div>`:''}
   <div class="bar"><div><small style="color:var(--soft)">${esc(t('from'))}</small><br><b>${esc(price(x)||t('req'))}</b></div><a class="btn" href="#contact" data-pick="${esc(r.ID)}">${esc(t('m_book'))}</a></div></div>`;
   $('dx').onclick=closeDlg;
