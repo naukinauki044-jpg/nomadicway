@@ -266,7 +266,7 @@ p:empty{display:none}
 // ===== Google Sheets (4 файл). ID-г солих бол энд солино. =====
 const SHEETS={
   kr:'1oNW4wPoP0riIwIXWfjAqlx4D8E76l3GC88nxdMrLLWA',
-  jp:'10zGzNy8ytzRwfVz6sGxfQyerfvRhCoqjiFkvBY6qq74',
+  jp:'1IVrgGHoRpHAuhR02-mpUYl4dcWiWDk74AgseRY_mpRY',
   cn:'1qHDID0O83ZFbn9s-xO5y90ESGfWDFVPO_jC1TerDPD0',
   mn:'1ndIyxKqVJozs-de0aG5Jo0Ugq5JasDaAgepUma0h15g'
 };
@@ -460,7 +460,7 @@ const renderForm=()=>{const ft=$('ft'),v=ft.value;ft.innerHTML=`<option value=""
 
 const renderDlg=()=>{
   const x=TOURS.find(x=>x.r.ID===openId);if(!x)return;const r=x.r,days=ITIN[r.ID]||[];
-  const dt=/^лавлах$/i.test(r['Хөдлөх огноо']||'')?'':r['Хөдлөх огноо'];
+  const dt=/^лавлах$/i.test(r['Хөдлөх огноо']||'')||(lang!=='mn'&&/[а-яөү]/i.test(r['Хөдлөх огноо']||''))?'':r['Хөдлөх огноо'];
   const facts=[durTxt(x),lang==='mn'&&r['Чиглэл']&&'📍 '+r['Чиглэл'],yes(r['Нислэг багтсан'])&&t('flight'),dt&&`${t('m_dates')}: ${dt}`,num(r['Хүүхдийн үнэ ₮'])&&`${t('m_child')}: ${num(r['Хүүхдийн үнэ ₮']).toLocaleString('en-US')}₮`].filter(Boolean);
   const inc=list(lang==='mn'?r['Багтсан (mn)']:r['Багтсан (en)']||r['Багтсан (mn)']),exc=list(lang==='mn'?r['Багтаагүй (mn)']:r['Багтаагүй (en)']||r['Багтаагүй (mn)']);
   $('dlg').innerHTML=`<div class="top" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><button class="x" id="dx" aria-label="${esc(t('m_close'))}">×</button><div><span class="eyebrow" style="color:#ffb38a">${esc(t('d_'+x.k))}</span><h2 id="dlgt">${esc(tourTitle(x))}</h2></div></div>
