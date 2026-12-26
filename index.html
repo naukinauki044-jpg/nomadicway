@@ -9,7 +9,7 @@
 <link rel="icon" href="img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0b1f3a;--navy2:#132d52;--sky:#1e88e5;--orange:#ff6a1a;--orange2:#e85500;--sand:#fff6ec;--ink:#14213d;--soft:#5b6b82;--line:#e3e8ef;--bg:#fff;--bg2:#f4f7fb;--card:#fff;--r:16px}
 *{box-sizing:border-box;min-width:0}
@@ -185,6 +185,22 @@ footer .cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-to
 .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 18px rgba(0,0,0,.1)}
 .mbar a{flex:1}@media(max-width:700px){.mbar{display:flex}}
 p:empty{display:none}
+
+/* ===== 和風 theme (日本語) ===== */
+:lang(ja){--navy:#1f2a44;--navy2:#2b3a5c;--orange:#b7282e;--orange2:#9e1f24;--sky:#b7282e;--bg2:#f6f1e7;--line:#e4dccb;--r:4px;--sand:#f6f1e7}
+:lang(ja) body{background:#fbf8f1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .25 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .shead h2{font-family:"Shippori Mincho","Noto Serif JP",serif;font-weight:700;letter-spacing:.04em}
+:lang(ja) .sec.alt{background:#f3ecdf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%23d9ccb4' stroke-width='1.2'%3E%3Cpath d='M0 40a20 20 0 0 1 40 0M8 40a12 12 0 0 1 24 0M16 40a4 4 0 0 1 8 0M40 40a20 20 0 0 1 40 0M48 40a12 12 0 0 1 24 0M56 40a4 4 0 0 1 8 0M-20 20a20 20 0 0 1 40 0M-12 20a12 12 0 0 1 24 0M20 20a20 20 0 0 1 40 0M28 20a12 12 0 0 1 24 0M60 20a20 20 0 0 1 40 0M68 20a12 12 0 0 1 24 0'/%3E%3C/g%3E%3C/svg%3E")}
+:lang(ja) .btn,:lang(ja) .tc .ft button,:lang(ja) .dest em,:lang(ja) .tc .th span{border-radius:2px}
+:lang(ja) .shead h2::after{content:"";display:block;width:56px;height:3px;background:var(--orange);margin-top:12px}
+:lang(ja) .tc{border:1px solid var(--line);box-shadow:none;background:#fffdf8}
+:lang(ja) .tc:hover{box-shadow:0 10px 26px rgba(80,60,30,.12)}
+:lang(ja) .tc .th::after{content:"旅";position:absolute;top:12px;right:12px;width:38px;height:38px;display:grid;place-items:center;background:var(--orange);color:#fff;font:700 19px/1 "Shippori Mincho",serif;border-radius:4px;transform:rotate(-6deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+:lang(ja) .tc .pr b{color:var(--orange)}
+:lang(ja) .hero{background:#1f2a44}
+:lang(ja) .slide .eyebrow{font-family:"Shippori Mincho",serif;letter-spacing:.2em}
+:lang(ja) .dest{border-radius:4px}
+:lang(ja) .dest::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,255,255,.55);pointer-events:none}
 </style>
 </head>
 <body>
@@ -346,7 +362,7 @@ ja:{p_jp:'日本の公式パートナー',u_247:'24時間対応',u_city:'モン�
  h_kr:['韓国ツアー','ソウルの彩り、済州の海',''],
  h_jp:['日本ツアー','富士山のふもとで温泉',''],
  h_cn:['中国ツアー','万里の長城と海南の海',''],
- h_mn:['モンゴル旅行','モンゴルへ出かけよう',''],
+ h_mn:['日本発・モンゴルの旅','草原と馬と、満天の星へ',''],
  more:'ツアーを見る',call:'電話する',
  st_tours:'件のツアー',st_dest:'方面',st_lang:'か国語対応',st_247:'電話相談',
  dest_e:'旅行先',dest_h:'次はどこへ？',dest_p:'',tcount:n=>n+'件のツアー',
@@ -420,12 +436,13 @@ const load=()=>Promise.allSettled(ORDER.map(k=>Promise.all([get(SHEETS[k],'Ая�
 // ===== render =====
 let cur=0,timer=0,filter='',vk='kr',openId='';
 const tourTitle=x=>F(x.r,'Нэр');
-const price=x=>{const p=num(x.r['Үнэ ₮']);return p?p.toLocaleString('en-US')+'₮':''};
+const price=x=>{const u=num(x.r['Үнэ $']);if(u)return '$'+u.toLocaleString('en-US');const p=num(x.r['Үнэ ₮']);return p?p.toLocaleString('en-US')+'₮':''};
 const durTxt=x=>{const d=num(x.r['Өдөр']),n=num(x.r['Шөнө']);return d?t('dur')(d,n):''};
 const PH='<a class="nw" href="tel:+97677885540">7788-5540</a>';
 
+const ORD=()=>lang==='ja'?['mn',...ORDER.filter(k=>k!=='mn')]:ORDER;
 const renderHero=()=>{
-  const sl=ORDER.map(k=>{const [e,h,p]=t('h_'+k);return {k,e,h,p}});
+  const sl=ORD().map(k=>{const [e,h,p]=t('h_'+k);return {k,e,h,p}});
   $('slides').innerHTML=sl.map((s,i)=>`<div class="slide${i===cur?' on':''}" style='background-image:${bgOf(s.k)}' role="group" aria-roledescription="slide" aria-label="${i+1} / ${sl.length}"${i===cur?'':' aria-hidden="true"'}><div class="wrap"><div class="tx"><span class="eyebrow">${esc(s.e)}</span>${i===0?'<h1>':'<h2>'}${esc(s.h)}${i===0?'</h1>':'</h2>'}${s.p?`<p>${esc(s.p)}</p>`:''}<div class="acts"><a class="btn" href="#tours" data-go="${s.k}">${esc(t('more'))} →</a><a class="btn ghost" href="tel:+97677885540">☎ ${esc(t('call'))}</a></div></div></div></div>`).join('');
   $('thumbs').innerHTML=sl.map((s,i)=>`<button type="button" data-s="${i}" aria-label="${esc(t('d_'+s.k))}" aria-pressed="${i===cur}" style='background-image:${bgOf(s.k)}'></button>`).join('');
   $('count').innerHTML=`<b>${String(cur+1).padStart(2,'0')}</b> / ${String(sl.length).padStart(2,'0')}`;
@@ -437,8 +454,8 @@ const renderStats=()=>{
   const s=[['🧳',loaded&&!failed?TOURS.length:'—',t('st_tours')],['🌏',ORDER.length,t('st_dest')],['💬',5,t('st_lang')],['☎','24/7',t('st_247')]];
   $('stats').innerHTML=s.map(([i,b,l])=>`<div class="stat"><i>${i}</i><div><b>${b}</b><span>${esc(l)}</span></div></div>`).join('');
 };
-const renderDests=()=>{$('dests').innerHTML=ORDER.map(k=>{const n=TOURS.filter(x=>x.k===k).length;return `<a class="dest" href="#tours" data-go="${k}" style='background-image:${bgOf(k)}'>${loaded&&n?`<em>${esc(t('tcount')(n))}</em>`:''}<div><h3>${esc(t('d_'+k))}</h3><span>${esc(t('h_'+k)[1])}</span></div></a>`}).join('')};
-const renderTabs=()=>{$('tabs').innerHTML=['',...ORDER].map(k=>`<button type="button" data-f="${k}" aria-pressed="${filter===k}">${esc(k?t('d_'+k):t('all'))}</button>`).join('')};
+const renderDests=()=>{$('dests').innerHTML=ORD().map(k=>{const n=TOURS.filter(x=>x.k===k).length;return `<a class="dest" href="#tours" data-go="${k}" style='background-image:${bgOf(k)}'>${loaded&&n?`<em>${esc(t('tcount')(n))}</em>`:''}<div><h3>${esc(t('d_'+k))}</h3><span>${esc(t('h_'+k)[1])}</span></div></a>`}).join('')};
+const renderTabs=()=>{$('tabs').innerHTML=['',...ORD()].map(k=>`<button type="button" data-f="${k}" aria-pressed="${filter===k}">${esc(k?t('d_'+k):t('all'))}</button>`).join('')};
 const card=x=>{const r=x.r,p=price(x);return `<article class="tc"><div class="th" style='background-image:${bgOf(x.k,r['Зураг URL'])}'><span class="flag">${esc(t('d_'+x.k))}</span>${durTxt(x)?`<span class="dur">${esc(durTxt(x))}</span>`:''}${yes(r['Нислэг багтсан'])?`<span class="fl">${esc(t('flight'))}</span>`:''}</div>
   <div class="bd"><h3>${esc(tourTitle(x))}</h3>${r['Чиглэл']&&lang==='mn'?`<div class="route">📍 ${esc(r['Чиглэл'])}</div>`:''}<p>${esc(F(r,'Тайлбар'))}</p>${r['Шошго']&&lang==='mn'?`<div class="tags">${esc(r['Шошго'])}</div>`:''}
   <div class="ft"><div class="pr"><small>${esc(t('from'))}</small><b>${esc(p||t('req'))}</b></div><button type="button" data-open="${esc(r.ID)}">${esc(t('detail'))} →</button></div></div></article>`};
@@ -446,7 +463,7 @@ const renderGrid=()=>{
   const g=$('grid');
   if(!loaded){g.innerHTML=`<div class="loading">${esc(t('loading'))}</div>`;return}
   if(failed){g.innerHTML=`<div class="empty">${esc(t('fail'))}${PH}</div>`;return}
-  const xs=TOURS.filter(x=>!filter||x.k===filter);
+  const o=ORD(),xs=TOURS.filter(x=>!filter||x.k===filter).sort((a,b)=>o.indexOf(a.k)-o.indexOf(b.k));
   g.innerHTML=xs.length?xs.map(card).join(''):`<div class="empty">${esc(t('empty'))}${PH}</div>`;
 };
 const renderVisa=()=>{
